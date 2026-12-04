@@ -94,10 +94,15 @@
   "lon": null,
   "checked": "2026-12-03T07:58:45.862Z"
  },
+ "Ben Gamliel St 12, Tel Aviv-Yafo": {
+  "lat": 32.052753,
+  "lon": 34.7586294,
+  "checked": "2026-12-04T06:53:01.759Z"
+ },
  "Callas Bar TLV": {
   "lat": null,
   "lon": null,
-  "checked": "2026-11-26T23:08:16.820Z"
+  "checked": "2026-12-04T06:53:21.664Z"
  },
  "Cappella תל אביב": {
   "lat": null,
@@ -108,6 +113,11 @@
   "lat": null,
   "lon": null,
   "checked": "2026-11-03T19:40:30.300Z"
+ },
+ "Carmel Market, הכרמל 35, תל אביב-יפו, , Tel Aviv, IL": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-04T06:52:52.389Z"
  },
  "CLOUD Space": {
   "lat": null,
@@ -132,7 +142,7 @@
  "Desire Club TLV": {
   "lat": null,
   "lon": null,
-  "checked": "2026-11-26T23:08:24.933Z"
+  "checked": "2026-12-04T06:53:35.803Z"
  },
  "Diddy mansion": {
   "lat": null,
@@ -184,10 +194,20 @@
   "lon": null,
   "checked": "2026-11-08T16:44:50.681Z"
  },
+ "Gan Hashlosha Sahna": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-04T06:52:58.018Z"
+ },
  "Habima Theatre": {
   "lat": 32.0727967,
   "lon": 34.7790242,
   "checked": "2026-10-28T16:44:48.654Z"
+ },
+ "Habima Theatre, שדרות תרס\"ט 2, תל אביב-יפו, -, Tel Aviv, IL": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-04T06:53:16.660Z"
  },
  "Halilit Live House - חלילית לייב האוס": {
   "lat": null,
@@ -379,6 +399,11 @@
   "lon": null,
   "checked": "2026-10-19T20:02:11.939Z"
  },
+ "Nahalat Binyamin St 1, נחלת בנימין 1, תל אביב-יפו, -, Tel Aviv, IL": {
+  "lat": 32.0683357,
+  "lon": 34.7700335,
+  "checked": "2026-12-04T06:53:43.846Z"
+ },
  "‏‎Nakhman St 3, Tel Aviv-Yafo‎‏, ‏‎68138 Jaffa, Israel‎‏": {
   "lat": null,
   "lon": null,
@@ -469,6 +494,11 @@
   "lon": null,
   "checked": "2026-11-17T13:41:25.208Z"
  },
+ "Tash and Tasha, מתחם התחנה, פרופסור יחזקאל קויפמן, תל אביב-יפו, -, Tel Aviv, IL": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-04T06:53:10.993Z"
+ },
  "TEDER.FM": {
   "lat": 32.0603754,
   "lon": 34.7694978,
@@ -478,6 +508,11 @@
   "lat": 32.1054141,
   "lon": 34.8084224,
   "checked": "2026-10-27T01:33:37.442Z"
+ },
+ "Tel Aviv Promenade, חוף אביב, -, Tel Aviv, IL": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-04T06:53:05.902Z"
  },
  "Tel Aviv University | אוניברסיטת תל-אביב": {
   "lat": 32.1037064,
@@ -518,6 +553,11 @@
   "lat": null,
   "lon": null,
   "checked": "2026-11-30T03:36:05.152Z"
+ },
+ "The Setai Tel Aviv, דוד רזיאל 22, תל אביב-יפו, 6802919, Tel Aviv, IL": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-04T06:53:26.896Z"
  },
  "The Spot Hostel Tel Aviv": {
   "lat": null,
@@ -707,7 +747,7 @@
  "אולם אסיא, מוזיאון תל אביב לאמנות, Sderot Sha'ul HaMelech 27, Tel Aviv-Jaffa// 6423931": {
   "lat": null,
   "lon": null,
-  "checked": "2026-11-26T14:07:10.622Z"
+  "checked": "2026-12-04T06:53:31.805Z"
  },
  "אולם בר-אוריין, קשת אילון": {
   "lat": null,
