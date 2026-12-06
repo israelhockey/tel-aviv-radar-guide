@@ -59,6 +59,11 @@
   "lon": null,
   "checked": "2026-10-27T14:45:07.262Z"
  },
+ "Arison Auditorium": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-06T03:22:04.067Z"
+ },
  "Art Club": {
   "lat": 32.0524617,
   "lon": 34.7678771,
@@ -128,6 +133,11 @@
   "lat": null,
   "lon": null,
   "checked": "2026-11-30T03:36:13.499Z"
+ },
+ "David Razi'el St, David Raziel 22-24, Tel Aviv-Jaffa, 68029, Tel Aviv, IL": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-06T03:22:12.325Z"
  },
  "Derech Jaffa 9, 65842 Tel Aviv, Israel": {
   "lat": null,
@@ -332,7 +342,7 @@
  "Lemmy rock bar tlv": {
   "lat": null,
   "lon": null,
-  "checked": "2026-10-28T22:44:08.041Z"
+  "checked": "2026-12-06T03:21:53.936Z"
  },
  "Lev HaIr": {
   "lat": null,
@@ -482,7 +492,7 @@
  "Shablul Jazz- שבלול ג'אז": {
   "lat": null,
   "lon": null,
-  "checked": "2026-11-28T21:49:07.380Z"
+  "checked": "2026-12-06T03:21:38.050Z"
  },
  "Shalvata TLV - שלוותה נמל תל אביב, התערוכה, תל אביב-יפו, ישראל": {
   "lat": null,
@@ -508,6 +518,11 @@
   "lat": 32.0603754,
   "lon": 34.7694978,
   "checked": "2026-11-16T06:55:22.232Z"
+ },
+ "Tel Aviv Center-Savidor Train Station - Platform 3/4 (רכבת סבידור מרכז - רציף 3/4)": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-06T03:21:47.820Z"
  },
  "Tel Aviv Convention Center": {
   "lat": 32.1054141,
@@ -783,6 +798,11 @@
   "lat": null,
   "lon": null,
   "checked": "2026-11-19T10:33:20.143Z"
+ },
+ "אוניברסיטת תל אביב- אולם סמולרש": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-06T03:21:32.764Z"
  },
  "אחד העם 70, Jaffa-Tel Aviv, Israel": {
   "lat": 32.065225,
@@ -1232,7 +1252,7 @@
  "מוזיאון העם היהודי בבית התפוצות, תל אביב, ישראל": {
   "lat": null,
   "lon": null,
-  "checked": "2026-11-29T03:08:07.003Z"
+  "checked": "2026-12-06T03:21:59.906Z"
  },
  "מוזיאון נחום גוטמן לאמנות": {
   "lat": null,
