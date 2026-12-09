@@ -319,6 +319,11 @@
   "lon": 34.750271,
   "checked": "2026-11-20T03:36:40.098Z"
  },
+ "Jaffa Port, Nemal Yafo, -, Tel Aviv, IL": {
+  "lat": 32.051821,
+  "lon": 34.75027,
+  "checked": "2026-12-09T04:56:02.253Z"
+ },
  "Jimmy Who?": {
   "lat": 32.062925,
   "lon": 34.771974,
@@ -448,6 +453,11 @@
   "lat": 32.0542705,
   "lon": 34.7518526,
   "checked": "2026-10-22T05:07:26.730Z"
+ },
+ "Ottoman Train Station": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-09T04:56:07.696Z"
  },
  "Ozen - אוזן": {
   "lat": null,
