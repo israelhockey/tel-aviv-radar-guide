@@ -87,7 +87,7 @@
  "Bar Giyora - בר גיורא": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-02T05:59:34.051Z"
+  "checked": "2026-12-09T21:28:19.164Z"
  },
  "Barby": {
   "lat": 32.0517979,
@@ -138,6 +138,11 @@
   "lat": null,
   "lon": null,
   "checked": "2026-12-07T03:40:39.108Z"
+ },
+ "DAVAI - תיאטרון דוואי": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-09T21:28:32.657Z"
  },
  "David Razi'el St, David Raziel 22-24, Tel Aviv-Jaffa, 68029, Tel Aviv, IL": {
   "lat": null,
@@ -207,7 +212,7 @@
  "Gagarin club TLV - גגרין": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-02T05:58:52.753Z"
+  "checked": "2026-12-09T21:28:37.742Z"
  },
  "Gan Dubnov": {
   "lat": null,
@@ -287,7 +292,7 @@
  "Hormesis (park amesila tel aviv, Tel Aviv, Israel)": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-02T05:59:38.381Z"
+  "checked": "2026-12-09T21:28:23.503Z"
  },
  "Immanuel Church": {
   "lat": null,
@@ -312,7 +317,7 @@
  "InterContinental David Tel Aviv, an IHG Hotel": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-02T05:59:44.323Z"
+  "checked": "2026-12-09T21:28:44.069Z"
  },
  "Jaffa Port": {
   "lat": 32.053985,
@@ -332,7 +337,7 @@
  "Keoss Studios": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-02T05:59:16.661Z"
+  "checked": "2026-12-09T21:27:41.398Z"
  },
  "King George 48, 6433701 Jaffa-Tel Aviv, Israel": {
   "lat": 32.073353,
@@ -497,7 +502,7 @@
  "Rotshild blvd 1, Tel Aviv, Israel": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-02T05:59:23.654Z"
+  "checked": "2026-12-09T21:27:48.713Z"
  },
  "Saadia Gaon 24": {
   "lat": 32.068118,
@@ -669,6 +674,11 @@
   "lon": 34.77479,
   "checked": "2026-12-03T07:57:54.619Z"
  },
+ "Yisra'el mi-Salant St 39, Tel Aviv-Yafo, 6687503, Israel": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-09T21:27:55.888Z"
+ },
  "Yom Tov Cafe": {
   "lat": 32.0690546,
   "lon": 34.7686751,
@@ -687,7 +697,7 @@
  "Авторские экскурсии по Израилю. Гид Светлана Фиалкова. Isravisit": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-02T06:00:03.282Z"
+  "checked": "2026-12-09T21:28:57.027Z"
  },
  "АНУ - Музей еврейского народа": {
   "lat": null,
@@ -697,7 +707,7 @@
  "Бейт-Ционей Америка — Зал «Марта», Daniel Frisch St 1, Tel Aviv-Yafo, Израиль": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-02T06:00:11.490Z"
+  "checked": "2026-12-09T21:29:11.105Z"
  },
  "Дача TLV": {
   "lat": null,
@@ -807,7 +817,7 @@
  "אולם ירון ירושלמי": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-02T05:59:28.395Z"
+  "checked": "2026-12-09T21:28:13.490Z"
  },
  "אולם מידטאון": {
   "lat": 32.061845,
@@ -817,7 +827,7 @@
  "אולפני המוג'ו": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-02T05:58:57.104Z"
+  "checked": "2026-12-09T21:28:27.481Z"
  },
  "אוניברסיטת רייכמן | מרכז חוסידמן": {
   "lat": null,
@@ -852,7 +862,7 @@
  "אנטאקראנה - פילוסופיה / קהילה / דרך": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-02T05:59:54.644Z"
+  "checked": "2026-12-09T21:28:48.252Z"
  },
  "אצטדיון בלומפילד": {
   "lat": 32.0518369,
@@ -1159,6 +1169,11 @@
   "lon": null,
   "checked": "2026-11-28T02:50:48.659Z"
  },
+ "הרב יצחק ידידיה פרנקל 2 תל אביב": {
+  "lat": 32.056999,
+  "lon": 34.767397,
+  "checked": "2026-12-09T21:27:59.046Z"
+ },
  "הרכבת 4, 6511602 תל אביב - יפו, ישראל": {
   "lat": 32.062894,
   "lon": 34.775667,
@@ -1167,7 +1182,7 @@
  "התיאטרון הקאמרי The Cameri Theatre": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-02T06:00:16.336Z"
+  "checked": "2026-12-09T21:29:06.484Z"
  },
  "התיבה Hateiva": {
   "lat": null,
@@ -1267,7 +1282,7 @@
  "מוזיאון ארץ ישראל אולם קלצ'קין": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-02T06:00:07.524Z"
+  "checked": "2026-12-09T21:29:01.781Z"
  },
  "מוזיאון ארץ ישראל תל אביב": {
   "lat": 32.102116,
@@ -1297,7 +1312,7 @@
  "מוזיאון תל אביב לאמנות - Tel Aviv Museum of Art": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-02T05:58:44.930Z"
+  "checked": "2026-12-09T21:28:04.415Z"
  },
  "מון צ׳ילד - Moon Child, תל אביב-יפו, ישראל": {
   "lat": null,
@@ -1447,7 +1462,7 @@
  "פאפאיתו papaito": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-02T05:59:58.612Z"
+  "checked": "2026-12-09T21:28:52.827Z"
  },
  "פארק התחנה תל אביב-יפו": {
   "lat": null,
@@ -1617,7 +1632,7 @@
  "תיאטרון הבימה - תל אביב": {
   "lat": null,
   "lon": null,
-  "checked": "2026-11-19T10:33:24.849Z"
+  "checked": "2026-12-09T21:28:09.683Z"
  },
  "תיאטרון הבית - Habait Theatre": {
   "lat": 32.0516172,
