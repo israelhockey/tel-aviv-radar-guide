@@ -167,7 +167,7 @@
  "Desire Club TLV": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-04T06:53:35.803Z"
+  "checked": "2026-12-11T23:48:58.711Z"
  },
  "Diddy mansion": {
   "lat": null,
@@ -242,7 +242,7 @@
  "Habima Theatre, שדרות תרס\"ט 2, תל אביב-יפו, -, Tel Aviv, IL": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-04T06:53:16.660Z"
+  "checked": "2026-12-11T23:48:27.735Z"
  },
  "Halilit Live House - חלילית לייב האוס": {
   "lat": null,
@@ -552,7 +552,7 @@
  "Tash and Tasha, מתחם התחנה, פרופסור יחזקאל קויפמן, תל אביב-יפו, -, Tel Aviv, IL": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-04T06:53:10.993Z"
+  "checked": "2026-12-11T23:48:07.439Z"
  },
  "TEDER.FM": {
   "lat": 32.0603754,
@@ -572,7 +572,7 @@
  "Tel Aviv Promenade, חוף אביב, -, Tel Aviv, IL": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-04T06:53:05.902Z"
+  "checked": "2026-12-11T23:48:22.234Z"
  },
  "Tel Aviv University | אוניברסיטת תל-אביב": {
   "lat": 32.1037064,
@@ -599,6 +599,11 @@
   "lon": 34.773859,
   "checked": "2026-11-28T13:22:31.707Z"
  },
+ "Tel Aviv, Old Jaffa": {
+  "lat": 32.0554233,
+  "lon": 34.755636,
+  "checked": "2026-12-11T23:48:18.351Z"
+ },
  "Tel-Aviv, Israel": {
   "lat": 32.0701863,
   "lon": 34.7940294,
@@ -617,7 +622,7 @@
  "The Setai Tel Aviv, דוד רזיאל 22, תל אביב-יפו, 6802919, Tel Aviv, IL": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-04T06:53:26.896Z"
+  "checked": "2026-12-11T23:48:39.470Z"
  },
  "The Spot Hostel Tel Aviv": {
   "lat": null,
@@ -637,7 +642,7 @@
  "The Wave Club": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-04T17:12:23.099Z"
+  "checked": "2026-12-11T23:48:11.902Z"
  },
  "The Wave Club - שבח 1 פינת יד חרוצים": {
   "lat": null,
@@ -667,7 +672,7 @@
  "Ukrainian Cultural Center in Tel Aviv": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-04T17:12:44.644Z"
+  "checked": "2026-12-11T23:48:49.803Z"
  },
  "vital 1, tel aviv-yafo, Тель-Авив, Израиль": {
   "lat": 32.0570791,
@@ -678,6 +683,11 @@
   "lat": null,
   "lon": null,
   "checked": "2026-12-10T10:33:56.238Z"
+ },
+ "Yafo Culture Well House (Beit HaBe'er)": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-11T23:48:44.407Z"
  },
  "Yehuda ha Levi 21 tel aviv": {
   "lat": 32.06158,
@@ -707,7 +717,7 @@
  "ZOA Tel Aviv - בית ציוני אמריקה": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-04T17:12:50.355Z"
+  "checked": "2026-12-11T23:49:08.302Z"
  },
  "Авторские экскурсии по Израилю. Гид Светлана Фиалкова. Isravisit": {
   "lat": null,
@@ -817,7 +827,7 @@
  "אולם אסיא, מוזיאון תל אביב לאמנות, Sderot Sha'ul HaMelech 27, Tel Aviv-Jaffa// 6423931": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-04T06:53:31.805Z"
+  "checked": "2026-12-11T23:48:54.362Z"
  },
  "אולם בר-אוריין, קשת אילון": {
   "lat": null,
@@ -867,7 +877,7 @@
  "אמפי תל אביב גני יהושע": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-03T07:57:42.180Z"
+  "checked": "2026-12-11T23:48:17.117Z"
  },
  "אנו - מוזיאון העם היהודי (Tel Aviv, Israel)": {
   "lat": 32.1139956,
@@ -948,6 +958,11 @@
   "lat": 32.0507487,
   "lon": 34.7487999,
   "checked": "2026-10-23T00:46:38.823Z"
+ },
+ "בית הפלמ\"ח - תל אביב": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-11T23:49:03.440Z"
  },
  "בית יד לבנים תל אביב": {
   "lat": 32.0917878,
@@ -1522,7 +1537,7 @@
  "קאלאס, תל אביב": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-04T17:12:56.491Z"
+  "checked": "2026-12-11T23:49:18.866Z"
  },
  "קאמל קומדי קלאב": {
   "lat": 32.062263,
@@ -1532,7 +1547,7 @@
  "קומדי בר תל אביב": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-04T17:12:18.412Z"
+  "checked": "2026-12-11T23:48:34.598Z"
  },
  "קלישר 5, 6525703 תל אביב - יפו, ישראל": {
   "lat": 32.066807,
@@ -1577,7 +1592,7 @@
  "רדינג 3 - בית להופעות חיות": {
   "lat": null,
   "lon": null,
-  "checked": "2026-11-19T10:33:02.880Z"
+  "checked": "2026-12-11T23:49:24.071Z"
  },
  "‎רחוב מקווה ישראל 18 תל אביב‎, 6511515 Tel Aviv, Israel": {
   "lat": null,
@@ -1677,7 +1692,7 @@
  "תיאטרון ניקו ניתאי, תל גיבורים 5 תל אביב.": {
   "lat": null,
   "lon": null,
-  "checked": "2026-11-25T21:53:12.843Z"
+  "checked": "2026-12-11T23:49:13.054Z"
  },
  "תיאטרון צוותא תל אביב - צוותא 2 שלמה אבן גבירול 30, תל אביב": {
   "lat": null,
