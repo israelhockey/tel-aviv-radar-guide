@@ -199,6 +199,11 @@
   "lon": null,
   "checked": "2026-10-24T16:08:20.993Z"
  },
+ "Elizabeth Bergner Street, 8 (behind the building in the yard),Jaffa 6801414, Jaffa, Israel": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-11T06:00:45.436Z"
+ },
  "Etzel Museum, גן צ'רלס קלור, נחום גולדמן 2, תל אביב-יפו, , Tel Aviv, IL": {
   "lat": null,
   "lon": null,
@@ -1153,6 +1158,11 @@
   "lat": 32.109123,
   "lon": 34.8108488,
   "checked": "2026-11-25T11:31:13.079Z"
+ },
+ "המכון הצרפתי בתל אביב": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-11T06:00:49.565Z"
  },
  "המקצוע 6": {
   "lat": 32.060512,
