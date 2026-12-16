@@ -1,0 +1,25 @@
+name: Send emails
+# Morning address alerts (Mon–Sat) and the Sunday roundup, after the nightly city refresh (02:41 UTC).
+# The function remembers who got what each day, so a re-run never sends twice.
+on:
+  schedule:
+    - cron: "20 4 * * 1-6"  # 06:20 Israel (07:20 in summer), Monday to Saturday
+    - cron: "20 5 * * 0"    # Sunday roundup, 07:20 Israel
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: daily or weekly
+        default: daily
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call the email function
+        env:
+          KEY: ${{ secrets.CRON_SECRET }}
+        run: |
+          MODE="${{ github.event.inputs.mode }}"
+          if [ -z "$MODE" ]; then
+            if [ "${{ github.event.schedule }}" = "20 5 * * 0" ]; then MODE=weekly; else MODE=daily; fi
+          fi
+          curl -sS --fail-with-body -m 280 "https://gvkcoqrlhdjgbfcptphx.supabase.co/functions/v1/email-alerts?mode=$MODE&key=$KEY"

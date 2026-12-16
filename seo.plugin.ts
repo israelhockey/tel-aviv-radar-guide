@@ -93,7 +93,7 @@ export const seoPages = (): Plugin => {
           .map((p) => `  <url><loc>${esc(`${site}${p.path}`)}</loc><lastmod>${p.lastmod ?? day}</lastmod>${p.changefreq ? `<changefreq>${p.changefreq}</changefreq>` : ""}${p.priority != null ? `<priority>${p.priority.toFixed(1)}</priority>` : ""}</url>`)
           .join("\n")}\n</urlset>\n`;
         fs.writeFileSync(path.join(outDir, "sitemap.xml"), sitemap);
-        fs.writeFileSync(path.join(outDir, "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /auth\n\nSitemap: ${site}/sitemap.xml\n`);
+        fs.writeFileSync(path.join(outDir, "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /auth\nDisallow: /manage\n\nSitemap: ${site}/sitemap.xml\n`);
         console.log(`[seo] wrote ${seen.size} pages and sitemap.xml in ${Date.now() - started} ms`);
       } catch (err) {
         // Never break the site build over SEO pages.

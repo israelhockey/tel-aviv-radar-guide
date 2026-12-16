@@ -2,8 +2,17 @@
 // several addresses (up to 5) and choose instant alerts or a weekly digest.
 // It only ever adds or updates: nothing about a subscriber is returned to the caller.
 import { adminClient, corsHeaders, ok, err } from "../_shared/utils.ts";
+import { sendWelcome } from "../_shared/welcome.ts";
 
-type Alert = { label: string; lat: number; lon: number; radius: number; kinds?: string[]; created?: string };
+// New sign-ups, and people who never confirmed (at most once an hour), get the confirm email.
+const welcome = async (sb: ReturnType<typeof adminClient>, id: string, email: string, prefs: Record<string, unknown>) => {
+  const last = Date.parse(String(prefs.welcome_sent_at ?? "")) || 0;
+  if (Date.now() - last < 3600e3) return;
+  const r = await sendWelcome({ id, email, lang: prefs.lang === "he" ? "he" : "en", name: prefs.name as string | undefined, alerts: (prefs.alerts as Alert[]) ?? [], frequency: String(prefs.frequency ?? "instant") });
+  if (r.ok) await sb.from("subscribers").update({ preferences: { ...prefs, welcome_sent_at: new Date().toISOString() } }).eq("id", id);
+};
+
+import type { Alert } from "../_shared/mail.ts";
 const MAX = 5;
 
 Deno.serve(async (req) => {
@@ -30,10 +39,12 @@ Deno.serve(async (req) => {
     };
 
     const sb = adminClient();
-    const { data: row } = await sb.from("subscribers").select("id, preferences").eq("email", email).maybeSingle();
+    const { data: row } = await sb.from("subscribers").select("id, preferences, status, confirmed_at").eq("email", email).maybeSingle();
     if (!row) {
-      const { error } = await sb.from("subscribers").insert({ email, source, preferences: { name, phone, lang, frequency, consent, newsletter: !!body.newsletter, alerts: alert ? [alert] : [] } });
-      if (error) return err("could not save", 500);
+      const preferences = { name, phone, lang, frequency, consent, newsletter: !!body.newsletter, alerts: alert ? [alert] : [] };
+      const { data: created, error } = await sb.from("subscribers").insert({ email, source, preferences }).select("id").single();
+      if (error || !created) return err("could not save", 500);
+      await welcome(sb, created.id, email, preferences).catch((e) => console.error("welcome", e));
       return ok({ ok: true, count: 1 });
     }
     const prefs = (row.preferences ?? {}) as Record<string, unknown>;
@@ -42,8 +53,12 @@ Deno.serve(async (req) => {
     const same = (x: Alert) => !!alert && Math.abs(x.lat - alert.lat) < 0.0003 && Math.abs(x.lon - alert.lon) < 0.0003;
     const next = alert ? [...alerts.filter((x) => !same(x)), alert] : alerts;
     if (next.length > MAX) return ok({ ok: false, full: true, count: alerts.length });
-    const { error } = await sb.from("subscribers").update({ preferences: { ...prefs, ...(name ? { name } : {}), ...(phone ? { phone } : {}), lang, frequency, ...(consent ? { consent } : {}), newsletter: !!body.newsletter || !!prefs.newsletter, alerts: next } }).eq("id", row.id);
+    const merged = { ...prefs, ...(name ? { name } : {}), ...(phone ? { phone } : {}), lang, frequency, ...(consent ? { consent } : {}), newsletter: !!body.newsletter || !!prefs.newsletter, alerts: next };
+    // Signing up again after unsubscribing turns emails back on, but only after they confirm again.
+    const again = row.status === "unsubscribed";
+    const { error } = await sb.from("subscribers").update({ preferences: merged, ...(again ? { status: "active", confirmed_at: null } : {}) }).eq("id", row.id);
     if (error) return err("could not save", 500);
+    if (again || !row.confirmed_at) await welcome(sb, row.id, email, merged).catch((e) => console.error("welcome", e));
     return ok({ ok: true, count: next.length });
   } catch {
     return err("bad request");

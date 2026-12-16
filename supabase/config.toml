@@ -4,3 +4,9 @@ verify_jwt = false
 
 [functions.alerts-subscribe]
 verify_jwt = false
+
+[functions.email-link]
+verify_jwt = false
+
+[functions.email-alerts]
+verify_jwt = false

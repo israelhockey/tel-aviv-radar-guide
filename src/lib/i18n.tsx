@@ -463,6 +463,9 @@ const I18nContext = createContext<Ctx | null>(null);
 
 const readStored = (): Lang => {
   try {
+    // Links in our emails carry ?lang=he|en so they open in the reader's language.
+    const q = typeof window !== "undefined" ? new URLSearchParams(window.location.search).get("lang") : null;
+    if (q === "he" || q === "en") { localStorage.setItem("radar.lang", q); return q; }
     const v = localStorage.getItem("radar.lang");
     if (v === "he" || v === "en") return v;
   } catch { /* storage unavailable */ }
