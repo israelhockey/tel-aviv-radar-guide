@@ -42,7 +42,7 @@ const Report = () => {
   const fmt = (ms?: number) => (ms ? new Intl.DateTimeFormat(he ? "he-IL" : "en-GB", { month: "short", year: "numeric", timeZone: "Asia/Jerusalem" }).format(new Date(ms)) : null);
   const checkUrl = `/check?lat=${lat}&lon=${lon}&r=${radius}${label ? `&a=${encodeURIComponent(label)}` : ""}`;
 
-  useEffect(() => { document.title = `${L("Address report", "דוח כתובת")}: ${label || "…"} · Discover Tel Aviv`; }, [label, lang]);
+  useEffect(() => { document.title = `${L("Address report", "דוח כתובת")}: ${label || "…"} · Tel Aviv Near Me`; }, [label, lang]);
 
   if (!valid) return <SiteLayout><div className="container-page py-16"><p className="text-[18px]">{L("Pick an address first.", "בחרו כתובת קודם.")} <Link to="/check" className="text-sea font-bold underline">{L("Check an address", "בדיקת כתובת")}</Link></p></div></SiteLayout>;
   const style = sum ? IMPACT_STYLE[sum.level] : IMPACT_STYLE.none;
@@ -155,7 +155,7 @@ const Report = () => {
 
         <footer className="mt-8 border-t border-border pt-3 text-[12px] text-muted-foreground">
           <p>{L("Source: City of Tel Aviv-Yafo open map data, updated nightly. The score is our estimate, not an official assessment. Check official documents on the city's building archive.", "מקור: המידע הפתוח של עיריית תל אביב-יפו, מתעדכן מדי לילה. הציון הוא הערכה שלנו ולא חוות דעת רשמית. למסמכים רשמיים ראו את ארכיון הבניין העירוני.")}</p>
-          <p className="mt-1">Discover Tel Aviv · {typeof window !== "undefined" ? window.location.href : ""}</p>
+          <p className="mt-1">Tel Aviv Near Me · {typeof window !== "undefined" ? window.location.href : ""}</p>
         </footer>
       </div>
     </SiteLayout>

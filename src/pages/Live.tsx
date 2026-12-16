@@ -120,7 +120,7 @@ const Live = () => {
   const { phase } = useTheme();
 
   useEffect(() => {
-    document.title = lang === "he" ? "מפה חיה · Discover Tel Aviv" : "Live map · Discover Tel Aviv";
+    document.title = lang === "he" ? "מפה חיה · Tel Aviv Near Me" : "Live map · Tel Aviv Near Me";
   }, [lang]);
 
   useEffect(() => {

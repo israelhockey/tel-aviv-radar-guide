@@ -34,7 +34,7 @@ const Now = () => {
   const pick = (cats: string[]) => all.filter((a) => cats.includes(a.category) && !used.has(a.slug));
 
   useEffect(() => {
-    document.title = lang === "he" ? "מה בונים לידך? היתרי בניה ואתרי בניה לפי כתובת · Discover Tel Aviv" : "What's being built near you? Tel Aviv building permits and construction by address · Discover Tel Aviv";
+    document.title = lang === "he" ? "מה בונים לידך? היתרי בניה ואתרי בניה לפי כתובת · Tel Aviv Near Me" : "What's being built near you? Tel Aviv building permits and construction by address · Tel Aviv Near Me";
   }, [lang]);
 
   return (

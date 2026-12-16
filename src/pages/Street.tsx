@@ -57,7 +57,7 @@ const StreetIndex = () => {
   const list = useMemo(() => [...streetIndex(streets.data ?? []).values()]
     .filter((s) => !f || s.he.includes(f) || (streetName(s) ?? "").toLowerCase().includes(f.toLowerCase()))
     .sort((a, b) => (he ? a.he.localeCompare(b.he, "he") : (streetName(a) ?? "").localeCompare(streetName(b) ?? ""))), [streets.data, f, he]);
-  useEffect(() => { document.title = he ? "בניה לפי רחוב בתל אביב · Discover Tel Aviv" : "Construction by street in Tel Aviv · Discover Tel Aviv"; }, [he]);
+  useEffect(() => { document.title = he ? "בניה לפי רחוב בתל אביב · Tel Aviv Near Me" : "Construction by street in Tel Aviv · Tel Aviv Near Me"; }, [he]);
   return (
     <SiteLayout>
       <section className="bg-[#0057ff] text-white">
@@ -98,7 +98,7 @@ const StreetPage = () => {
   const hood = street ? neighbourhoodOf(street) : null;
 
   useEffect(() => {
-    if (street) document.title = he ? `בניה ברחוב ${street.he}, תל אביב: היתרים ואתרי בניה · Discover Tel Aviv` : `Construction on ${streetName(street)}, Tel Aviv: permits and building sites · Discover Tel Aviv`;
+    if (street) document.title = he ? `בניה ברחוב ${street.he}, תל אביב: היתרים ואתרי בניה · Tel Aviv Near Me` : `Construction on ${streetName(street)}, Tel Aviv: permits and building sites · Tel Aviv Near Me`;
   }, [street, he]);
 
   if (streets.isLoading) return <SiteLayout><div className="container-page py-16"><div className="h-60 rounded-xl bg-secondary animate-pulse" /></div></SiteLayout>;

@@ -1,7 +1,7 @@
 // One-off helper for design mockups: downloads images (direct URLs, or the lead photo of a
 // Wikipedia article) into ./grab. Used by .github/workflows/grab-assets.yml.
 import { mkdir, writeFile } from "node:fs/promises";
-const UA = "TLV-Radar/1.0 (free public city guide)";
+const UA = "TelAvivNearMe/1.0 (free public city guide)";
 const items = (process.env.ITEMS || "").split(/\s+/).filter(Boolean);
 await mkdir("grab", { recursive: true });
 for (const it of items) {

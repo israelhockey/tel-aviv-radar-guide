@@ -23,7 +23,7 @@ const Jobs = () => {
   const [tlvOnly, setTlvOnly] = useState(false);
 
   useEffect(() => {
-    document.title = lang === "he" ? "משרות · Discover Tel Aviv" : "Jobs · Discover Tel Aviv";
+    document.title = lang === "he" ? "משרות · Tel Aviv Near Me" : "Jobs · Tel Aviv Near Me";
   }, [lang]);
 
   const list = useMemo(() => {

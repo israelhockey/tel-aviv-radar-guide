@@ -214,7 +214,7 @@ const Check = () => {
   useEffect(() => {
     if (valid && !params.get("a")) nearestAddress(lat, lon).then((a) => a && setLabel(he ? a.label : a.labelEn ?? a.label)).catch(() => undefined);
   }, [lat, lon, valid]);
-  useEffect(() => { document.title = `${label || L("Your address", "הכתובת שלך")}: ${L("construction and permits nearby", "בניה והיתרים בסביבה")} · Discover Tel Aviv`; }, [label, lang]);
+  useEffect(() => { document.title = `${label || L("Your address", "הכתובת שלך")}: ${L("construction and permits nearby", "בניה והיתרים בסביבה")} · Tel Aviv Near Me`; }, [label, lang]);
 
   const streets = useQuery({ queryKey: ["street-names"], queryFn: streetNames, staleTime: Infinity, enabled: lang === "en" });
   const [sort, setSort] = useState<"near" | "impact">("impact");

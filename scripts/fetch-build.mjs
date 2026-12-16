@@ -12,7 +12,7 @@ const page = async (layer, fields, offset) => {
   const u = `${GIS}/${layer}/query?where=1%3D1&outFields=${fields}&returnGeometry=true&outSR=4326&geometryPrecision=5&orderByFields=${fields.split(",")[0]}&resultOffset=${offset}&resultRecordCount=1000&f=json`;
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
-      const res = await fetch(u, { headers: { "user-agent": "DiscoverTelAviv/1.0 (+https://tel-aviv-radar-guide.lovable.app)" } });
+      const res = await fetch(u, { headers: { "user-agent": "TelAvivNearMe/1.0 (+https://telavivnearme.com)" } });
       const j = await res.json();
       if (j.error) throw new Error(j.error.message);
       return j;

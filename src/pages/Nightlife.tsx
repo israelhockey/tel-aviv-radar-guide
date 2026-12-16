@@ -26,7 +26,7 @@ const Nightlife = () => {
   const places = usePlaces();
   const photos = useFoodPhotos();
   const events = useEventsFeed();
-  useEffect(() => { document.title = `${he ? "חיי לילה" : "Nightlife"} · Discover Tel Aviv`; }, [he]);
+  useEffect(() => { document.title = `${he ? "חיי לילה" : "Nightlife"} · Tel Aviv Near Me`; }, [he]);
 
   const bars = useMemo(() => {
     const all = (places.data ?? []).filter((p) => ["bar", "pub", "biergarten"].includes(p.kind) && p.name);

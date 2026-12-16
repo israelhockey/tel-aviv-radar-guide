@@ -5,9 +5,9 @@ import { useI18n } from "@/lib/i18n";
 
 // About us, how the site makes money, and privacy: in plain words.
 const EN = {
-  title: "About Discover Tel Aviv",
+  title: "About Tel Aviv Near Me",
   about: [
-    "Discover Tel Aviv is a free, independent guide to Tel Aviv-Yafo: what's on, where to eat and drink, the beach, getting around, and the city as it is right now.",
+    "Tel Aviv Near Me is a free, independent guide to Tel Aviv-Yafo: what's on, where to eat and drink, the beach, getting around, and the city as it is right now.",
     "Our live data comes from open sources: the City of Tel Aviv-Yafo's public map service (events, parking, beaches, shuttles), OpenStreetMap contributors (places and opening hours), Open-Meteo (weather and sea), Hebcal (Shabbat and holidays), public ticketing listings and news outlets' public feeds. Photos are from Wikimedia Commons and credited where they appear.",
     "Our guides are written by us. Nobody pays to be included in a guide, and we never accept payment for a recommendation.",
   ],
@@ -31,9 +31,9 @@ const EN = {
 };
 
 const HE: typeof EN = {
-  title: "על Discover Tel Aviv",
+  title: "על Tel Aviv Near Me",
   about: [
-    "Discover Tel Aviv הוא מדריך חינמי ועצמאי לתל אביב-יפו: מה קורה, איפה לאכול ולשתות, הים, התחבורה, והעיר כמו שהיא עכשיו.",
+    "Tel Aviv Near Me הוא מדריך חינמי ועצמאי לתל אביב-יפו: מה קורה, איפה לאכול ולשתות, הים, התחבורה, והעיר כמו שהיא עכשיו.",
     "הנתונים החיים מגיעים ממקורות פתוחים: שירות המפות הציבורי של עיריית תל אביב-יפו (אירועים, חניה, חופים, שאטלים), תורמי OpenStreetMap (מקומות ושעות), Open-Meteo (מזג אוויר וים), Hebcal (שבת וחגים), רשימות כרטוס ציבוריות ופידים ציבוריים של אתרי חדשות. התמונות מוויקישיתוף, עם קרדיט במקום.",
     "את המדריכים אנחנו כותבים. אף אחד לא משלם כדי להיכלל במדריך, ואנחנו לא מקבלים תשלום על המלצה.",
   ],
@@ -60,7 +60,7 @@ const About = () => {
   const { lang } = useI18n();
   const c = lang === "he" ? HE : EN;
   useEffect(() => {
-    document.title = `${c.title} · Discover Tel Aviv`;
+    document.title = `${c.title} · Tel Aviv Near Me`;
     const id = window.location.hash.slice(1);
     if (id) document.getElementById(id)?.scrollIntoView();
   }, [c.title]);

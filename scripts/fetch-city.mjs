@@ -4,7 +4,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 
 const GIS = "https://gisn.tel-aviv.gov.il/arcgis/rest/services/IView2/MapServer";
-const UA = "Mozilla/5.0 (compatible; TLV-Radar/1.0; free public city guide)";
+const UA = "Mozilla/5.0 (compatible; TelAvivNearMe/1.0; free public city guide)";
 
 const query = async (layer, fields = "*") => {
   const u = `${GIS}/${layer}/query?where=1%3D1&outFields=${encodeURIComponent(fields)}&outSR=4326&f=json`;

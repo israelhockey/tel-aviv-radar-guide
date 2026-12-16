@@ -14,7 +14,7 @@ const fetchOverpass = async () => {
     try {
       const res = await fetch(url, {
         method: "POST",
-        headers: { "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "Discover-Tel-Aviv/1.0 (free public city guide)" },
+        headers: { "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "TelAvivNearMe/1.0 (free public city guide)" },
         body: `data=${encodeURIComponent(QUERY)}`,
       });
       if (!res.ok) throw new Error(`${url} ${res.status}`);

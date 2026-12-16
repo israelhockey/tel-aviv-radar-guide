@@ -60,7 +60,7 @@ const Beach = () => {
   const photos = useFoodPhotos();
 
   useEffect(() => {
-    document.title = lang === "he" ? "חופים · Discover Tel Aviv" : "Beaches · Discover Tel Aviv";
+    document.title = lang === "he" ? "חופים · Tel Aviv Near Me" : "Beaches · Tel Aviv Near Me";
   }, [lang]);
 
   const days = useMemo(() => {

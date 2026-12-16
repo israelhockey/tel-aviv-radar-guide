@@ -15,7 +15,7 @@ const NoiseRules = () => {
   const L = (en: string, h: string) => (he ? h : en);
 
   useEffect(() => {
-    document.title = L("Construction noise rules in Tel Aviv: hours, your rights and how to complain · Discover Tel Aviv", "רעש בניה בתל אביב: שעות מותרות, הזכויות שלך ואיך מתלוננים · Discover Tel Aviv");
+    document.title = L("Construction noise rules in Tel Aviv: hours, your rights and how to complain · Tel Aviv Near Me", "רעש בניה בתל אביב: שעות מותרות, הזכויות שלך ואיך מתלוננים · Tel Aviv Near Me");
     const id = "noise-faq-ld";
     document.getElementById(id)?.remove();
     const s = document.createElement("script");

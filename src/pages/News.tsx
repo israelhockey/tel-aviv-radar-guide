@@ -12,7 +12,7 @@ const News = () => {
   const { data, isLoading, isError } = useNewsFeed();
 
   useEffect(() => {
-    document.title = lang === "he" ? "חדשות · Discover Tel Aviv" : "News · Discover Tel Aviv";
+    document.title = lang === "he" ? "חדשות · Tel Aviv Near Me" : "News · Tel Aviv Near Me";
   }, [lang]);
 
   const groups = useMemo(() => {

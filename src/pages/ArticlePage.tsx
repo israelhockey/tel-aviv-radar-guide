@@ -19,7 +19,7 @@ const ArticlePage = () => {
   const cover = usePhoto(a?.cover, a?.slug);
 
   useEffect(() => {
-    if (a) document.title = `${a.title} · Discover Tel Aviv`;
+    if (a) document.title = `${a.title} · Tel Aviv Near Me`;
     window.scrollTo(0, 0);
   }, [a]);
 

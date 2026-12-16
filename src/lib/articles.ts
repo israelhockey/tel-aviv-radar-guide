@@ -44,7 +44,7 @@ const parse = (path: string, raw: string): Article => {
     cover: meta.cover,
     date: meta.date || "2026-10-19",
     updated: meta.updated,
-    author: meta.author || "Discover Tel Aviv",
+    author: meta.author || "Tel Aviv Near Me",
     tags: (meta.tags || "").split(",").map((t) => t.trim()).filter(Boolean),
     featured: meta.featured === "true",
     lang: meta.lang === "he" ? "he" : "en",

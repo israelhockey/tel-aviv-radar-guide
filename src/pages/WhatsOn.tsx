@@ -124,7 +124,7 @@ const WhatsOn = () => {
   const { data, isLoading, isError } = useEventsFeed();
 
   useEffect(() => {
-    document.title = lang === "he" ? "מה קורה · Discover Tel Aviv" : "What's on · Discover Tel Aviv";
+    document.title = lang === "he" ? "מה קורה · Tel Aviv Near Me" : "What's on · Tel Aviv Near Me";
   }, [lang]);
 
   // A quiet night: open on the next 7 days instead of an empty list (unless a range was asked for).

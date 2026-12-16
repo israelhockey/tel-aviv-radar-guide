@@ -61,7 +61,7 @@ export const seoPages = (): Plugin => {
             `<title>${esc(p.title)}</title>`,
             `<meta name="description" content="${esc(p.description)}" />`,
             `<link rel="canonical" href="${esc(url)}" />`,
-            `<meta property="og:site_name" content="Discover Tel Aviv" />`,
+            `<meta property="og:site_name" content="Tel Aviv Near Me" />`,
             `<meta property="og:title" content="${esc(p.title)}" />`,
             `<meta property="og:description" content="${esc(p.description)}" />`,
             `<meta property="og:type" content="${p.type ?? "website"}" />`,

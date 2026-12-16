@@ -25,7 +25,7 @@ const EventPage = () => {
   const e = events.data?.events.find((x) => eventSlug(x) === slug);
 
   useEffect(() => {
-    if (e) document.title = `${e.title} · Discover Tel Aviv`;
+    if (e) document.title = `${e.title} · Tel Aviv Near Me`;
     window.scrollTo(0, 0);
   }, [e]);
 

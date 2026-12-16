@@ -18,7 +18,7 @@ const Weekend = () => {
   const shabbat = useShabbat(lang);
 
   useEffect(() => {
-    document.title = lang === "he" ? "סוף השבוע · Discover Tel Aviv" : "This weekend · Discover Tel Aviv";
+    document.title = lang === "he" ? "סוף השבוע · Tel Aviv Near Me" : "This weekend · Tel Aviv Near Me";
   }, [lang]);
 
   const weekend = useMemo(() => (events.data?.events ?? []).filter((e) => inRange(e.start, e.end, "weekend")), [events.data]);

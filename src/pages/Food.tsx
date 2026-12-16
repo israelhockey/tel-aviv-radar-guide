@@ -54,7 +54,7 @@ const Food = () => {
   const [limit, setLimit] = useState(24);
 
   useEffect(() => {
-    document.title = lang === "he" ? "אוכל ושתייה · Discover Tel Aviv" : "Food & drink · Discover Tel Aviv";
+    document.title = lang === "he" ? "אוכל ושתייה · Tel Aviv Near Me" : "Food & drink · Tel Aviv Near Me";
   }, [lang]);
   useEffect(() => {
     const id = setInterval(() => setTick((n) => n + 1), 60_000);

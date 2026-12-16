@@ -40,7 +40,7 @@ const Compare = () => {
   // Only call one "quietest" when it's clearly ahead of the rest.
   const best = ready && Math.min(...scores) <= [...scores].sort((a, b) => a - b)[1] - 0.3 ? scores.indexOf(Math.min(...scores)) : -1;
 
-  useEffect(() => { document.title = `${L("Compare apartments: construction and noise", "השוואת דירות: בניה ורעש")} · Discover Tel Aviv`; }, [lang]);
+  useEffect(() => { document.title = `${L("Compare apartments: construction and noise", "השוואת דירות: בניה ורעש")} · Tel Aviv Near Me`; }, [lang]);
 
   const rows: { en: string; he: string; v: (s: Summary) => string | number }[] = [
     { en: "Permit requests under review", he: "בקשות היתר בבדיקה", v: (s) => s.review },

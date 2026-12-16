@@ -36,7 +36,7 @@ const PlacePage = () => {
   const name = p ? (lang === "en" && p.nameEn) || p.name : "";
 
   useEffect(() => {
-    if (p) document.title = `${name} · Discover Tel Aviv`;
+    if (p) document.title = `${name} · Tel Aviv Near Me`;
     window.scrollTo(0, 0);
   }, [p, name]);
 

@@ -32,7 +32,7 @@ const Search = () => {
   const events = useEventsFeed();
   const hotels = useHotels();
 
-  useEffect(() => { document.title = `${q0 ? `${q0} · ` : ""}${L("Search", "חיפוש")} · Discover Tel Aviv`; }, [q0, lang]);
+  useEffect(() => { document.title = `${q0 ? `${q0} · ` : ""}${L("Search", "חיפוש")} · Tel Aviv Near Me`; }, [q0, lang]);
 
   const res = useMemo(() => {
     const words = norm(q0).split(" ").filter(Boolean);

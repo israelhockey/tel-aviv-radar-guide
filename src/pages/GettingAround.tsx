@@ -24,7 +24,7 @@ const GettingAround = () => {
   const traffic = useTraffic();
 
   useEffect(() => {
-    document.title = lang === "he" ? "התניידות בעיר · Discover Tel Aviv" : "Getting around · Discover Tel Aviv";
+    document.title = lang === "he" ? "התניידות בעיר · Tel Aviv Near Me" : "Getting around · Tel Aviv Near Me";
   }, [lang]);
 
   const bikes = docks.data?.reduce((n, d) => n + d.bikes + d.ebikes, 0) ?? null;

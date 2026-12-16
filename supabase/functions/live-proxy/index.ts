@@ -45,7 +45,7 @@ Deno.serve(async (req) => {
       method,
       body: method === "POST" ? String(body ?? "") : undefined,
       headers: {
-        "User-Agent": "TLV-Radar/1.0 (free public city guide)",
+        "User-Agent": "TelAvivNearMe/1.0 (free public city guide)",
         ...(method === "POST" ? { "Content-Type": contentType ?? "application/x-www-form-urlencoded" } : {}),
       },
     });

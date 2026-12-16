@@ -6,7 +6,7 @@
 // We never copy article bodies or event descriptions.
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 
-const UA = "Mozilla/5.0 (compatible; TLV-Radar/1.0; free public city guide)";
+const UA = "Mozilla/5.0 (compatible; TelAvivNearMe/1.0; free public city guide)";
 const BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36";
 
 const get = async (url, ua = BROWSER_UA) => {
@@ -453,7 +453,7 @@ const geocodeVenues = async (events) => {
       u.searchParams.set("viewbox", "34.735,32.135,34.83,32.025");
       u.searchParams.set("bounded", "1");
       try {
-        const res = await fetch(u, { headers: { "User-Agent": "TLV-Radar/1.0 (free public city guide; github.com/israelhockey)" } });
+        const res = await fetch(u, { headers: { "User-Agent": "TelAvivNearMe/1.0 (free public city guide; github.com/israelhockey)" } });
         const rows = res.ok ? await res.json() : [];
         // A match on the city or a whole district is no better than not knowing: skip it.
         const r0 = rows[0];

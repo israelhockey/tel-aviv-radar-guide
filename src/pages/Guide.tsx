@@ -39,7 +39,7 @@ const Guide = () => {
   const L = (x: T) => (lang === "he" ? x.he : x.en);
 
   useEffect(() => {
-    document.title = lang === "he" ? "מדריך לעיר · Discover Tel Aviv" : "City guide · Discover Tel Aviv";
+    document.title = lang === "he" ? "מדריך לעיר · Tel Aviv Near Me" : "City guide · Tel Aviv Near Me";
   }, [lang]);
 
   const counts: [number | undefined, T, string][] = [

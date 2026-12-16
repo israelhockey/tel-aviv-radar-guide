@@ -75,8 +75,9 @@ const photoFor = (d: Data, spec?: string, seed = ""): Photo | undefined => {
 };
 
 const NAV: [string, string][] = [
-  ["What's on", "/events"], ["Food", "/food"], ["Beach", "/beach"], ["Magazine", "/magazine"], ["Hotels", "/hotels"],
-  ["Walking tours", "/walks"], ["Neighbourhoods", "/area"], ["Construction by street", "/street"], ["Live map", "/live"], ["News", "/news"], ["Jobs", "/jobs"],
+  ["Check an address", "/check"], ["Construction by street", "/street"], ["Neighbourhoods", "/area"], ["What's on", "/events"],
+  ["Food & drink", "/food"], ["Guides", "/magazine"], ["Compare apartments", "/compare"], ["Noise rules", "/construction-noise-rules"],
+  ["Beach", "/beach"], ["Hotels", "/hotels"], ["Live map", "/live"], ["News", "/news"],
 ];
 const frame = (inner: string) =>
   `<div class="container-page py-8"><nav aria-label="Sections"><a href="/"><strong>${SITE_NAME}</strong></a> · ${NAV.map(([n, p]) => `<a href="${p}">${n}</a>`).join(" · ")}</nav><main>${inner}</main></div>`;
@@ -186,7 +187,7 @@ const sectionPages = (d: Data): Page[] => {
   const mag = `<ul>${ARTICLES.map((a) => `<li><a href="/magazine/${a.slug}">${esc(a.title)}</a> · ${esc(a.dek)}</li>`).join("")}</ul>`;
   const home: Page = {
     path: "/",
-    title: "What's being built near you? Tel Aviv building permits and construction by address · Discover Tel Aviv",
+    title: "What's being built near you? Tel Aviv building permits and construction by address · Tel Aviv Near Me",
     description: "Type any Tel Aviv-Yafo address or paste an apartment listing to see building permits, construction sites, night works and road closures around it, from the city's own records. Free alerts for your street.",
     priority: 1, changefreq: "hourly",
     jsonld: [
@@ -200,37 +201,37 @@ const sectionPages = (d: Data): Page[] => {
   const cravingLinks = `<ul>${CRAVINGS.map((c) => `<li><a href="/eat/${c.id}">${esc(c.en)} in Tel Aviv</a></li>`).join("")}</ul>`;
   return [
     home,
-    { ...S("/events", "What's on in Tel Aviv: events tonight, this week and this weekend · Discover Tel Aviv", "Every event in Tel Aviv in one calendar: concerts, comedy, theatre, parties, markets, festivals and free city events, updated every two hours.", evList, 0.9, "hourly"),
+    { ...S("/events", "What's on in Tel Aviv: events tonight, this week and this weekend · Tel Aviv Near Me", "Every event in Tel Aviv in one calendar: concerts, comedy, theatre, parties, markets, festivals and free city events, updated every two hours.", evList, 0.9, "hourly"),
       jsonld: [itemList("Events in Tel Aviv", upcoming.map((e) => [e.title, `/event/${eventSlug(e)}`]))] },
-    S("/weekend", "This weekend in Tel Aviv · Discover Tel Aviv", "The best things to do in Tel Aviv this weekend: our picks of concerts, shows and parties, Friday markets, the beach outlook and Shabbat times.", evList, 0.9, "daily"),
-    S("/free", "Free things to do in Tel Aviv this week · Discover Tel Aviv", "Free events in Tel Aviv this week: concerts, talks, markets, festivals and city events that cost nothing.", "", 0.8, "daily"),
-    S("/food", "Where to eat in Tel Aviv: restaurants, cafés and bars · Discover Tel Aviv", "Find somewhere to eat in Tel Aviv by craving: hummus, coffee, brunch, sushi, pizza, burgers, cocktails and more, with opening hours and what's open now.", cravingLinks + hoodLinks, 0.9),
-    S("/beach", "Tel Aviv beaches today: sea, wind, UV and jellyfish · Discover Tel Aviv", "Today's beach conditions in Tel Aviv: wave height, wind, water temperature, UV, jellyfish reports and the best hours to go, beach by beach.", "", 0.9, "hourly"),
-    S("/magazine", "The Discover Tel Aviv magazine: best of guides and city stories", "Our guides to Tel Aviv: the best hummus, coffee, bars and brunch, neighbourhood guides, holidays, and practical help for visitors and newcomers.", mag, 0.9),
-    S("/hotels", "Where to stay in Tel Aviv: hotels and hostels by area · Discover Tel Aviv", "Hotels, hostels and apartments in Tel Aviv on a map, with what's nearby: the beach, food, and what's on tonight.",
+    S("/weekend", "This weekend in Tel Aviv · Tel Aviv Near Me", "The best things to do in Tel Aviv this weekend: our picks of concerts, shows and parties, Friday markets, the beach outlook and Shabbat times.", evList, 0.9, "daily"),
+    S("/free", "Free things to do in Tel Aviv this week · Tel Aviv Near Me", "Free events in Tel Aviv this week: concerts, talks, markets, festivals and city events that cost nothing.", "", 0.8, "daily"),
+    S("/food", "Where to eat in Tel Aviv: restaurants, cafés and bars · Tel Aviv Near Me", "Find somewhere to eat in Tel Aviv by craving: hummus, coffee, brunch, sushi, pizza, burgers, cocktails and more, with opening hours and what's open now.", cravingLinks + hoodLinks, 0.9),
+    S("/beach", "Tel Aviv beaches today: sea, wind, UV and jellyfish · Tel Aviv Near Me", "Today's beach conditions in Tel Aviv: wave height, wind, water temperature, UV, jellyfish reports and the best hours to go, beach by beach.", "", 0.9, "hourly"),
+    S("/magazine", "The Tel Aviv Near Me magazine: best of guides and city stories", "Our guides to Tel Aviv: the best hummus, coffee, bars and brunch, neighbourhood guides, holidays, and practical help for visitors and newcomers.", mag, 0.9),
+    S("/hotels", "Where to stay in Tel Aviv: hotels and hostels by area · Tel Aviv Near Me", "Hotels, hostels and apartments in Tel Aviv on a map, with what's nearby: the beach, food, and what's on tonight.",
       `<ul>${d.hotels.map((h) => `<li><a href="/hotel/${h.id}">${esc(nameOf(h))}</a></li>`).join("")}</ul>`, 0.9, "weekly"),
-    S("/walks", "Free self-guided walking tours of Tel Aviv · Discover Tel Aviv", "Free walking tours you can do on your own: the White City's Bauhaus, Old Jaffa, Florentin street art, the Carmel Market and the promenade.",
+    S("/walks", "Free self-guided walking tours of Tel Aviv · Tel Aviv Near Me", "Free walking tours you can do on your own: the White City's Bauhaus, Old Jaffa, Florentin street art, the Carmel Market and the promenade.",
       `<ul>${WALKS.map((w) => `<li><a href="/walks/${w.slug}">${esc(w.title)}</a> · ${esc(w.dek)}</li>`).join("")}</ul>`, 0.8, "monthly"),
-    S("/area", "Tel Aviv neighbourhoods: where to eat, drink and go · Discover Tel Aviv", "Guides to every Tel Aviv neighbourhood, from Jaffa and Florentin to the Old North and the Port: restaurants, cafés, bars and what's on nearby.", hoodLinks, 0.8, "weekly"),
-    S("/live", "Live map of Tel Aviv: traffic, parking, bikes and events · Discover Tel Aviv", "A live map of Tel Aviv: Waze traffic and road reports, free spaces in city car parks, Tel-O-Fun bikes, weekend shuttles and tonight's events.", "", 0.7, "hourly"),
-    S("/news", "Tel Aviv news today · Discover Tel Aviv", "The latest Tel Aviv and Israel news in English and Hebrew, from the city's main outlets, in one place.", "", 0.7, "hourly"),
-    S("/shabbat", "Shabbat times in Tel Aviv this week · Discover Tel Aviv", "Candle lighting and Havdalah times in Tel Aviv this week, plus what's open on Shabbat: shops, buses, the weekend shuttle and beaches.", "", 0.8, "daily"),
-    S("/cinema", "Movies in Tel Aviv today: cinema showtimes · Discover Tel Aviv", "What's playing at Tel Aviv cinemas today, with showtimes and tickets, from Planet Ayalon to the Cinematheque.", "", 0.8, "daily"),
-    S("/getting-around", "Getting around Tel Aviv: buses, trains, bikes and taxis · Discover Tel Aviv", "How to get around Tel Aviv: the light rail, buses, trains, Tel-O-Fun bikes, scooters, taxis, the airport and the Shabbat shuttle.", "", 0.7, "monthly"),
-    S("/guide", "Tel Aviv city guide: everything visitors and newcomers need · Discover Tel Aviv", "Practical help for Tel Aviv: money, phones, safety and shelters, public toilets, dog parks, Shabbat, and where to find what.", "", 0.7, "monthly"),
-    S("/jobs", "Jobs in Tel Aviv: open positions at tech companies · Discover Tel Aviv", "Open jobs in Tel Aviv from the city's tech companies and startups, updated every day.", "", 0.7, "daily"),
-    S("/check", "Check an address: building permits and construction near you · Discover Tel Aviv", "See building permits, construction sites, night works, road works and dangerous buildings around any Tel Aviv-Yafo address, from the city's own records.", "", 0.9, "daily"),
+    S("/area", "Tel Aviv neighbourhoods: where to eat, drink and go · Tel Aviv Near Me", "Guides to every Tel Aviv neighbourhood, from Jaffa and Florentin to the Old North and the Port: restaurants, cafés, bars and what's on nearby.", hoodLinks, 0.8, "weekly"),
+    S("/live", "Live map of Tel Aviv: traffic, parking, bikes and events · Tel Aviv Near Me", "A live map of Tel Aviv: Waze traffic and road reports, free spaces in city car parks, Tel-O-Fun bikes, weekend shuttles and tonight's events.", "", 0.7, "hourly"),
+    S("/news", "Tel Aviv news today · Tel Aviv Near Me", "The latest Tel Aviv and Israel news in English and Hebrew, from the city's main outlets, in one place.", "", 0.7, "hourly"),
+    S("/shabbat", "Shabbat times in Tel Aviv this week · Tel Aviv Near Me", "Candle lighting and Havdalah times in Tel Aviv this week, plus what's open on Shabbat: shops, buses, the weekend shuttle and beaches.", "", 0.8, "daily"),
+    S("/cinema", "Movies in Tel Aviv today: cinema showtimes · Tel Aviv Near Me", "What's playing at Tel Aviv cinemas today, with showtimes and tickets, from Planet Ayalon to the Cinematheque.", "", 0.8, "daily"),
+    S("/getting-around", "Getting around Tel Aviv: buses, trains, bikes and taxis · Tel Aviv Near Me", "How to get around Tel Aviv: the light rail, buses, trains, Tel-O-Fun bikes, scooters, taxis, the airport and the Shabbat shuttle.", "", 0.7, "monthly"),
+    S("/guide", "Tel Aviv city guide: everything visitors and newcomers need · Tel Aviv Near Me", "Practical help for Tel Aviv: money, phones, safety and shelters, public toilets, dog parks, Shabbat, and where to find what.", "", 0.7, "monthly"),
+    S("/jobs", "Jobs in Tel Aviv: open positions at tech companies · Tel Aviv Near Me", "Open jobs in Tel Aviv from the city's tech companies and startups, updated every day.", "", 0.7, "daily"),
+    S("/check", "Check an address: building permits and construction near you · Tel Aviv Near Me", "See building permits, construction sites, night works, road works and dangerous buildings around any Tel Aviv-Yafo address, from the city's own records.", "", 0.9, "daily"),
     (() => {
       const extra = `<ul>${NOISE_HOURS.map((h) => `<li><b>${esc(h.when.en)}</b>: ${esc(h.rule.en)}</li>`).join("")}</ul>`
         + NOISE_SECTIONS.map((x) => `<h2>${esc(x.title.en)}</h2>${(x.body ?? []).map((b) => `<p>${esc(b.en)}</p>`).join("")}${x.bullets ? `<ul>${x.bullets.map((b) => `<li>${esc(b.en)}</li>`).join("")}</ul>` : ""}`).join("")
         + `<h2>Frequently asked questions</h2>${NOISE_FAQ.map((f) => `<h3>${esc(f.q.en)}</h3><p>${esc(f.a.en)}</p>`).join("")}`;
-      const pg = S("/construction-noise-rules", "Construction noise rules in Tel Aviv: hours, your rights and how to complain · Discover Tel Aviv", "When building work is allowed in Tel Aviv-Yafo (07:00 to 19:00, not on Shabbat), what builders must do about noise and dust, and how to complain to the 106 hotline.", extra, 0.7, "monthly");
+      const pg = S("/construction-noise-rules", "Construction noise rules in Tel Aviv: hours, your rights and how to complain · Tel Aviv Near Me", "When building work is allowed in Tel Aviv-Yafo (07:00 to 19:00, not on Shabbat), what builders must do about noise and dust, and how to complain to the 106 hotline.", extra, 0.7, "monthly");
       pg.jsonld = [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: NOISE_FAQ.map((f) => ({ "@type": "Question", name: f.q.en, acceptedAnswer: { "@type": "Answer", text: f.a.en } })) }];
       return pg;
     })(),
-    S("/compare", "Compare apartments: construction and noise around each · Discover Tel Aviv", "Put up to three Tel Aviv addresses side by side: building permits, building sites, night works, light rail works and new bars nearby, with a noise score for each.", "", 0.6, "weekly"),
-    S("/about", "About Discover Tel Aviv: who we are, how we make money, privacy", "Discover Tel Aviv is a free, independent guide to Tel Aviv-Yafo. Where our data comes from, how affiliate links work, and our privacy policy.", "", 0.3, "monthly"),
-    S("/newsletter", "The Discover Tel Aviv weekly email", "Every Thursday: the best of the weekend in Tel Aviv, new places to eat and drink, and what's coming up.", "", 0.4, "monthly"),
+    S("/compare", "Compare apartments: construction and noise around each · Tel Aviv Near Me", "Put up to three Tel Aviv addresses side by side: building permits, building sites, night works, light rail works and new bars nearby, with a noise score for each.", "", 0.6, "weekly"),
+    S("/about", "About Tel Aviv Near Me: who we are, how we make money, privacy", "Tel Aviv Near Me is a free, independent guide to Tel Aviv-Yafo. Where our data comes from, how affiliate links work, and our privacy policy.", "", 0.3, "monthly"),
+    S("/newsletter", "The Tel Aviv Near Me weekly email", "Every Thursday: the best of the weekend in Tel Aviv, new places to eat and drink, and what's coming up.", "", 0.4, "monthly"),
   ];
 };
 
@@ -483,11 +484,11 @@ const streetPages = (d: Data): Page[] => {
       const faq = he ? [
         [`האם יש בניה ברחוב ${s.he}?`, summary],
         [`האם יש פרויקטים של תמ״א 38 ברחוב ${s.he}?`, tama ? `כן, ${tama} בקשות או היתרים ברחוב מסומנים כתמ״א 38.` : `אין כרגע בקשות או היתרים פעילים של תמ״א 38 ברחוב לפי רישומי העירייה.`],
-        [`איך מקבלים התראות על בניה ברחוב ${s.he}?`, `בדקו כתובת ברחוב בבודק הבניה של Discover Tel Aviv והירשמו להתראות במייל על בקשות היתר חדשות, אתרי בניה ועבודות לילה.`],
+        [`איך מקבלים התראות על בניה ברחוב ${s.he}?`, `בדקו כתובת ברחוב בבודק הבניה של Tel Aviv Near Me והירשמו להתראות במייל על בקשות היתר חדשות, אתרי בניה ועבודות לילה.`],
       ] : [
         [`Is there construction on ${streetName(s)}?`, summary],
         [`Are there TAMA 38 projects on ${streetName(s)}?`, tama ? `Yes, ${tama} permit requests or permits on the street are marked TAMA 38.` : `There are no active TAMA 38 requests or permits on the street in the city's records right now.`],
-        [`How do I get alerts for construction on ${streetName(s)}?`, `Check an address on the street in the Discover Tel Aviv construction checker and sign up for email alerts about new permit requests, building sites and night works.`],
+        [`How do I get alerts for construction on ${streetName(s)}?`, `Check an address on the street in the Tel Aviv Near Me construction checker and sign up for email alerts about new permit requests, building sites and night works.`],
       ];
       const body = `<h1>${esc(he ? `בניה ברחוב ${name}, תל אביב` : `Construction on ${name}, Tel Aviv`)}</h1><p>${esc(summary)}</p>`
         + `<p><a href="/check?lat=${s.lat}&amp;lon=${s.lon}&amp;r=250&amp;a=${encodeURIComponent(name)}">${he ? "לצפייה במפה ולהרשמה להתראות" : "See it on the map and get alerts"}</a>${hood ? ` · <a href="/area/${hoodSlug(hood)}">${esc(he ? hood.he : hood.en)}</a>` : ""}</p>`

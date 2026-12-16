@@ -19,7 +19,7 @@ const SourcesAdmin = () => {
     setSources(data ?? []);
   };
 
-  useEffect(() => { document.title = "Sources — Discover Tel Aviv"; load(); }, []);
+  useEffect(() => { document.title = "Sources — Tel Aviv Near Me"; load(); }, []);
 
   const create = async (e: React.FormEvent) => {
     e.preventDefault();

@@ -9,7 +9,7 @@ const page = async (offset) => {
   const u = `${GIS}?where=1%3D1&outFields=t_rechov,t_rechov_eng,ms_bayit,lat,lon&returnGeometry=false&orderByFields=t_rechov,ms_bayit,lat&resultOffset=${offset}&resultRecordCount=1000&f=json`;
   for (let a = 0; a < 3; a++) {
     try {
-      const j = await (await fetch(u, { headers: { "user-agent": "DiscoverTelAviv/1.0" } })).json();
+      const j = await (await fetch(u, { headers: { "user-agent": "TelAvivNearMe/1.0" } })).json();
       if (j.error) throw new Error(j.error.message);
       return j;
     } catch (e) { if (a === 2) throw e; await sleep(2000 * (a + 1)); }

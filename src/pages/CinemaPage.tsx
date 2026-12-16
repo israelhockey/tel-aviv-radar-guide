@@ -29,7 +29,7 @@ const CinemaPage = () => {
   const [cinema, setCinema] = useState<string>("all");
 
   useEffect(() => {
-    document.title = lang === "he" ? "קולנוע · Discover Tel Aviv" : "Cinema · Discover Tel Aviv";
+    document.title = lang === "he" ? "קולנוע · Tel Aviv Near Me" : "Cinema · Tel Aviv Near Me";
   }, [lang]);
 
   const days = useMemo(() => [0, 1, 2].map((d) => nightKey(new Date(Date.now() + d * 86400_000).toISOString())), []);

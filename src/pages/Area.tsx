@@ -203,7 +203,7 @@ const AreaPage = () => {
     : hood ? hoodName : t("area.title");
 
   useEffect(() => {
-    document.title = `${title} · Discover Tel Aviv`;
+    document.title = `${title} · Tel Aviv Near Me`;
     window.scrollTo(0, 0);
   }, [title]);
 

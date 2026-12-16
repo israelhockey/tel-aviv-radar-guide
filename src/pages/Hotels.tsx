@@ -40,7 +40,7 @@ export const Hotels = () => {
   const hero = usePhoto("city:promenade");
 
   useEffect(() => {
-    document.title = lang === "he" ? "מלונות · Discover Tel Aviv" : "Hotels · Discover Tel Aviv";
+    document.title = lang === "he" ? "מלונות · Tel Aviv Near Me" : "Hotels · Tel Aviv Near Me";
   }, [lang]);
 
   const list = useMemo(() => (hotels.data ?? [])
@@ -103,7 +103,7 @@ export const HotelPage = () => {
   const hero = usePhoto("city:promenade");
 
   useEffect(() => {
-    if (h) document.title = `${name} · Discover Tel Aviv`;
+    if (h) document.title = `${name} · Tel Aviv Near Me`;
     window.scrollTo(0, 0);
   }, [h, name]);
 

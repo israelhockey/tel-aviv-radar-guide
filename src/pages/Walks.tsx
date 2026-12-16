@@ -31,7 +31,7 @@ const WalkCard = ({ w, tilt = "" }: { w: Walk; tilt?: string }) => {
 export const Walks = () => {
   const { t, lang } = useI18n();
   useEffect(() => {
-    document.title = lang === "he" ? "סיורים רגליים · Discover Tel Aviv" : "Walking tours · Discover Tel Aviv";
+    document.title = lang === "he" ? "סיורים רגליים · Tel Aviv Near Me" : "Walking tours · Tel Aviv Near Me";
   }, [lang]);
   return (
     <SiteLayout>
@@ -55,7 +55,7 @@ export const WalkPage = () => {
   const line = useMemo(() => (w ? w.stops.map((s) => [s.lon, s.lat] as [number, number]) : []), [w]);
 
   useEffect(() => {
-    if (w) document.title = `${w.title} · Discover Tel Aviv`;
+    if (w) document.title = `${w.title} · Tel Aviv Near Me`;
     window.scrollTo(0, 0);
   }, [w]);
 

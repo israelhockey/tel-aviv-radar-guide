@@ -3,7 +3,7 @@
 // Run nightly by .github/workflows/refresh-city.yml.
 import { readFile, writeFile } from "node:fs/promises";
 
-const UA = "Discover-Tel-Aviv/1.0 (free public city guide)";
+const UA = "TelAvivNearMe/1.0 (free public city guide)";
 // Company board names to try. Unknown names simply return nothing.
 const COMPANIES = [
   "lemonade", "riskified", "snyk", "wiz", "wizinc", "gongio", "axonius", "orcasecurity", "catonetworks", "yotpo", "lightricks",

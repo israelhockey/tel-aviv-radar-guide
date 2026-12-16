@@ -49,7 +49,7 @@ const Magazine = () => {
   const [cat, setCat] = useState<ArticleCategory | "all">(() => (new URLSearchParams(window.location.search).get("cat") as ArticleCategory) || "all");
 
   useEffect(() => {
-    document.title = lang === "he" ? "מדריכים לתל אביב: לגור, לאכול ולצאת · Discover Tel Aviv" : "Tel Aviv guides: living here, eating out and going out · Discover Tel Aviv";
+    document.title = lang === "he" ? "מדריכים לתל אביב: לגור, לאכול ולצאת · Tel Aviv Near Me" : "Tel Aviv guides: living here, eating out and going out · Tel Aviv Near Me";
   }, [lang]);
 
   const ALL = articlesFor(lang);

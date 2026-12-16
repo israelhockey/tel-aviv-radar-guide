@@ -24,7 +24,7 @@ def query(layer, fields, where="1=1"):
         p = urllib.parse.urlencode({"where": where, "outFields": fields, "returnGeometry": "false", "resultOffset": off, "resultRecordCount": 1000, "f": "json"})
         for a in range(3):
             try:
-                with urllib.request.urlopen(urllib.request.Request(GIS.format(layer) + "?" + p, headers={"user-agent": "DiscoverTelAviv/1.0"}), timeout=60) as r:
+                with urllib.request.urlopen(urllib.request.Request(GIS.format(layer) + "?" + p, headers={"user-agent": "TelAvivNearMe/1.0"}), timeout=60) as r:
                     j = json.load(r)
                 if "error" in j: raise RuntimeError(j["error"])
                 break

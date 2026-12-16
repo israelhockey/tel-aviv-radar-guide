@@ -33,6 +33,7 @@ const TTL = {
 
 // Only these sites may call the relay from a browser. Add your own domain if you get one.
 const ALLOWED_ORIGINS = [
+  /^https:\/\/(www\.)?telavivnearme\.com$/,
   /^https:\/\/tel-aviv-radar-guide\.lovable\.app$/,
   /^https:\/\/[a-z0-9-]+\.lovable\.app$/,
   /^https:\/\/[a-z0-9-]+\.lovableproject\.com$/,
@@ -81,7 +82,7 @@ export default {
       method: request.method,
       body,
       headers: {
-        "User-Agent": "TLV-Radar/1.0 (free public city guide)",
+        "User-Agent": "TelAvivNearMe/1.0 (free public city guide)",
         ...(body ? { "Content-Type": request.headers.get("Content-Type") ?? "application/x-www-form-urlencoded" } : {}),
       },
     });

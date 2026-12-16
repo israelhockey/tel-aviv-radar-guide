@@ -3,7 +3,7 @@
 // with credit and licence for each photo. Run nightly by .github/workflows/refresh-city.yml.
 import { readFile, writeFile } from "node:fs/promises";
 
-const UA = "TLV-Radar/1.0 (free public city guide; https://tel-aviv-radar-guide.lovable.app)";
+const UA = "TelAvivNearMe/1.0 (free public city guide; https://telavivnearme.com)";
 
 // Our dish keys → Wikipedia articles. Each article's lead photo (the one its editors chose to
 // show the dish) becomes one photo, so every dish gets several good pictures.
