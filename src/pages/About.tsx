@@ -1,4 +1,5 @@
-import { useEffect } from "react";
+import { getChoice, setChoice } from "@/lib/analytics";
+import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { SiteLayout } from "@/components/site/SiteLayout";
 import { useI18n } from "@/lib/i18n";
@@ -19,7 +20,7 @@ const EN = {
   ],
   privTitle: "Privacy",
   priv: [
-    "We don't use advertising or tracking cookies, and we don't sell or share personal data.",
+    "We use Google Analytics to count visits and see which pages help people, so we can improve the site. It sets cookies on our own site only, with IP addresses shortened, and no advertising or ad-personalisation features. You can say no from the notice at the bottom of the page, and visitors from the EU, EEA, UK and Switzerland are asked before anything is set. We don't sell or share personal data.",
     "Your preferences (language, light or dark theme, cached map data) are kept in your own browser's storage and never sent to us.",
     "If you sign up for alerts or the newsletter, or submit something to us, we keep what you gave us (your name, email, the addresses you watch and, if you chose to add it, your mobile number) only to provide that service. We email you about your addresses because you asked; we send the weekly roundup or WhatsApp messages only if you ticked those boxes. Every email has an unsubscribe link, and you can ask us to delete your details at any time.",
     "The site loads map tiles, photos and some live data directly from third parties (OpenFreeMap, Wikimedia, the City of Tel Aviv-Yafo, Open-Meteo). Those services see your IP address, as with any website. When you follow a link to another site, including a partner, that site's own privacy policy applies.",
@@ -28,6 +29,20 @@ const EN = {
   contactTitle: "Contact",
   contact: "Spotted a mistake, want your business or event listed, or want to work with us?",
   contactCta: "Send it to us",
+};
+
+const AnalyticsChoice = () => {
+  const { lang } = useI18n();
+  const he = lang === "he";
+  const [v, setV] = useState(getChoice());
+  const pick = (x: "granted" | "denied") => { setChoice(x); setV(x); };
+  return (
+    <div className="mt-4 flex flex-wrap items-center gap-2 rounded-md bg-secondary p-3 text-[15px]">
+      <span className="font-semibold">{he ? "Google Analytics באתר הזה:" : "Google Analytics on this site:"}</span>
+      <button onClick={() => pick("granted")} aria-pressed={v !== "denied"} className={`h-9 rounded-md px-3 font-bold ${v !== "denied" ? "bg-foreground text-background" : "bg-background"}`}>{he ? "מופעל" : "On"}</button>
+      <button onClick={() => pick("denied")} aria-pressed={v === "denied"} className={`h-9 rounded-md px-3 font-bold ${v === "denied" ? "bg-foreground text-background" : "bg-background"}`}>{he ? "כבוי" : "Off"}</button>
+    </div>
+  );
 };
 
 const HE: typeof EN = {
@@ -45,7 +60,7 @@ const HE: typeof EN = {
   ],
   privTitle: "פרטיות",
   priv: [
-    "אנחנו לא משתמשים בעוגיות פרסום או מעקב, ולא מוכרים או משתפים מידע אישי.",
+    "אנחנו משתמשים ב-Google Analytics כדי לספור ביקורים ולראות אילו עמודים עוזרים, כדי לשפר את האתר. הוא שומר עוגיות באתר שלנו בלבד, עם כתובת IP מקוצרת, ובלי פיצ׳רים של פרסום. אפשר לסרב בהודעה בתחתית העמוד, ומבקרים מהאיחוד האירופי, בריטניה ושווייץ נשאלים לפני שמשהו נשמר. אנחנו לא מוכרים ולא משתפים מידע אישי.",
     "ההעדפות שלכם (שפה, מצב כהה או בהיר, נתוני מפה שמורים) נשמרות בדפדפן שלכם בלבד ולא נשלחות אלינו.",
     "אם נרשמתם להתראות או לניוזלטר, או שלחתם לנו משהו, נשמור את מה שמסרתם (שם, מייל, הכתובות שאתם עוקבים אחריהן ואם בחרתם, מספר נייד) רק כדי לתת את השירות. נשלח לכם מיילים על הכתובות שלכם כי ביקשתם; את הסיכום השבועי או הודעות וואטסאפ נשלח רק אם סימנתם זאת. בכל מייל יש קישור להסרה, ואפשר לבקש מאיתנו למחוק את הפרטים בכל עת.",
     "האתר טוען אריחי מפה, תמונות וחלק מהנתונים החיים ישירות מצדדים שלישיים (OpenFreeMap, ויקימדיה, עיריית תל אביב-יפו, Open-Meteo). שירותים אלה רואים את כתובת ה-IP שלכם, כמו בכל אתר. כשעוברים לאתר אחר, כולל שותף, חלה מדיניות הפרטיות שלו.",
@@ -75,6 +90,7 @@ const About = () => {
         <div className="mt-3 space-y-4">{c.aff.map((p, i) => <p key={i}>{p}</p>)}</div>
         <h2 id="privacy" className="mt-12 font-display text-[30px] scroll-mt-24">{c.privTitle}</h2>
         <div className="mt-3 space-y-4">{c.priv.map((p, i) => <p key={i}>{p}</p>)}</div>
+        <AnalyticsChoice />
         <h2 id="contact" className="mt-12 font-display text-[30px] scroll-mt-24">{c.contactTitle}</h2>
         <p className="mt-3">{c.contact} <Link to="/submit" className="text-sea underline underline-offset-4">{c.contactCta}</Link></p>
       </div>

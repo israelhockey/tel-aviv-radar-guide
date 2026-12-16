@@ -2,6 +2,7 @@
 // alerts-subscribe function) and remembers them in this browser, which unlocks the extras.
 import { useEffect, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
+import { track } from "@/lib/analytics";
 
 export type Member = { name: string; email: string; since: string };
 const KEY = "dtla.member";
@@ -30,7 +31,7 @@ export const countSearch = (lat: number, lon: number) => {
   try {
     const k = `${lat.toFixed(4)},${lon.toFixed(4)}`;
     const list: string[] = JSON.parse(localStorage.getItem("dtla.searches") ?? "[]");
-    if (!list.includes(k)) list.push(k);
+    if (!list.includes(k)) { list.push(k); track("check_address", { searches: list.length }); }
     localStorage.setItem("dtla.searches", JSON.stringify(list.slice(-50)));
     return list.length;
   } catch { return 0; }
@@ -71,6 +72,7 @@ export const saveSignup = async (s: Signup): Promise<SignupResult> => {
     } as never);
     r = !error ? "done" : error.code === "23505" ? "dupe" : "error";
   }
+  if (r === "done" || r === "dupe") track("generate_lead", { method: s.source, with_address: !!s.alert, with_phone: !!s.phone, frequency: s.frequency, newsletter: s.newsletter });
   if (r === "done" || r === "dupe") setMember({ name: s.name.trim(), email, since: new Date().toISOString() });
   return r;
 };

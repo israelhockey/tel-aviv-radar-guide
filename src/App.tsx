@@ -29,6 +29,7 @@ import Compare from "./pages/Compare";
 import NoiseRules from "./pages/NoiseRules";
 import Street from "./pages/Street";
 import { ScrollToTop } from "./components/site/ScrollToTop";
+import { AnalyticsNotice, AnalyticsTracker } from "./components/site/Analytics";
 import Jobs from "./pages/Jobs";
 import Weekend from "./pages/Weekend";
 import { I18nProvider } from "@/lib/i18n";
@@ -59,6 +60,8 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <ScrollToTop />
+        <AnalyticsTracker />
+        <AnalyticsNotice />
         <Routes>
           <Route path="/" element={<Now />} />
           <Route path="/live" element={<Live />} />

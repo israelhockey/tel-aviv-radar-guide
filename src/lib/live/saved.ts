@@ -31,6 +31,7 @@ export const onChange = (key: string, fn: () => void) => {
 
 /** Share one item: the native share sheet on phones, otherwise copy the link. */
 export const shareLink = async (url: string, title: string, onCopied?: () => void) => {
+  import("@/lib/analytics").then(({ track }) => track("share", { content_type: new URL(url, window.location.href).pathname.split("/")[1] || "home", method: navigator.share ? "native" : "copy" })).catch(() => undefined);
   if (navigator.share) { try { await navigator.share({ title, text: title, url }); return; } catch (e) { if ((e as Error)?.name === "AbortError") return; } }
   try { await navigator.clipboard.writeText(url); onCopied?.(); } catch { window.prompt("Copy this link", url); }
 };
