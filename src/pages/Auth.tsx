@@ -29,6 +29,17 @@ const Auth = () => {
     nav("/admin");
   };
 
+  const forgot = async () => {
+    if (!email) return toast.error("Enter your email first, then click Forgot password.");
+    setLoading(true);
+    const { error } = await supabase.auth.resetPasswordForEmail(email, {
+      redirectTo: `${window.location.origin}/reset-password`,
+    });
+    setLoading(false);
+    if (error) return toast.error(error.message);
+    toast.success("Check your email for a link to set a new password.");
+  };
+
   const signUp = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
@@ -67,6 +78,9 @@ const Auth = () => {
               <Button type="submit" disabled={loading} className="w-full bg-foreground text-background font-bold uppercase tracking-wider h-11">
                 {loading ? "…" : "Sign in"}
               </Button>
+              <button type="button" onClick={forgot} disabled={loading} className="text-sm text-muted-foreground underline hover:text-accent">
+                Forgot password?
+              </button>
             </form>
           </TabsContent>
           <TabsContent value="signup">

@@ -38,6 +38,7 @@ import Category from "./pages/Category";
 import Post from "./pages/Post";
 import Submit from "./pages/Submit";
 import Auth from "./pages/Auth";
+import ResetPassword from "./pages/ResetPassword";
 import AdminOverview from "./pages/admin/AdminOverview";
 import ImportCenter from "./pages/admin/ImportCenter";
 import ReviewQueue from "./pages/admin/ReviewQueue";
@@ -105,6 +106,7 @@ const App = () => (
           <Route path="/post/:slug" element={<Post />} />
           <Route path="/submit" element={<Submit />} />
           <Route path="/auth" element={<Auth />} />
+          <Route path="/reset-password" element={<ResetPassword />} />
           <Route path="/admin" element={<AdminOverview />} />
           <Route path="/admin/import" element={<ImportCenter />} />
           <Route path="/admin/queue" element={<ReviewQueue />} />
