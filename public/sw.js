@@ -1,6 +1,6 @@
 // TLV Radar service worker: lets the app open offline and load fast on repeat visits.
 // Pages and data: network first, cached copy when offline. Built assets (hashed): cache first.
-const CACHE = "tlv-radar-v1";
+const CACHE = "telavivnearme-v2";
 
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) => {

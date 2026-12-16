@@ -25,7 +25,7 @@ export const SiteFooter = () => {
         </div>
         <div className="mt-10 grid gap-10 grid-cols-2 md:grid-cols-[1.3fr,1fr,1fr,1fr]">
           <div className="col-span-2 md:col-span-1">
-            <span className="[&_*]:!text-white"><Logo /></span>
+            <Logo tone="dark" />
             <p className="mt-3 text-[14px] text-white/70 max-w-xs">{he ? "מדריך חינמי ועצמאי לתל אביב-יפו, שנבנה על מידע פתוח." : "A free, independent guide to Tel Aviv-Yafo, built on open data."}</p>
             <ul className="mt-5 space-y-1.5 text-[14px]">
               {reads.map((a) => <li key={a.slug}><Link to={`/magazine/${a.slug}`} className="text-white/85 hover:text-[#ffcb05]">{a.title}</Link></li>)}

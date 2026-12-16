@@ -3,6 +3,7 @@ import { NavLink, Navigate, Link, useLocation } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
 import { Button } from "@/components/ui/button";
+import { LogoMark } from "@/components/site/Logo";
 import { LayoutDashboard, Inbox, FileText, Rss, Mail, Users, LogOut, AlertTriangle, UserPlus } from "lucide-react";
 
 const NAV = [
@@ -26,8 +27,8 @@ export const AdminShell = ({ children }: { children: ReactNode }) => {
     <div className="min-h-screen flex bg-background">
       <aside className="w-64 border-r-2 border-foreground bg-card flex flex-col">
         <Link to="/" className="p-5 border-b-2 border-foreground flex items-center gap-2">
-          <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-[#ffcb05]"><span className="h-3 w-3 rounded-full bg-[#ff5a4e]" /></span>
-          <span className="font-display font-black text-lg">Tel Aviv Near Me</span>
+          <LogoMark className="h-8 w-auto text-foreground" />
+          <span className="font-black text-lg uppercase" style={{ fontFamily: "'Big Shoulders Display', sans-serif" }}>Tel Aviv Near Me</span>
         </Link>
         <nav className="p-3 flex-1 space-y-1">
           {NAV.map((n) => (
