@@ -56,7 +56,8 @@ export const seoPages = (): Plugin => {
           if (seen.has(p.path)) continue;
           seen.add(p.path);
           const url = `${site}${p.path}`;
-          const image = p.image || `${site}/og.png`;
+          // Hebrew pages get the Hebrew share card, so a link pasted into a Hebrew WhatsApp group reads right.
+          const image = p.image || (p.lang === "he" ? `${site}/og-he.png` : `${site}/og.png`);
           const head = [
             `<title>${esc(p.title)}</title>`,
             `<meta name="description" content="${esc(p.description)}" />`,
@@ -67,6 +68,10 @@ export const seoPages = (): Plugin => {
             `<meta property="og:type" content="${p.type ?? "website"}" />`,
             `<meta property="og:url" content="${esc(url)}" />`,
             `<meta property="og:image" content="${esc(image)}" />`,
+            `<meta property="og:image:width" content="1200" />`,
+            `<meta property="og:image:height" content="630" />`,
+            `<meta property="og:image:alt" content="${p.lang === "he" ? "מה בונים ליד הדירה שלך? בדקו כל כתובת בתל אביב" : "What's being built next to your apartment? Check any Tel Aviv address"}" />`,
+            `<meta property="og:locale" content="${p.lang === "he" ? "he_IL" : "en_US"}" />`,
             `<meta name="twitter:card" content="summary_large_image" />`,
             `<meta name="twitter:image" content="${esc(image)}" />`,
             ...(p.alternates ?? []).map((a) => `<link rel="alternate" hreflang="${a.lang}" href="${esc(`${site}${a.path}`)}" />`),

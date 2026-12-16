@@ -77,7 +77,7 @@ const Compare = () => {
           <>
             <div className="flex flex-wrap items-center gap-2">
               {shared && <p className="text-[15px] font-semibold">{L("Someone shared this comparison with you.", "מישהו שיתף איתך את ההשוואה הזו.")}</p>}
-              <button onClick={() => shareLink(`${window.location.origin}/compare?p=${encode(list)}`, document.title)} className="ms-auto h-10 rounded-md bg-foreground text-background px-4 font-bold inline-flex items-center gap-2"><Share2 className="h-4 w-4" aria-hidden />{L("Share this comparison", "שיתוף ההשוואה")}</button>
+              <button onClick={() => shareLink(`${window.location.origin}/compare?p=${encode(list)}`, L("Which apartment is quieter? See the construction around each one:", "איזו דירה שקטה יותר? ראו את הבניה סביב כל אחת:"))} className="ms-auto h-10 rounded-md bg-foreground text-background px-4 font-bold inline-flex items-center gap-2"><Share2 className="h-4 w-4" aria-hidden />{L("Share this comparison", "שיתוף ההשוואה")}</button>
             </div>
             {(() => {
               const table = (

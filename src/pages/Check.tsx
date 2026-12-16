@@ -66,7 +66,9 @@ const ItemCard = ({ a, open, onToggle, streets }: { a: Activity; open: boolean; 
   ].filter(Boolean) as [string, string][];
   const step = a.kind === "permit" ? permitStep(a) : -1;
   const [copied, setCopied] = useState(false);
-  const shareThis = () => shareLink(itemUrl(a.id), `${title}${address ? ` · ${address}` : ""}`, () => { setCopied(true); window.setTimeout(() => setCopied(false), 2000); });
+  const shareThis = () => shareLink(itemUrl(a.id), he
+    ? `תראו מה מתוכנן ליד הדירה: ${title}${address ? `, ${address}` : ""}. בדקו כל כתובת בתל אביב בחינם:`
+    : `Look what's planned near this apartment: ${title}${address ? `, ${address}` : ""}. Check any Tel Aviv address free:`, () => { setCopied(true); window.setTimeout(() => setCopied(false), 2000); });
   const noisy = a.kind === "site" || a.kind === "night" || a.kind === "road" || a.kind === "rail";
   const translate = async () => {
     if (!a.detail) return;
@@ -228,7 +230,10 @@ const Check = () => {
   const building = all.filter((a) => (a.kind === "permit" && /בבניה|קיים היתר/.test(a.stage ?? "")) || a.kind === "site").length;
 
   const setRadius = (r: number) => { const p = new URLSearchParams(params); p.set("r", String(r)); setParams(p, { replace: true }); };
-  const share = () => { const u = new URL(window.location.href); u.searchParams.delete("item"); shareLink(u.toString(), document.title); };
+  const share = () => {
+    const u = new URL(window.location.href); u.searchParams.delete("item");
+    shareLink(u.toString(), L(`What's being built around ${label || "this address"}? Check any Tel Aviv apartment free:`, `מה בונים ליד ${label || "הכתובת הזו"}? בדקו כל דירה בתל אביב בחינם:`));
+  };
   // A shared link to one item: open it, make sure it's in the list, and scroll to it once loaded.
   const wanted = params.get("item");
   useEffect(() => {
