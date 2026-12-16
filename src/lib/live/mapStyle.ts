@@ -1,4 +1,4 @@
-// TLV Radar's own map look, built on OpenFreeMap's free vector tiles:
+// Tel Aviv Near Me's own map look, built on OpenFreeMap's free vector tiles:
 // a light Mediterranean day map and a navy night map with amber street light,
 // both with 3D buildings at their real heights and a sky at the horizon.
 import type { Phase } from "@/lib/theme";

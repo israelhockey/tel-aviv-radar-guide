@@ -23,7 +23,7 @@ Deno.serve(async (req) => {
     const html = `<!doctype html><html><body style="font-family:Georgia,serif;background:#f7f1e3;color:#1a1f2e;margin:0;padding:0">
 <div style="max-width:640px;margin:0 auto;background:#fdfaf2;padding:32px">
   <div style="border-bottom:2px solid #1a1f2e;padding-bottom:12px;margin-bottom:24px">
-    <div style="font-size:11px;letter-spacing:3px;text-transform:uppercase">TLV·RADAR · The Morning Brief</div>
+    <div style="font-size:11px;letter-spacing:3px;text-transform:uppercase">TEL AVIV NEAR ME · The Morning Brief</div>
     <h1 style="font-size:36px;margin:8px 0 0;letter-spacing:-0.02em">${subjectLine}</h1>
   </div>
   ${items.map((it, idx) => `
@@ -33,7 +33,7 @@ Deno.serve(async (req) => {
       ${it.summary ? `<p style="margin:0;color:#555;font-size:15px;line-height:1.5">${escapeHtml(it.summary)}</p>` : ""}
     </div>`).join("")}
   <div style="margin-top:32px;padding-top:16px;border-top:2px solid #1a1f2e;font-size:11px;text-transform:uppercase;letter-spacing:2px;color:#888">
-    You're getting this because you signed up at TLV Radar.
+    You're getting this because you signed up at Tel Aviv Near Me (telavivnearme.com).
   </div>
 </div></body></html>`;
 

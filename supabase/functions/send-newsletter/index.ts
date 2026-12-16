@@ -19,7 +19,7 @@ Deno.serve(async (req) => {
     const emails = (subs ?? []).map(s => s.email);
     if (emails.length === 0) return err("No active subscribers");
 
-    const fromAddr = Deno.env.get("RESEND_FROM") || "TLV Radar <onboarding@resend.dev>";
+    const fromAddr = Deno.env.get("RESEND_FROM") || "Tel Aviv Near Me <onboarding@resend.dev>";
 
     // Resend supports up to 50 recipients per send via "bcc" trick or batch
     const chunks: string[][] = [];
