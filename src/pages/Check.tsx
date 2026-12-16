@@ -11,7 +11,7 @@ import { hoodSlug } from "@/lib/areas";
 import { AddressSearch, NeighbourhoodChips } from "@/components/build/AddressSearch";
 import { ActivityMap, KIND_COLOR } from "@/components/build/ActivityMap";
 import { english, txLookup, useTx } from "@/lib/live/tx";
-import { SearchNudge, SignupModal, WatchBox } from "@/components/build/Signup";
+import { SignupModal, WatchBox } from "@/components/build/Signup";
 import { countSearch } from "@/lib/live/member";
 import { COMPARE, MAX_COMPARE, WATCHED, addTo, getList, has, onChange, removeFrom, shareLink, type Spot } from "@/lib/live/saved";
 
@@ -247,14 +247,12 @@ const Check = () => {
   }, [wanted, q.data]);
   const spot: Spot = { label, lat, lon, r: radius };
   const [watchOpen, setWatchOpen] = useState(false);
-  const [searches, setSearches] = useState(0);
-  useEffect(() => { if (valid) setSearches(countSearch(lat, lon)); }, [lat, lon, valid]);
+  useEffect(() => { if (valid) countSearch(lat, lon); }, [lat, lon, valid]);
   const reportUrl = `/report?lat=${lat}&lon=${lon}&r=${radius}${label ? `&a=${encodeURIComponent(label)}` : ""}`;
   const select = (id: string) => { setSel(id); window.setTimeout(() => document.getElementById(`item-${id}`)?.scrollIntoView({ behavior: "smooth", block: "nearest" }), 50); };
 
   return (
     <SiteLayout>
-      {valid && <SearchNudge count={searches} spot={spot} />}
       <SignupModal open={watchOpen} onClose={() => setWatchOpen(false)} spot={spot} source="watch-top"
         title={L("Watch this address", "עקבו אחרי הכתובת")}
         body={L("Free email alerts when anything new is filed, approved or starts nearby.", "התראות חינם במייל כשמשהו חדש מוגש, מאושר או מתחיל בסביבה.")} />
