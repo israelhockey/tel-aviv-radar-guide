@@ -33,7 +33,7 @@ const AdminOverview = () => {
     { label: "Published", value: stats.published, to: "/admin/content" },
     { label: "Drafts", value: stats.drafts, to: "/admin/content" },
     { label: "In review queue", value: stats.queue, to: "/admin/queue", accent: true },
-    { label: "Subscribers", value: stats.subscribers, to: "/admin/newsletter" },
+    { label: "Sign-ups", value: stats.subscribers, to: "/admin/signups", accent: true },
     { label: "Active sources", value: stats.sources, to: "/admin/sources" },
     { label: "Automation runs", value: stats.runs, to: "/admin/import" },
   ];

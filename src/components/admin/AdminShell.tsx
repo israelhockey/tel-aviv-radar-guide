@@ -3,10 +3,11 @@ import { NavLink, Navigate, Link, useLocation } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
 import { Button } from "@/components/ui/button";
-import { LayoutDashboard, Inbox, FileText, Rss, Mail, Users, LogOut, Radio, AlertTriangle } from "lucide-react";
+import { LayoutDashboard, Inbox, FileText, Rss, Mail, Users, LogOut, AlertTriangle, UserPlus } from "lucide-react";
 
 const NAV = [
   { to: "/admin", label: "Overview", icon: LayoutDashboard, end: true },
+  { to: "/admin/signups", label: "Sign-ups", icon: UserPlus },
   { to: "/admin/import", label: "Import center", icon: Rss },
   { to: "/admin/queue", label: "Review queue", icon: Inbox },
   { to: "/admin/content", label: "Content", icon: FileText },
@@ -25,10 +26,8 @@ export const AdminShell = ({ children }: { children: ReactNode }) => {
     <div className="min-h-screen flex bg-background">
       <aside className="w-64 border-r-2 border-foreground bg-card flex flex-col">
         <Link to="/" className="p-5 border-b-2 border-foreground flex items-center gap-2">
-          <span className="inline-flex h-8 w-8 items-center justify-center bg-accent text-accent-foreground">
-            <Radio className="h-4 w-4" strokeWidth={2.5} />
-          </span>
-          <span className="font-display font-black text-xl">TLV·RADAR</span>
+          <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-[#ffcb05]"><span className="h-3 w-3 rounded-full bg-[#ff5a4e]" /></span>
+          <span className="font-display font-black text-lg">Tel Aviv Near Me</span>
         </Link>
         <nav className="p-3 flex-1 space-y-1">
           {NAV.map((n) => (

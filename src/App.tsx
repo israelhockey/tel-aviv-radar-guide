@@ -44,6 +44,7 @@ import ReviewQueue from "./pages/admin/ReviewQueue";
 import ContentAdmin from "./pages/admin/ContentAdmin";
 import NewsletterAdmin from "./pages/admin/NewsletterAdmin";
 import SourcesAdmin from "./pages/admin/SourcesAdmin";
+import SignupsAdmin from "./pages/admin/SignupsAdmin";
 import Newsletter from "./pages/Newsletter";
 import NotFound from "./pages/NotFound";
 
@@ -110,6 +111,7 @@ const App = () => (
           <Route path="/admin/content" element={<ContentAdmin />} />
           <Route path="/admin/newsletter" element={<NewsletterAdmin />} />
           <Route path="/admin/sources" element={<SourcesAdmin />} />
+          <Route path="/admin/signups" element={<SignupsAdmin />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
