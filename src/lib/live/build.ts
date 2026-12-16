@@ -3,6 +3,7 @@
 // active building sites, night works, road works, dangerous buildings and town plans.
 
 import { txLookup } from "./tx";
+import { matchStreetNames, normalizeAddressText, parseAddress } from "./addressMatching";
 
 const GIS = "https://gisn.tel-aviv.gov.il/arcgis/rest/services/IView2/MapServer";
 
@@ -34,14 +35,11 @@ const ADDR_FIELDS = "t_ktovet_melea,t_rechov,t_rechov_eng,ms_bayit,t_bayit_vekni
 
 /** Autocomplete: "דיזנגוף 100", "Dizengoff 100", or just a street name. */
 export const searchAddresses = async (input: string): Promise<Address[]> => {
-  const text = input.trim().replace(/[,"״׳]/g, " ").replace(/\s+/g, " ");
-  if (text.length < 2) return [];
-  const m = /^(.*?)\s*(\d+)\s*([א-תa-z])?$/i.exec(text);
-  const street = (m ? m[1] : text).replace(/^(רחוב|רח'|שדרות|שד'|דרך)\s+/, "").trim();
-  const num = m ? Number(m[2]) : null;
+  const { street, number: num, suffix } = parseAddress(input);
   if (!street) return [];
-  const he = /[א-ת]/.test(street);
-  const like = he ? `t_rechov LIKE '%${esc(street)}%'` : `UPPER(t_rechov_eng) LIKE '%${esc(street.toUpperCase())}%'`;
+  const names = matchStreetNames(street, await streetNames());
+  if (!names.length) return [];
+  const like = `(${names.map((s) => `t_rechov = '${esc(s.he)}'`).join(" OR ")})`;
   const where = num != null ? `${like} AND ms_bayit = ${num}` : like;
   const rows = await q(527, { where, outFields: ADDR_FIELDS, returnGeometry: "false", resultRecordCount: "40", orderByFields: "t_rechov,ms_bayit" });
   // One result per street when no number was typed, so the list shows streets.
@@ -49,12 +47,13 @@ export const searchAddresses = async (input: string): Promise<Address[]> => {
   const out: Address[] = [];
   for (const r of rows) {
     const a = toAddress(r.attributes);
+    if (suffix && !normalizeAddressText(String(r.attributes.t_bayit_veknisa ?? "")).replace(/ /g, "").startsWith(`${num}${suffix}`)) continue;
     const key = num != null ? a.label : a.street;
     if (!a.lat || seen.has(key)) continue;
     seen.add(key);
     out.push(num != null ? a : { ...a, label: a.street, labelEn: a.streetEn, number: undefined });
   }
-  return out.slice(0, 8);
+  return out.sort((a, b) => names.findIndex((s) => s.he === a.street) - names.findIndex((s) => s.he === b.street)).slice(0, 8);
 };
 
 /** The closest building address to a point (for "use my location" and map links). */
@@ -82,13 +81,14 @@ export const streetNames = () =>
   (streetCache ??= (async () => {
     // The service returns at most ~1,000 rows per call, so page through the distinct names.
     const all: { he: string; en?: string }[] = [];
-    for (let off = 0; off < 6000; off += 1000) {
+    for (let off = 0; off < 6000;) {
       const rows = await q(527, { where: "1=1", outFields: "t_rechov,t_rechov_eng", returnDistinctValues: "true", returnGeometry: "false", orderByFields: "t_rechov", resultOffset: String(off), resultRecordCount: "1000" });
       all.push(...rows.map((r) => ({ he: String(r.attributes.t_rechov ?? "").trim(), en: title(r.attributes.t_rechov_eng?.trim()) || undefined })));
-      if (rows.length < 1000) break;
+      if (!rows.length) break;
+      off += rows.length;
     }
-    return all.filter((x, i, l) => x.he.length > 1 && l.findIndex((y) => y.he === x.he) === i);
-  })());
+    return all.filter((x, i, l) => x.he.length > 1 && l.findIndex((y) => y.he === x.he && y.en === x.en) === i);
+  })().catch((error) => { streetCache = null; throw error; }));
 
 /* ---------------- reading a pasted link or listing text ---------------- */
 
@@ -131,7 +131,7 @@ export const resolveInput = async (raw: string): Promise<Resolved> => {
       if (i >= 0 && (!best || len > best.len)) best = { he: s.he, idx: i, len };
     }
     if (best) {
-      const after = (he.slice(best.idx + best.len, best.idx + best.len + 8).match(/^\s*(\d{1,3})(?!\d)/) ?? body.slice(best.idx + best.len, best.idx + best.len + 8).match(/^\s*(\d{1,3})(?!\d)/));
+      const after = (he.slice(best.idx + best.len).match(/^\s*(\d+)(?!\d)/) ?? body.slice(best.idx + best.len).match(/^\s*(\d+)(?!\d)/));
       return { kind: "street", street: best.he, number: after ? Number(after[1]) : undefined };
     }
   }

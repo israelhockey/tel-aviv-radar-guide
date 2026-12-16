@@ -43,13 +43,16 @@ export const AddressSearch = ({ big = false, autoFocus = false }: { big?: boolea
   const looksPasted = /https?:\/\//i.test(text) || text.length > 60;
 
   useEffect(() => {
+    let cancelled = false;
     window.clearTimeout(timer.current);
     setNote(null);
+    setList([]);
+    setActive(-1);
     if (looksPasted || text.trim().length < 2) { setList([]); return; }
     timer.current = window.setTimeout(() => {
-      searchAddresses(text).then((r) => { setList(r); setOpen(true); setActive(-1); }).catch(() => setList([]));
+      searchAddresses(text).then((r) => { if (!cancelled) { setList(r); setOpen(true); setActive(-1); } }).catch(() => { if (!cancelled) setList([]); });
     }, 220);
-    return () => window.clearTimeout(timer.current);
+    return () => { cancelled = true; window.clearTimeout(timer.current); };
   }, [text, looksPasted]);
 
   const go = (a: Address) => navigate(checkUrl(a.lat, a.lon, he ? a.label : a.labelEn ?? a.label));
@@ -57,9 +60,12 @@ export const AddressSearch = ({ big = false, autoFocus = false }: { big?: boolea
   const submit = async (e?: FormEvent) => {
     e?.preventDefault();
     if (active >= 0 && list[active]) return go(list[active]);
-    if (!looksPasted && list[0]) return go(list[0]);
     setBusy(true);
     try {
+      if (!looksPasted) {
+        const addresses = await searchAddresses(text);
+        if (addresses[0]) return go(addresses[0]);
+      }
       const r = await resolveInput(text);
       if (r.kind === "point") {
         const a = await nearestAddress(r.lat, r.lon).catch(() => null);
@@ -67,7 +73,7 @@ export const AddressSearch = ({ big = false, autoFocus = false }: { big?: boolea
       }
       if (r.kind === "street") {
         const exact = r.number != null ? (await searchAddresses(`${r.street} ${r.number}`))[0] : undefined;
-        const a = exact ?? (await streetPoint(r.street));
+        const a = r.number != null ? exact : await streetPoint(r.street);
         if (a) return go(a);
       }
       if (r.kind === "link-only") {
