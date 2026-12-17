@@ -22,6 +22,7 @@ import { stageEn, typeEn } from "@/lib/live/build";
 import { HOODS } from "@/content/hoods";
 import type { FeedEvent, Hotel, Place } from "@/lib/live/sources";
 import { lineText, nextOccurrence, type HolidayKey } from "@/lib/holidays";
+import { dayLabel, timeOf, weekLabel, weekOf } from "@/lib/thisWeek";
 import { addressEn, hasContent, monthLabel, reportPath, summaryOf, type MonthReport, type ReportIndex, type ReportRow } from "@/lib/reports";
 
 type Photo = { src: string; by?: string; license?: string; page?: string };
@@ -527,6 +528,27 @@ const streetPages = (d: Data): Page[] => {
   return out;
 };
 
+// ---------- this week in Tel Aviv ----------
+
+const thisWeekPage = (d: Data): Page => {
+  const w = weekOf(d.events, new Date(d.now));
+  const label = weekLabel(w);
+  const ev = (e: FeedEvent) => `<li><a href="/event/${eventSlug(e)}">${esc(e.title)}</a>${e.venue ? `, ${esc(e.venue)}` : ""}${timeOf(e) ? `, ${timeOf(e)}` : ""}${e.free ? " (free)" : ""}</li>`;
+  const top = w.sections.flatMap((s) => s.events).slice(0, 3).map((e) => e.title);
+  return {
+    path: "/this-week",
+    title: `This week in Tel Aviv: ${label} · ${SITE_NAME}`,
+    description: clip(`What's on in Tel Aviv this week, ${label}: ${w.total} events, from ${top.join(", ")}. Concerts, comedy, parties, markets, free events and things to do with kids.`),
+    priority: 0.9, changefreq: "daily", lastmod: d.now.slice(0, 10),
+    jsonld: [crumbs([["What's on", "/events"], ["This week", "/this-week"]]), itemList(`This week in Tel Aviv, ${label}`, w.sections.flatMap((s) => s.events).slice(0, 40).map((e) => [e.title, `/event/${eventSlug(e)}`]))],
+    body: frame(`<h1>This week in Tel Aviv: ${esc(label)}</h1><p>${w.total} events in the next seven days, picked from every listing in the city and updated every two hours.</p>`
+      + (w.holidays.length ? `<h2>Holidays this week</h2><ul>${w.holidays.map((h) => `<li><a href="/magazine/${h.slug}">${esc(h.en)}</a>: ${esc(h.when)}</li>`).join("")}</ul>` : "")
+      + w.sections.map((s) => `<h2>${esc(s.en)}</h2><ul>${s.events.map(ev).join("")}</ul>`).join("")
+      + `<h2>Day by day</h2>${w.days.filter((x) => x.events.length).map((x) => `<h3>${esc(dayLabel(x.key))}</h3><ul>${x.events.slice(0, 8).map(ev).join("")}</ul>`).join("")}`
+      + `<p><a href="/events">Full calendar</a> · <a href="/free">Free events</a> · <a href="/magazine/nightlife-guide-tel-aviv">Nightlife guide</a> · <a href="/magazine/things-to-do-with-kids-tel-aviv">With kids</a></p>`),
+  };
+};
+
 // ---------- monthly construction reports ----------
 
 const reportPages = (d: Data): Page[] => {
@@ -592,6 +614,7 @@ export const renderSite = (d: Data): Page[] => {
     ...WALKS.map((w) => walkPage(data, w)),
     ...areaPages(data),
     ...reportPages(data),
+    thisWeekPage(data),
     ...streetPages(data),
     ...cravingPages(data),
     ...d.places.filter((p) => p.kind !== "bicycle_rental" && p.name).map((p) => placePage(data, p)),

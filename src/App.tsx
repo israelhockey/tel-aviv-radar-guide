@@ -27,6 +27,7 @@ import Check from "./pages/Check";
 import Report from "./pages/Report";
 import Manage from "./pages/Manage";
 import ConstructionReport from "./pages/ConstructionReport";
+import ThisWeek from "./pages/ThisWeek";
 import Compare from "./pages/Compare";
 import NoiseRules from "./pages/NoiseRules";
 import Street from "./pages/Street";
@@ -90,6 +91,7 @@ const App = () => (
           <Route path="/check" element={<Check />} />
           <Route path="/report" element={<Report />} />
           <Route path="/manage" element={<Manage />} />
+          <Route path="/this-week" element={<ThisWeek />} />
           <Route path="/construction-report" element={<ConstructionReport />} />
           <Route path="/construction-report/:hood" element={<ConstructionReport />} />
           <Route path="/construction-report/:hood/:month" element={<ConstructionReport />} />

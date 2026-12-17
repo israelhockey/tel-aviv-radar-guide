@@ -164,6 +164,7 @@ const WhatsOn = () => {
         <div className="mt-5 flex gap-2">
           <button aria-pressed={view === "list"} onClick={() => setView("list")} className={chip(view === "list")}>{t("on.viewList")}</button>
           <button aria-pressed={view === "calendar"} onClick={() => setView("calendar")} className={chip(view === "calendar")}>{t("on.viewCalendar")}</button>
+          <Link to="/this-week" className={chip(false)}>{lang === "he" ? "השבוע בתל אביב" : "This week, picked"}</Link>
         </div>
         {view === "calendar" && (
           <MonthCalendar events={(data?.events ?? []).filter((e) => (!freeOnly || e.free) && (cats.size === 0 ? e.category !== "community" : cats.has(e.category)))} selected={day} onSelect={(d) => setDay((x) => (x === d ? null : d))} />
