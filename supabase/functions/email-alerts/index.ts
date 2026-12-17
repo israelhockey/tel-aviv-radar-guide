@@ -8,6 +8,7 @@ import { adminClient, corsHeaders, ok, err } from "../_shared/utils.ts";
 import {
   Alert, Change, Lang, SITE, button, changeRow, changeText, esc, fetchChanges, h1, h2, layout, links, loadTx, near, p, rowsTable, send, small,
 } from "../_shared/mail.ts";
+import { sendWelcome } from "../_shared/welcome.ts";
 
 const MAX_ROWS = 8;
 const today = () => new Date().toISOString().slice(0, 10);
@@ -80,6 +81,23 @@ Deno.serve(async (req) => {
 
     const secret = Deno.env.get("CRON_SECRET");
     if (secret && u.searchParams.get("key") !== secret && req.headers.get("x-cron-key") !== secret) return err("forbidden", 403);
+    // ?mode=welcome: the confirm email for everyone who signed up but never got one (sent once each).
+    if (u.searchParams.get("mode") === "welcome") {
+      const sb = adminClient();
+      const { data: rows, error } = await sb.from("subscribers").select("id, email, preferences").eq("status", "active").is("confirmed_at", null).limit(500);
+      if (error) return err(error.message, 500);
+      let sent = 0, skipped = 0, failed = 0;
+      for (const r of rows ?? []) {
+        const prefs = (r.preferences ?? {}) as Record<string, unknown>;
+        if (prefs.welcome_sent_at) { skipped++; continue; }
+        const res = await sendWelcome({ id: r.id, email: r.email, lang: prefs.lang === "he" ? "he" : "en", name: prefs.name as string | undefined, alerts: (prefs.alerts as Alert[]) ?? [], frequency: String(prefs.frequency ?? "instant") });
+        if (!res.ok) { failed++; if (String(res.error).includes("RESEND_API_KEY")) return ok({ needs_secret: true }); continue; }
+        sent++;
+        await sb.from("subscribers").update({ preferences: { ...prefs, welcome_sent_at: new Date().toISOString() } }).eq("id", r.id);
+        await new Promise((x) => setTimeout(x, 250));
+      }
+      return ok({ mode: "welcome", sent, skipped, failed });
+    }
     const mode = u.searchParams.get("mode") === "weekly" ? "weekly" : "daily";
     const day = today();
     const mark = mode === "daily" ? "last_alert_day" : "last_weekly_day";
