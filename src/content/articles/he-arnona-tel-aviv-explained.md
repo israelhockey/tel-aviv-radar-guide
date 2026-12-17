@@ -4,6 +4,7 @@ dek: מה זו ארנונה, איך העירייה מחשבת אותה, מי מ�
 category: newcomers
 cover: city:rabin
 date: 2026-11-12
+updated: 2026-12-17
 tags: ארנונה, מסים עירוניים, עולים חדשים, שכירות
 lang: he
 pair: arnona-tel-aviv-explained
@@ -54,3 +55,11 @@ pair: arnona-tel-aviv-explained
 ### כמה הנחה מקבלים עולים חדשים?
 
 עד 90% על עד 100 מ״ר מהדירה, ל-12 חודשים בתוך 24 החודשים הראשונים אחרי העלייה. צריך להגיש בקשה במחלקת הארנונה.
+
+## קישורים שימושיים
+
+- [הנחות בארנונה בתל אביב: מי זכאי ואיך מגישים](/magazine/he-arnona-discounts-tel-aviv), כולל עולים חדשים, אזרחים ותיקים, הורים יחידים והורים לילדים עם מוגבלות.
+- [שכירת דירה בתל אביב](/magazine/he-renting-an-apartment-tel-aviv): מה לבדוק בחוזה, כולל מי משלם ארנונה.
+- [השכונות הכי טובות לגור בהן](/magazine/he-best-neighbourhoods-to-live-tel-aviv) ו[השכונות הכי טובות למשפחות](/magazine/he-best-neighbourhoods-for-families-tel-aviv).
+- [קונים דירה? מה לבדוק לפני שחותמים](/magazine/he-buying-an-apartment-tel-aviv-checklist).
+- [בודק הבנייה](/check?lang=he): מה בונים ליד הדירה, לפני שחותמים על חוזה.

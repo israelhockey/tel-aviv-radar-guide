@@ -4,6 +4,7 @@ dek: Jerusalem, the Dead Sea, Caesarea, Haifa and Akko: how far each one is, how
 category: tourists
 cover: city:jaffa
 date: 2026-10-19
+updated: 2026-12-17
 tags: day trips, Jerusalem, Dead Sea, visitors, tours
 featured: true
 ---
@@ -48,3 +49,23 @@ A UNESCO-listed old city of Crusader halls, Ottoman walls, a bustling market and
 - **Guided day tours** pick you up in Tel Aviv and handle the logistics, especially useful for the Dead Sea and Masada.
 
 [[tours: Tel Aviv day trip | Book a day trip from Tel Aviv]]
+
+## Closer to home
+
+You don't have to go far. A few half-day trips from the city:
+
+- **Jaffa.** Technically part of the city, but it feels like a different place. See [a day in Jaffa](/magazine/jaffa-day-guide).
+- **Herzliya and Apollonia.** A cliff-top national park with Crusader ruins over the sea, 20 minutes north.
+- **Ramat Gan Safari.** An open safari park and zoo just east of the city, great with kids. See [things to do with kids](/magazine/things-to-do-with-kids-tel-aviv).
+- **The Yarkon sources.** The national park at the source of the Yarkon River, near Rosh HaAyin, with an Ottoman fortress and walking trails.
+
+## When to go
+
+- **Avoid Shabbat for Jerusalem**, when most of it closes and trains don't run. See [Shabbat in Tel Aviv](/magazine/shabbat-in-tel-aviv).
+- **Holidays** mean crowded roads and parks; see our holiday guides, like [Passover](/magazine/passover-tel-aviv) and [Sukkot](/magazine/high-holidays-tel-aviv).
+- **Summer** is very hot inland and at the Dead Sea; start at dawn.
+- **Spring** is the best time for the north, when everything is green. See [weather by month](/magazine/tel-aviv-weather-by-month).
+
+## Base yourself well
+
+If you're planning several day trips, stay near a train station or a main road out of the city. See [where to stay in Tel Aviv](/magazine/where-to-stay-in-tel-aviv) and [from the airport to the city](/magazine/ben-gurion-airport-to-tel-aviv).

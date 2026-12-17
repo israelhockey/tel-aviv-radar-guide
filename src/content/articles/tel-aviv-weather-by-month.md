@@ -4,6 +4,7 @@ dek: Long hot summers, warm autumns and short rainy winters. What to expect each
 category: tourists
 cover: city:jaffa
 date: 2026-10-19
+updated: 2026-12-17
 tags: weather, climate, when to visit, visitors, beach
 featured: false
 ---
@@ -32,3 +33,29 @@ Mild: often sunny days in the high teens °C, cooler nights, and spells of heavy
 - **Cheapest:** winter, outside the holidays.
 
 [[tip: The sun is strong all year. Check the UV index on our beach page before a long day outside.]]
+
+## Month by month
+
+- **January:** the coldest and wettest month. Highs around 17–18°C, cold nights, storms. Sea around 17–18°C.
+- **February:** similar, with longer sunny spells between storms. Almond trees blossom.
+- **March:** spring begins; warmer days, the last rains, green parks. [Purim](/magazine/purim-tel-aviv) usually falls in March.
+- **April:** warm and pleasant, around 22–24°C. [Passover](/magazine/passover-tel-aviv) brings holiday crowds.
+- **May:** warm to hot, the sea warming up; beach season begins. [Independence Day](/magazine/independence-day-tel-aviv) is usually in late April or May.
+- **June:** hot and humid; long days, Pride, beach life.
+- **July and August:** the hottest months, around 30–31°C with high humidity and warm nights. Sea around 29–30°C. Jellyfish possible.
+- **September:** still hot, the sea at its warmest. The autumn holidays begin some years.
+- **October:** warm, often the best beach month, with the [autumn holidays](/magazine/high-holidays-tel-aviv) and Halloween.
+- **November:** first rains, pleasant days, cooler evenings.
+- **December:** mild, rainy spells, [Hanukkah](/magazine/hanukkah-tel-aviv) and [Christmas in Jaffa](/magazine/christmas-new-year-tel-aviv).
+
+These are typical averages; heatwaves (*sharav*) can push temperatures much higher in spring and autumn, when hot desert winds blow in.
+
+## Weather and construction
+
+Building work in Tel Aviv slows down in heavy rain and speeds up again after, and summer heat moves some works to early mornings and nights. If you're sensitive to noise, check your street on our [construction checker](/check) and read the [noise rules](/construction-noise-rules).
+
+## Useful pages
+
+- [Today's beach and sea conditions](/beach)
+- [Rainy day ideas](/magazine/rainy-day-tel-aviv)
+- [Best sunset spots](/magazine/best-sunset-spots-tel-aviv)

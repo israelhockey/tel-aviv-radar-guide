@@ -4,6 +4,7 @@ dek: The sun sets into the sea every evening. These are the spots locals head to
 category: outdoors
 cover: city:oldjaffa
 date: 2026-10-19
+updated: 2026-12-17
 tags: sunset, beach, outdoors, romantic, free
 featured: false
 ---
@@ -36,3 +37,32 @@ Anywhere along the promenade works. Walk south towards Jaffa as the sun sets for
 [[tip: Bring a layer in winter: it gets cool by the sea as soon as the sun goes down.]]
 
 More ideas: [free things to do](/magazine/free-things-to-do-tel-aviv) and [date night restaurants](/magazine/best-date-night-restaurants-tel-aviv).
+
+## When is sunset?
+
+Sunset in Tel Aviv ranges from around 16:40 in late November and early December to around 19:50 in late June. Daylight saving time starts in late March and ends in late October. Today's exact time is on our [beach page](/beach) and the [home page](/).
+
+## Sunset with a drink or dinner
+
+- **Beach bars** along Gordon, Frishman and Banana beaches serve drinks on the sand.
+- **The Tel Aviv Port** has restaurants with terraces facing west.
+- **Jaffa's old port** and the hill of Old Jaffa have restaurants and cafés with sea views.
+- **Rooftop bars** in hotels along the seafront look out over the whole coast.
+
+See [best cocktail bars](/magazine/best-cocktail-bars-tel-aviv) and [date-night restaurants](/magazine/best-date-night-restaurants-tel-aviv) for picks.
+
+## Sunset on Friday
+
+Friday sunset is special: Shabbat begins, the city slows down, and the drum circle gathers on the beach near the old Dolphinarium. See [Shabbat in Tel Aviv](/magazine/shabbat-in-tel-aviv).
+
+## Photography tips
+
+- Shoot north from Jaffa for the skyline, or south from the Hilton breakwater for Jaffa's silhouette.
+- The best colour often comes 10 to 15 minutes after the sun disappears.
+- Winter sunsets after a storm are the most dramatic of the year.
+
+## Useful pages
+
+- [Tel Aviv beaches guide](/magazine/tel-aviv-beaches-guide)
+- [A day in Jaffa](/magazine/jaffa-day-guide)
+- [Yarkon Park guide](/magazine/yarkon-park-guide)

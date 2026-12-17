@@ -4,6 +4,7 @@ dek: The Carmel Market, Levinsky, the Jaffa flea market, Sarona, Hatikva and the
 category: food
 cover: city:carmel
 date: 2026-10-19
+updated: 2026-12-17
 tags: markets, shuk, food, shopping
 featured: false
 ---
@@ -44,3 +45,22 @@ At the Tel Aviv Port, a covered market of food producers, plus a farmers' market
 - Taste before you buy: vendors are happy to let you try.
 
 This week's markets and fairs are on [What's on](/events?cat=market).
+
+## What to eat at the markets
+
+- **Carmel:** burekas, fresh juice, Yemenite *malawach* and *jachnun*, fresh fish sandwiches and small bars at the back of the market.
+- **Levinsky:** spices, gazoz (fizzy drinks with fruit syrups), Persian and Balkan deli food.
+- **Jaffa:** hummus nearby, Arab bakeries on Yefet Street, ka'ak (sesame bread).
+- **Sarona:** everything from ramen to Italian deli counters, in one hall.
+
+See [best street food](/magazine/best-street-food-tel-aviv), [best hummus](/magazine/best-hummus-tel-aviv) and [kosher restaurants](/magazine/kosher-restaurants-tel-aviv).
+
+## Living near a market
+
+Market streets are lively and central, but noisy early in the morning with deliveries and late at night with bars. Kerem HaTeimanim next to the Carmel Market and Florentin around Levinsky are popular, characterful places to live. Check any address on our [construction checker](/check) before you sign: the streets around both markets have a lot of new building and renovation. See the [Kerem HaTeimanim](/area/kerem-hateimanim) and [Florentin](/area/florentin) pages.
+
+## Useful pages
+
+- [Carmel Market food walk](/walks/carmel-market-food-walk)
+- [A day in Jaffa](/magazine/jaffa-day-guide)
+- [Florentin guide](/magazine/florentin-guide)

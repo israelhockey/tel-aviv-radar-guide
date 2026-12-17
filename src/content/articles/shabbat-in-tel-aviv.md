@@ -4,6 +4,7 @@ dek: Friday evening to Saturday night, the city slows down but doesn't stop. Her
 category: tourists
 cover: city:shabbat
 date: 2026-10-19
+updated: 2026-12-17
 tags: shabbat, weekend, transport, visitors
 featured: false
 ---
@@ -37,3 +38,23 @@ Most of Tel Aviv is relaxed about Shabbat. In religious neighbourhoods, and in J
 When Shabbat ends, the city switches back on: shops reopen in some areas, buses and trains restart, and Saturday night is a big night out.
 
 [[tip: Have plans for Saturday morning: a long brunch, the beach, or a walk in Yarkon Park are how locals do it.]]
+
+## Shabbat with kids
+
+Saturday is family day. Parks, playgrounds and beaches are full by mid-morning, Yarkon Park fills with picnics, and many museums are open. See [things to do with kids](/magazine/things-to-do-with-kids-tel-aviv) and the [Yarkon Park guide](/magazine/yarkon-park-guide).
+
+## Holidays work like Shabbat
+
+The main Jewish holidays follow the same pattern: no trains, light rail or most buses, and most shops closed. Plan around them using our holiday guides:
+
+- [Rosh Hashanah, Yom Kippur and Sukkot](/magazine/high-holidays-tel-aviv), including Yom Kippur, when the whole city stops
+- [Passover](/magazine/passover-tel-aviv)
+- [Independence Day](/magazine/independence-day-tel-aviv), a holiday when public transport does run
+
+## Construction and noise on Shabbat
+
+Building sites are generally not allowed to work on Shabbat and holidays, and night works need special permits. If a site near you is working when it shouldn't be, report it to the city hotline, 106. See [construction noise rules](/construction-noise-rules) and check your street on our [construction checker](/check).
+
+## Where to stay for Shabbat
+
+If you're visiting and want things open around you on Saturday, stay in the centre, near the port or in Jaffa, where restaurants and some shops open. See [where to stay in Tel Aviv](/magazine/where-to-stay-in-tel-aviv).
