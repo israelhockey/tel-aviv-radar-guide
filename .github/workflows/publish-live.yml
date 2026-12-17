@@ -1,0 +1,33 @@
+name: Publish the live site
+# The live site (Cloudflare Pages) builds from the "live" branch. This moves "live" to the latest main:
+#   - every morning, after the nightly data refreshes, so Google sees fresh pages every day
+#   - whenever code changes (not for the data-only commits the bots make every two hours)
+#   - or by hand: Actions → Publish the live site → Run workflow
+on:
+  schedule:
+    - cron: "53 5 * * *"   # 07:53 Israel winter time
+  push:
+    branches: [main]
+    paths-ignore:
+      - "public/data/**"
+      - "data/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-live
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Move live to main
+        run: |
+          git push --force origin HEAD:refs/heads/live
+          echo "live is now $(git rev-parse --short HEAD)"
