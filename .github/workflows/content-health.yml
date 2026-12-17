@@ -1,0 +1,36 @@
+name: Monthly content check
+# On the 1st of every month: list guides that need a refresh (stale, closed places, holidays coming up,
+# too short), save it for /admin/health and open a GitHub issue so it lands in the owner's inbox.
+on:
+  schedule:
+    - cron: "17 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-save --no-audit --no-fund @hebcal/core@5
+      - run: node scripts/content-health.mjs
+      - name: Save the report
+        run: |
+          git add public/data/content-health.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "tlv-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Monthly content check"
+          git pull --rebase origin main
+          git push
+      - name: Open an issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "Content check: $(date +%B\ %Y)" --body-file content-health.md

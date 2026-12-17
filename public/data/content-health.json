@@ -1,0 +1,116 @@
+{
+ "generated": "2026-12-17T18:48:18.784Z",
+ "stale": [],
+ "missing": [
+  {
+   "slug": "best-sushi-asian-tel-aviv",
+   "title": "The best sushi and Asian food in Tel Aviv",
+   "name": "Chop Chop"
+  }
+ ],
+ "upcoming": [
+  {
+   "slug": "christmas-new-year-tel-aviv",
+   "title": "Christmas and New Year's Eve in Tel Aviv",
+   "date": "2026-12-24",
+   "last": "2026-12-17"
+  }
+ ],
+ "short": [
+  {
+   "slug": "48-hours-in-tel-aviv",
+   "title": "48 hours in Tel Aviv",
+   "words": 301
+  },
+  {
+   "slug": "ben-gurion-airport-to-tel-aviv",
+   "title": "Ben Gurion Airport to Tel Aviv: train, taxi or bus",
+   "words": 362
+  },
+  {
+   "slug": "best-sunset-spots-tel-aviv",
+   "title": "The best places to watch the sunset in Tel Aviv",
+   "words": 474
+  },
+  {
+   "slug": "dog-friendly-tel-aviv",
+   "title": "Dog-friendly Tel Aviv: parks, beaches and cafés",
+   "words": 435
+  },
+  {
+   "slug": "halloween-tel-aviv",
+   "title": "Halloween in Tel Aviv",
+   "words": 474
+  },
+  {
+   "slug": "he-48-hours-in-tel-aviv",
+   "title": "48 שעות בתל אביב",
+   "words": 235
+  },
+  {
+   "slug": "he-arnona-tel-aviv-explained",
+   "title": "ארנונה בתל אביב: איך זה עובד ואיך משלמים פחות",
+   "words": 467
+  },
+  {
+   "slug": "he-best-hummus-tel-aviv",
+   "title": "החומוס הכי טוב בתל אביב-יפו",
+   "words": 171
+  },
+  {
+   "slug": "he-best-neighbourhoods-to-live-tel-aviv",
+   "title": "השכונות הכי טובות לגור בהן בתל אביב, ולמי כל אחת מתאימה",
+   "words": 423
+  },
+  {
+   "slug": "he-tel-aviv-beaches-guide",
+   "title": "מדריך החופים של תל אביב",
+   "words": 437
+  },
+  {
+   "slug": "he-tel-aviv-light-rail-guide",
+   "title": "הרכבת הקלה בתל אביב: איך נוסעים בקו האדום",
+   "words": 341
+  },
+  {
+   "slug": "he-where-to-stay-in-tel-aviv",
+   "title": "איפה לישון בתל אביב: האזורים הכי טובים",
+   "words": 346
+  },
+  {
+   "slug": "learn-hebrew-tel-aviv",
+   "title": "Learning Hebrew in Tel Aviv",
+   "words": 418
+  },
+  {
+   "slug": "lgbtq-tel-aviv",
+   "title": "LGBTQ+ Tel Aviv: a guide to one of the world's gayest cities",
+   "words": 453
+  },
+  {
+   "slug": "meet-people-tel-aviv",
+   "title": "How to meet people in Tel Aviv",
+   "words": 440
+  },
+  {
+   "slug": "purim-tel-aviv",
+   "title": "Purim in Tel Aviv",
+   "words": 498
+  },
+  {
+   "slug": "rainy-day-tel-aviv",
+   "title": "What to do on a rainy day in Tel Aviv",
+   "words": 401
+  },
+  {
+   "slug": "tel-aviv-on-a-budget",
+   "title": "Tel Aviv on a budget: how to save in one of the world's priciest cities",
+   "words": 361
+  },
+  {
+   "slug": "tipping-in-israel",
+   "title": "Tipping in Israel: how much, where and how",
+   "words": 404
+  }
+ ]
+}

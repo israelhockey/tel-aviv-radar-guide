@@ -28,6 +28,7 @@ import Report from "./pages/Report";
 import Manage from "./pages/Manage";
 import ConstructionReport from "./pages/ConstructionReport";
 import ThisWeek from "./pages/ThisWeek";
+import HealthAdmin from "./pages/admin/HealthAdmin";
 import Compare from "./pages/Compare";
 import NoiseRules from "./pages/NoiseRules";
 import Street from "./pages/Street";
@@ -122,6 +123,7 @@ const App = () => (
           <Route path="/admin/newsletter" element={<NewsletterAdmin />} />
           <Route path="/admin/sources" element={<SourcesAdmin />} />
           <Route path="/admin/signups" element={<SignupsAdmin />} />
+          <Route path="/admin/health" element={<HealthAdmin />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>

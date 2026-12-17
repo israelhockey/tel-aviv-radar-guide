@@ -4,11 +4,12 @@ import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
 import { Button } from "@/components/ui/button";
 import { LogoMark } from "@/components/site/Logo";
-import { LayoutDashboard, Inbox, FileText, Rss, Mail, Users, LogOut, AlertTriangle, UserPlus } from "lucide-react";
+import { LayoutDashboard, Inbox, FileText, Rss, Mail, Users, LogOut, AlertTriangle, UserPlus, HeartPulse } from "lucide-react";
 
 const NAV = [
   { to: "/admin", label: "Overview", icon: LayoutDashboard, end: true },
   { to: "/admin/signups", label: "Sign-ups", icon: UserPlus },
+  { to: "/admin/health", label: "Content check", icon: HeartPulse },
   { to: "/admin/import", label: "Import center", icon: Rss },
   { to: "/admin/queue", label: "Review queue", icon: Inbox },
   { to: "/admin/content", label: "Content", icon: FileText },
