@@ -24,6 +24,11 @@
   "lon": null,
   "checked": "2026-12-14T14:38:10.993Z"
  },
+ "Abarbanel 13 tel aviv": {
+  "lat": 32.058072,
+  "lon": 34.767099,
+  "checked": "2026-12-17T16:45:43.836Z"
+ },
  "Abraham Tel Aviv": {
   "lat": 32.087184,
   "lon": 34.818674,
@@ -57,7 +62,7 @@
  "AMAMA, תל אביב-יפו": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-10T10:34:07.639Z"
+  "checked": "2026-12-17T16:45:55.059Z"
  },
  "Amphi": {
   "lat": null,
@@ -107,7 +112,7 @@
  "Bavel TLV": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-10T10:35:20.928Z"
+  "checked": "2026-12-17T16:46:57.970Z"
  },
  "Ben Gamliel St 12, Tel Aviv-Yafo": {
   "lat": 32.052753,
@@ -267,7 +272,7 @@
  "Hameretz2": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-10T10:35:10.646Z"
+  "checked": "2026-12-17T16:46:41.643Z"
  },
  "Hangar 11": {
   "lat": 32.098389,
@@ -313,6 +318,11 @@
   "lat": null,
   "lon": null,
   "checked": "2026-11-15T09:39:43.123Z"
+ },
+ "Institut français de Tel Aviv": {
+  "lat": 32.063056,
+  "lon": 34.7697528,
+  "checked": "2026-12-17T16:46:44.612Z"
  },
  "Institut français Tel Aviv": {
   "lat": 32.063056,
@@ -487,7 +497,7 @@
  "Ozen - אוזן": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-10T10:34:18.758Z"
+  "checked": "2026-12-17T16:45:39.894Z"
  },
  "Panama Pizza": {
   "lat": 32.0939525,
@@ -557,7 +567,7 @@
  "Studio Elisabeth סטודיו אליזבת": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-10T10:35:16.381Z"
+  "checked": "2026-12-17T16:46:54.055Z"
  },
  "Tash and Tasha, מתחם התחנה, פרופסור יחזקאל קויפמן, תל אביב-יפו, -, Tel Aviv, IL": {
   "lat": null,
@@ -657,7 +667,7 @@
  "The Wave Club - שבח 1 פינת יד חרוצים": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-10T10:34:45.444Z"
+  "checked": "2026-12-17T16:46:06.402Z"
  },
  "The Zone - מועדון האזור": {
   "lat": null,
@@ -842,7 +852,7 @@
  "אולם אסיא, מוזיאון תל אביב לאמנות, Sderot Sha'ul HaMelech 27, Tel Aviv-Jaffa": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-10T10:34:55.114Z"
+  "checked": "2026-12-17T16:46:22.252Z"
  },
  "אולם אסיא, מוזיאון תל אביב לאמנות, Sderot Sha'ul HaMelech 27, Tel Aviv-Jaffa// 6423931": {
   "lat": null,
@@ -1112,7 +1122,7 @@
  "דאנס תל אביב - Dance Tel Aviv": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-10T10:35:04.891Z"
+  "checked": "2026-12-17T16:46:31.445Z"
  },
  "דרויאנוב, תל אביב - יפו, ישראל": {
   "lat": 32.0769086,
@@ -1172,7 +1182,7 @@
  "הודנא בר": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-10T10:34:49.370Z"
+  "checked": "2026-12-17T16:46:16.276Z"
  },
  "הוואנה מיוזיק קלאב - הופעות": {
   "lat": null,
@@ -1299,6 +1309,11 @@
   "lon": null,
   "checked": "2026-10-18T22:40:52.960Z"
  },
+ "טרב Tarab TLV": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-17T16:46:26.679Z"
+ },
  "ידידיה פרנקל 13, Tel Aviv, Israel": {
   "lat": 32.0572191,
   "lon": 34.7682178,
@@ -1397,7 +1412,7 @@
  "מוזיאון נחום גוטמן לאמנות": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-10T10:33:51.010Z"
+  "checked": "2026-12-17T16:46:48.734Z"
  },
  "מוזיאון תל אביב לאומנות": {
   "lat": 32.0775956,
@@ -1417,7 +1432,7 @@
  "מועדון בראסקו Brasco": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-10T10:34:38.286Z"
+  "checked": "2026-12-17T16:45:58.503Z"
  },
  "מועדון גגרין": {
   "lat": 32.0535349,
@@ -1567,7 +1582,7 @@
  "פארק התחנה תל אביב-יפו": {
   "lat": null,
   "lon": null,
-  "checked": "2026-11-26T04:14:37.672Z"
+  "checked": "2026-12-17T16:46:36.320Z"
  },
  "‎פראנצויז 12‎, Tel Aviv, Israel": {
   "lat": 32.055606,
@@ -1604,6 +1619,11 @@
   "lon": 34.773162,
   "checked": "2026-11-22T12:44:45.637Z"
  },
+ "קוביה 6": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-17T16:46:11.816Z"
+ },
  "קומדי בר תל אביב": {
   "lat": null,
   "lon": null,
@@ -1627,7 +1647,7 @@
  "קפה בקיבוץ": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-10T10:34:34.009Z"
+  "checked": "2026-12-17T16:45:48.927Z"
  },
  "קרית מוצקין": {
   "lat": null,
