@@ -180,6 +180,7 @@ const HoodBuild = ({ hood }: { hood: (typeof NEIGHBOURHOODS)[number] }) => {
       <div className="mt-5 flex flex-wrap gap-2">
         <Link to={checkUrl(hood.lat, hood.lon, name, 500)} className="h-11 inline-flex items-center rounded-md bg-[#ffcb05] px-5 font-extrabold text-[#0b1a33]">{L("See it on the map", "לצפייה במפה")}</Link>
         <Link to="/check" className="h-11 inline-flex items-center rounded-md bg-white/15 px-5 font-bold hover:bg-white/25">{L("Check your exact address", "בדיקת הכתובת המדויקת שלך")}</Link>
+        <Link to={`/construction-report/${hoodSlug(hood)}`} className="h-11 inline-flex items-center rounded-md bg-white/15 px-5 font-bold hover:bg-white/25">{L("This month's construction report", "דוח הבנייה של החודש")}</Link>
         <Link to="/construction-noise-rules" className="h-11 inline-flex items-center rounded-md bg-white/15 px-5 font-bold hover:bg-white/25">{L("Noise rules", "כללי רעש")}</Link>
       </div>
     </section>

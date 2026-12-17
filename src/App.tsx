@@ -26,6 +26,7 @@ import Nightlife from "./pages/Nightlife";
 import Check from "./pages/Check";
 import Report from "./pages/Report";
 import Manage from "./pages/Manage";
+import ConstructionReport from "./pages/ConstructionReport";
 import Compare from "./pages/Compare";
 import NoiseRules from "./pages/NoiseRules";
 import Street from "./pages/Street";
@@ -89,6 +90,9 @@ const App = () => (
           <Route path="/check" element={<Check />} />
           <Route path="/report" element={<Report />} />
           <Route path="/manage" element={<Manage />} />
+          <Route path="/construction-report" element={<ConstructionReport />} />
+          <Route path="/construction-report/:hood" element={<ConstructionReport />} />
+          <Route path="/construction-report/:hood/:month" element={<ConstructionReport />} />
           <Route path="/compare" element={<Compare />} />
           <Route path="/construction-noise-rules" element={<NoiseRules />} />
           <Route path="/street" element={<Street />} />

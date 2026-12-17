@@ -21,12 +21,14 @@ import { nearbyStreets, numbersOn, streetIndex, streetName, streetPath, streetSl
 import { stageEn, typeEn } from "@/lib/live/build";
 import { HOODS } from "@/content/hoods";
 import type { FeedEvent, Hotel, Place } from "@/lib/live/sources";
+import { addressEn, hasContent, monthLabel, reportPath, summaryOf, type MonthReport, type ReportIndex, type ReportRow } from "@/lib/reports";
 
 type Photo = { src: string; by?: string; license?: string; page?: string };
 type SnapItem = { kind: string; key: string; lat: number; lon: number; stage?: string; title?: string; address?: string; units?: number; tama38?: boolean; opened?: number; from?: number; to?: number; hours?: string };
 export type Data = {
   streets?: Street[];
   snapshot?: Record<string, SnapItem>;
+  reports?: { index: ReportIndex; months: Record<string, MonthReport | null> };
   places: Place[];
   hotels: Hotel[];
   events: FeedEvent[];
@@ -399,7 +401,7 @@ const areaPages = (d: Data): Page[] => {
       description: clip(HOODS[h.en] ? `${HOODS[h.en].tagline.en}. What it's like to live in ${h.en}, who it suits, construction and noise nearby, and ${kinds.map(({ k, list }) => `${list.length} ${k.en.toLowerCase()}`).join(", ")}.` : `A guide to ${h.en} in Tel Aviv: ${kinds.map(({ k, list }) => `${list.length} ${k.en.toLowerCase()}`).join(", ")}, with opening hours, a map and what's on nearby.`),
       priority: 0.7, changefreq: "weekly",
       jsonld: [crumbs([["Neighbourhoods", "/area"], [h.en, `/area/${slug}`]]), itemList(`Places in ${h.en}`, all.slice(0, 50).map((p) => [nameOf(p), `/place/${placeSlug(p)}`]))],
-      body: frame(`<h1>${esc(h.en)}</h1>${HOODS[h.en] ? `<p><strong>${esc(HOODS[h.en].tagline.en)}.</strong> ${esc(HOODS[h.en].vibe.en)}</p><h2>Good for</h2><p>${esc(HOODS[h.en].goodFor.en)}</p><h2>Worth knowing</h2><p>${esc(HOODS[h.en].watch.en)}</p><h2>Getting around</h2><p>${esc(HOODS[h.en].around.en)}</p><p><a href="/check?lat=${h.lat}&amp;lon=${h.lon}&amp;r=500&amp;a=${encodeURIComponent(h.en)}">Construction and noise in ${esc(h.en)}</a></p>` : ""}${(d.streets ?? []).filter((x) => x.en && neighbourhoodOf(x)?.en === h.en).slice(0, 14).map((x) => `<a href="${streetPath(x)}">${esc(streetName(x) ?? "")}</a>`).join(" · ")}${guide ? `<p>Read our <a href="/magazine/${guide.slug}">${esc(guide.title)}</a>.</p>` : ""}${kinds.map(({ k, list }) => `<h2><a href="/area/${slug}/${k.id}">${esc(k.en)} in ${esc(h.en)}</a></h2><ul>${list.slice(0, 8).map(placeLine).join("")}</ul>`).join("")}${ev.length ? `<h2>On nearby</h2><ul>${ev.map((e) => `<li><a href="/event/${eventSlug(e)}">${esc(e.title)}</a></li>`).join("")}</ul>` : ""}`),
+      body: frame(`<h1>${esc(h.en)}</h1>${HOODS[h.en] ? `<p><strong>${esc(HOODS[h.en].tagline.en)}.</strong> ${esc(HOODS[h.en].vibe.en)}</p><h2>Good for</h2><p>${esc(HOODS[h.en].goodFor.en)}</p><h2>Worth knowing</h2><p>${esc(HOODS[h.en].watch.en)}</p><h2>Getting around</h2><p>${esc(HOODS[h.en].around.en)}</p><p><a href="/check?lat=${h.lat}&amp;lon=${h.lon}&amp;r=500&amp;a=${encodeURIComponent(h.en)}">Construction and noise in ${esc(h.en)}</a> · <a href="/construction-report/${slug}">This month's construction report for ${esc(h.en)}</a></p>` : ""}${(d.streets ?? []).filter((x) => x.en && neighbourhoodOf(x)?.en === h.en).slice(0, 14).map((x) => `<a href="${streetPath(x)}">${esc(streetName(x) ?? "")}</a>`).join(" · ")}${guide ? `<p>Read our <a href="/magazine/${guide.slug}">${esc(guide.title)}</a>.</p>` : ""}${kinds.map(({ k, list }) => `<h2><a href="/area/${slug}/${k.id}">${esc(k.en)} in ${esc(h.en)}</a></h2><ul>${list.slice(0, 8).map(placeLine).join("")}</ul>`).join("")}${ev.length ? `<h2>On nearby</h2><ul>${ev.map((e) => `<li><a href="/event/${eventSlug(e)}">${esc(e.title)}</a></li>`).join("")}</ul>` : ""}`),
     });
     for (const { k, list } of kinds) {
       out.push({
@@ -520,6 +522,60 @@ const streetPages = (d: Data): Page[] => {
   return out;
 };
 
+// ---------- monthly construction reports ----------
+
+const reportPages = (d: Data): Page[] => {
+  const idx = d.reports?.index; if (!idx?.current) return [];
+  const cur = idx.current;
+  const out: Page[] = [];
+  const byHe = new Map((d.streets ?? []).filter((s) => s.en).map((s) => [s.he, s]));
+  const enName = (he: string) => { const s = byHe.get(he); return s ? streetName(s) ?? undefined : undefined; };
+  const rowHtml = (r: ReportRow, stage = false) =>
+    `<li><a href="/check?lat=${r.lat}&amp;lon=${r.lon}&amp;r=100${r.address ? `&amp;a=${encodeURIComponent(addressEn(r.address, enName))}` : ""}">${esc(addressEn(r.address, enName))}</a>: ${esc(typeEn(r.title) ?? r.title ?? "")}${r.units ? `, ${r.units} homes` : ""}${r.tama38 ? " (TAMA 38)" : ""}. ${stage ? `Now: ${esc(stageEn(r.stage) ?? "")}` : esc(stageEn(r.stage) ?? "")}</li>`;
+  const listed: { slug: string; name: string; months: string[] }[] = [];
+  for (const h of NEIGHBOURHOODS) {
+    const slug = hoodSlug(h);
+    const months = (idx.months ?? []).filter((m) => m === cur ? !!d.reports?.months[m]?.hoods[slug] : hasContent(d.reports?.months[m]?.hoods[slug]));
+    if (!months.length) continue;
+    listed.push({ slug, name: h.en, months });
+    months.forEach((m) => {
+      const rep = d.reports!.months[m]!, r = rep.hoods[slug];
+      const prevMonth = idx.months[idx.months.indexOf(m) + 1];
+      const prev = prevMonth ? d.reports?.months[prevMonth]?.hoods[slug] : undefined;
+      const label = monthLabel(m);
+      const p = reportPath(slug, m, cur);
+      const streets = r.streets.map((s) => byHe.get(s.he)).filter(Boolean) as Street[];
+      const archive = months.filter((x) => x !== m).slice(0, 6);
+      out.push({
+        path: p,
+        title: `What's being built in ${h.en}: ${label} construction report · ${SITE_NAME}`,
+        description: clip(summaryOf(r, m, "en", prev).join(" ")),
+        type: "article", priority: m === cur ? 0.7 : 0.4, changefreq: m === cur ? "daily" : "monthly", lastmod: rep.generated.slice(0, 10),
+        jsonld: [
+          crumbs([["Neighbourhoods", "/area"], [h.en, `/area/${slug}`], [`Construction report, ${label}`, p]]),
+          { "@context": "https://schema.org", "@type": "Article", headline: `What's being built in ${h.en}: ${label}`, datePublished: `${m}-01`, dateModified: rep.generated.slice(0, 10), author: { "@type": "Organization", name: SITE_NAME }, publisher: { "@type": "Organization", name: SITE_NAME }, mainEntityOfPage: abs(p) },
+        ],
+        body: frame(`<h1>What's being built in ${esc(h.en)}: ${esc(label)}</h1>${summaryOf(r, m, "en", prev).map((x) => `<p>${esc(x)}</p>`).join("")}`
+          + (r.requests.length ? `<h2>New permit requests</h2><ul>${r.requests.map((x) => rowHtml(x)).join("")}</ul>` : "")
+          + (r.stages.length ? `<h2>Permits that moved forward</h2><ul>${r.stages.map((x) => rowHtml(x, true)).join("")}</ul>` : "")
+          + (streets.length ? `<h2>Busiest streets</h2><p>${streets.map((s) => `<a href="${streetPath(s)}">${esc(streetName(s) ?? "")}</a>`).join(" · ")}</p>` : "")
+          + `<p><a href="/check?lat=${h.lat}&amp;lon=${h.lon}&amp;r=600&amp;a=${encodeURIComponent(h.en)}">See every permit and building site in ${esc(h.en)} on the map</a> · <a href="/area/${slug}">${esc(h.en)} neighbourhood guide</a></p>`
+          + (archive.length ? `<h2>Earlier reports</h2><ul>${archive.map((x) => `<li><a href="${reportPath(slug, x, cur)}">${esc(monthLabel(x))}</a></li>`).join("")}</ul>` : "")
+          + `<p><small>From Tel Aviv-Yafo's open building permit and construction records, refreshed nightly. Neighbourhood boundaries are approximate.</small></p>`),
+      });
+    });
+  }
+  out.push({
+    path: "/construction-report",
+    title: `Tel Aviv construction reports by neighbourhood, ${monthLabel(cur)} · ${SITE_NAME}`,
+    description: clip(`What's being built in every Tel Aviv neighbourhood this month: new building permit requests, permits granted, construction starts, TAMA 38 projects and road works, from the city's own records.`),
+    priority: 0.7, changefreq: "daily",
+    jsonld: [crumbs([["Construction reports", "/construction-report"]])],
+    body: frame(`<h1>Construction reports by neighbourhood</h1><p>Every month we sum up what's being built in each Tel Aviv neighbourhood from the city's own records.</p><ul>${listed.map((x) => `<li><a href="${reportPath(x.slug)}">${esc(x.name)}: ${esc(monthLabel(cur))}</a></li>`).join("")}</ul>`),
+  });
+  return out;
+};
+
 export const renderSite = (d: Data): Page[] => {
   const nowMs = Date.parse(d.now);
   // Weekly community classes are thin pages; leave them out of the index.
@@ -530,6 +586,7 @@ export const renderSite = (d: Data): Page[] => {
     ...ARTICLES.map((a) => articlePage(data, a)),
     ...WALKS.map((w) => walkPage(data, w)),
     ...areaPages(data),
+    ...reportPages(data),
     ...streetPages(data),
     ...cravingPages(data),
     ...d.places.filter((p) => p.kind !== "bicycle_rental" && p.name).map((p) => placePage(data, p)),

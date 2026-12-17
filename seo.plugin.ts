@@ -44,6 +44,12 @@ export const seoPages = (): Plugin => {
           photos: readJson(path.join(data, "food-photos.json"), { dishes: {}, city: {} }),
           streets: readJson(path.join(data, "streets.json"), { streets: [] }).streets ?? [],
           snapshot: readJson(path.join(root, "data", "build-snapshot.json"), { items: {} }).items ?? {},
+          reports: (() => {
+            const index = readJson(path.join(data, "reports", "index.json"), { current: "", months: [] });
+            const months: Record<string, unknown> = {};
+            for (const m of index.months ?? []) months[m] = readJson(path.join(data, "reports", `${m}.json`), null);
+            return { index, months };
+          })(),
           now,
         }) as {
           path: string; title: string; description: string; image?: string; type?: string; jsonld: object[]; body: string;
