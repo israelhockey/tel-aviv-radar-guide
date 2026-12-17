@@ -10,7 +10,32 @@ const EEA = ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","I
 type Gtag = (...args: unknown[]) => void;
 declare global { interface Window { dataLayer?: unknown[]; gtag?: Gtag } }
 
-export const analyticsOn = () => typeof window !== "undefined" && HOSTS.includes(window.location.hostname);
+// Robots: crawlers and SEO scanners run the page too and were most of the first day's "visitors"
+// (0 seconds each). Known bots and automated browsers are never counted, and nothing is sent until
+// the visitor does something a person does (moves, scrolls, taps, types) or stays 10 seconds.
+const BOT = /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|gtmetrix|pingdom|uptime|monitor|preview|scan|fetch|python|curl|wget|axios|node|go-http|java\/|phantom|puppeteer|playwright|selenium|chrome-lighthouse|facebookexternalhit|embedly|semrush|ahrefs|mj12|dotbot|petal|yandex|baidu|bing|duckduck|applebot|google/i;
+export const isBot = () => {
+  if (typeof navigator === "undefined") return true;
+  const n = navigator as Navigator & { webdriver?: boolean };
+  return !!n.webdriver || BOT.test(n.userAgent) || !n.languages?.length || window.outerWidth === 0;
+};
+export const analyticsOn = () => typeof window !== "undefined" && HOSTS.includes(window.location.hostname) && !isBot();
+
+let human = false;
+const queue: unknown[][] = [];
+const send = (...args: unknown[]) => { if (human && window.gtag) window.gtag(...args); else queue.push(args); };
+const waitForHuman = () => {
+  const go = () => {
+    if (human) return;
+    human = true;
+    ["pointermove", "pointerdown", "scroll", "keydown", "touchstart", "wheel"].forEach((e) => window.removeEventListener(e, go));
+    clearTimeout(timer);
+    load();
+    queue.splice(0).forEach((a) => window.gtag!(...a));
+  };
+  ["pointermove", "pointerdown", "scroll", "keydown", "touchstart", "wheel"].forEach((e) => window.addEventListener(e, go, { passive: true, once: true }));
+  const timer = setTimeout(() => { if (document.visibilityState === "visible") go(); }, 10000);
+};
 export const getChoice = (): "granted" | "denied" | null => {
   try { const v = localStorage.getItem(KEY); return v === "granted" || v === "denied" ? v : null; } catch { return null; }
 };
@@ -28,6 +53,9 @@ export const startAnalytics = () => {
   window.gtag("js", new Date());
   // Page views are sent by the router on every page change (see AnalyticsTracker).
   window.gtag("config", GA_ID, { send_page_view: false, anonymize_ip: true });
+  waitForHuman();
+};
+const load = () => {
   const s = document.createElement("script");
   s.async = true;
   s.src = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`;
@@ -42,11 +70,11 @@ export const setChoice = (v: "granted" | "denied") => {
 
 export const pageView = (path: string) => {
   if (!analyticsOn() || path.startsWith("/admin") || path.startsWith("/auth")) return;
-  window.gtag?.("event", "page_view", { page_location: window.location.href, page_path: path, page_title: document.title, language: document.documentElement.lang || undefined });
+  send("event", "page_view", { page_location: window.location.href, page_path: path, page_title: document.title, language: document.documentElement.lang || undefined });
 };
 
 /** A named event: sign-ups, address checks, shares. Never send names, emails or exact addresses. */
 export const track = (name: string, params: Record<string, string | number | boolean | undefined> = {}) => {
   if (!analyticsOn()) return;
-  window.gtag?.("event", name, params);
+  send("event", name, params);
 };
