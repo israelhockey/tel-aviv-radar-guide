@@ -1,18 +1,18 @@
 ---
-title: Independence Day 2027 in Tel Aviv (Yom Ha'atzmaut)
-dek: Memorial Day turns into celebration at sunset on Tuesday 11 May 2027. Fireworks, free concerts, the biggest barbecue of the year and the air force flyover along the coast.
+title: Independence Day {year} in Tel Aviv (Yom Ha'atzmaut)
+dek: Memorial Day turns into celebration at sunset. Fireworks, free concerts, the biggest barbecue of the year and the air force flyover along the coast, with the {year} dates.
 category: holidays
 cover: city:rabin
 date: 2026-10-19
 updated: 2026-12-17
 tags: yom haatzmaut, independence day, yom hazikaron, memorial day, holidays, fireworks, 2027
 featured: false
+holiday: independence
 ---
 Israel's Independence Day is unlike any other national holiday: it begins the moment Memorial Day ends. At sunset the mood switches from remembrance to celebration, and in Tel Aviv that means fireworks, free concerts, streets full of people and, the next day, a city-wide barbecue.
 
-**When is it in 2027?** Memorial Day (*Yom HaZikaron*) begins on the evening of **Monday 10 May 2027** and continues on **Tuesday 11 May**. Independence Day (*Yom Ha'atzmaut*) begins at sunset on **Tuesday 11 May** and continues on **Wednesday 12 May 2027**.
+[[dates: independence]]
 
-[[holiday: Yom HaAtzma]]
 
 ## First, Memorial Day
 
@@ -58,5 +58,5 @@ Independence Day is a **public holiday**: most offices, banks and many shops clo
 
 - [What's on](/events)
 - [Best sunset spots](/magazine/best-sunset-spots-tel-aviv)
-- [Passover 2027 in Tel Aviv](/magazine/passover-tel-aviv)
-- [Rosh Hashanah, Yom Kippur and Sukkot 2027](/magazine/high-holidays-tel-aviv)
+- [Passover in Tel Aviv](/magazine/passover-tel-aviv)
+- [Rosh Hashanah, Yom Kippur and Sukkot](/magazine/high-holidays-tel-aviv)

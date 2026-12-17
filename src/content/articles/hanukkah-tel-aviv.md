@@ -1,18 +1,18 @@
 ---
-title: Hanukkah 2027 in Tel Aviv
-dek: Eight nights of candles, sufganiyot and family shows. Hanukkah 2027 starts on the evening of Friday 24 December. What to expect, where to go and what's open.
+title: Hanukkah {year} in Tel Aviv
+dek: Eight nights of candles, sufganiyot and family shows. When Hanukkah {year} starts, what to expect, where to go and what's open.
 category: holidays
 cover: city:hanukkah
 date: 2026-10-19
 updated: 2026-12-17
 tags: hanukkah, chanukah, holidays, family, sufganiyot, 2027
 featured: false
+holiday: hanukkah
 ---
 Hanukkah is one of the most fun times to be in Tel Aviv. Bakeries compete over the most extravagant sufganiyot (jam doughnuts), menorahs glow in windows and on public squares, and kids are off school, so there are shows, workshops and festivals everywhere.
 
-**When is Hanukkah 2027?** The first candle is lit on the evening of **Friday 24 December 2027**, and the holiday ends at nightfall on **Saturday 1 January 2028**. That means it overlaps with Christmas and New Year's Eve this time. (Hanukkah 2026 ran from 4 to 12 December.)
+[[dates: hanukkah]]
 
-[[holiday: Chanukah]]
 
 ## What Hanukkah is
 
@@ -35,7 +35,7 @@ Hanukkah, the Festival of Lights, remembers the rededication of the Temple in Je
 
 ## What's open
 
-Hanukkah **isn't a day off** for most adults. Shops, cafés, restaurants, offices and public transport all run as normal. The only difference is that schools and kindergartens are closed for most of the week, so daytime family venues are busier. In 2027 the first night falls on a Friday, so the first candle is lit before Shabbat, and the last day falls on Shabbat itself, Saturday 1 January.
+Hanukkah **isn't a day off** for most adults. Shops, cafés, restaurants, offices and public transport all run as normal. The only difference is that schools and kindergartens are closed for most of the week, so daytime family venues are busier. When the first or last night falls on a Friday, the candles are lit early, before Shabbat begins.
 
 ## Hanukkah events
 

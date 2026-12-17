@@ -1,18 +1,18 @@
 ---
-title: Passover 2027 in Tel Aviv
-dek: Seder night is Wednesday 21 April 2027. What closes, what stays open, where to find bread, and what to do during the holiday week.
+title: Passover {year} in Tel Aviv
+dek: Seder night, what closes, what stays open, where to find bread, and what to do during the holiday week, with the dates for {year}.
 category: holidays
 cover: city:shabbat
 date: 2026-10-19
 updated: 2026-12-17
 tags: passover, pesach, holidays, seder, 2027
 featured: false
+holiday: passover
 ---
 Passover (Pesach) is a week-long spring holiday, and one of the biggest family occasions of the year. Families gather for the Seder on the first night, many shops and restaurants change their menus to avoid leavened bread, and lots of people take the whole week off to travel or spend time outdoors.
 
-**When is Passover 2027?** Seder night is **Wednesday 21 April 2027**. The first day of the holiday is **Thursday 22 April**, and in Israel the holiday ends at nightfall on **Wednesday 28 April 2027**, the seventh day. The days in between are *chol hamoed*, the intermediate holiday days.
+[[dates: passover]]
 
-[[holiday: Pesach I]]
 
 ## What Passover is
 
@@ -49,4 +49,4 @@ On the first and last days there's no public transport, just like on Shabbat. Th
 - [Shabbat in Tel Aviv: what's open](/magazine/shabbat-in-tel-aviv)
 - [Kosher restaurants in Tel Aviv](/magazine/kosher-restaurants-tel-aviv)
 - [Things to do with kids](/magazine/things-to-do-with-kids-tel-aviv)
-- [Independence Day 2027 in Tel Aviv](/magazine/independence-day-tel-aviv)
+- [Independence Day in Tel Aviv](/magazine/independence-day-tel-aviv)

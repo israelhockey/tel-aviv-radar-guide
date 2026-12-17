@@ -1,18 +1,18 @@
 ---
-title: Purim 2027 in Tel Aviv
-dek: The city's biggest costume party. Purim 2027 starts on the evening of Monday 22 March. Street parties, parades, what's open and how to plan it.
+title: Purim {year} in Tel Aviv
+dek: The city's biggest costume party. When Purim {year} falls, the street parties and parades, what's open and how to plan it.
 category: holidays
 cover: city:purim
 date: 2026-10-19
 updated: 2026-12-17
 tags: purim, holidays, parties, costumes, 2027
 featured: false
+holiday: purim
 ---
 If you only experience one Jewish holiday in Tel Aviv, make it Purim. The whole city dresses up, from kids on the way to school to office workers, bus drivers and bar staff, and for a few days the streets turn into one big party.
 
-**When is Purim 2027?** Purim begins on the evening of **Monday 22 March 2027** and continues on **Tuesday 23 March**. Jerusalem celebrates a day later, on **Wednesday 24 March** (Shushan Purim). The parties in Tel Aviv usually start the weekend before.
+[[dates: purim]]
 
-[[holiday: Purim]]
 
 ## What Purim is
 
@@ -50,4 +50,4 @@ Purim is **not a public holiday** in the way Shabbat is. Public transport runs, 
 - [What's on](/events)
 - [Nightlife guide](/magazine/nightlife-guide-tel-aviv)
 - [Late-night food](/magazine/late-night-food-tel-aviv)
-- [Passover 2027 in Tel Aviv](/magazine/passover-tel-aviv)
+- [Passover in Tel Aviv](/magazine/passover-tel-aviv)

@@ -1,7 +1,7 @@
 import { Fragment, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { StayCard, ToursCard } from "@/components/site/Partners";
-import { EventsBlock, HolidayBlock, PhotoBlock, PickBlock, PlaceListBlock, TipBlock } from "./Blocks";
+import { DatesBlock, EventsBlock, HolidayBlock, PhotoBlock, PickBlock, PlaceListBlock, TipBlock } from "./Blocks";
 
 // A small Markdown renderer for our own articles: headings, paragraphs, lists, quotes,
 // bold/italic/links, images, plus live blocks written as [[kind: ...]] on their own line.
@@ -46,6 +46,7 @@ const block = (line: string, key: string, pick: () => number): ReactNode => {
     case "tip": return <TipBlock key={key}>{inline(rest.trim(), key)}</TipBlock>;
     case "photo": return <PhotoBlock key={key} src={first.trim()} caption={text} />;
     case "holiday": return <HolidayBlock key={key} name={first.trim()} />;
+    case "dates": return <DatesBlock key={key} holiday={first.trim()} />;
     case "stay": return <StayCard key={key} area={first.trim()} text={text || undefined} />;
     case "tours": return <ToursCard key={key} query={first.trim()} title={text || undefined} className="mt-8" />;
     default: return null;

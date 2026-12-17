@@ -21,6 +21,7 @@ import { nearbyStreets, numbersOn, streetIndex, streetName, streetPath, streetSl
 import { stageEn, typeEn } from "@/lib/live/build";
 import { HOODS } from "@/content/hoods";
 import type { FeedEvent, Hotel, Place } from "@/lib/live/sources";
+import { lineText, nextOccurrence, type HolidayKey } from "@/lib/holidays";
 import { addressEn, hasContent, monthLabel, reportPath, summaryOf, type MonthReport, type ReportIndex, type ReportRow } from "@/lib/reports";
 
 type Photo = { src: string; by?: string; license?: string; page?: string };
@@ -130,6 +131,10 @@ const blockHtml = (d: Data, raw: string): string => {
     case "stay": return `<p><a href="/hotels">Hotels in ${esc(first.trim())}</a>${text ? ` · ${inline(text)}` : ""}</p>`;
     case "tours": return `<p><strong>${esc(text || "Guided tours")}</strong></p>`;
     case "events": return `<p><a href="/events">See what's on in Tel Aviv</a></p>`;
+    case "dates": {
+      const o = nextOccurrence(first.trim() as HolidayKey, new Date(d.now));
+      return o ? `<aside><h3>The dates in ${o.year}</h3><ul>${o.lines.map((l) => `<li><strong>${esc(l.en)}:</strong> ${esc(lineText(l, "en"))}</li>`).join("")}</ul></aside>` : "";
+    }
     case "tip": return `<aside><p><strong>Tip:</strong> ${inline(rest.trim())}</p></aside>`;
     case "photo": {
       const ph = photoFor(d, first.trim());

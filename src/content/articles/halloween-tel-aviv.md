@@ -1,16 +1,19 @@
 ---
-title: Halloween 2027 in Tel Aviv
-dek: Costume parties, themed bar nights and family events. Halloween 2027 falls on Sunday 31 October, so the big parties will be the weekend before.
+title: Halloween {year} in Tel Aviv
+dek: Costume parties, themed bar nights and family events for Halloween {year}, and when the big parties will be.
 category: holidays
 cover: city:dizengoffst
 date: 2026-10-19
 updated: 2026-12-17
 tags: halloween, parties, nightlife, family, costumes, 2027
 featured: false
+holiday: halloween
 ---
 Halloween isn't a traditional holiday in Israel, but Tel Aviv has adopted it with enthusiasm. Bars throw costume nights, clubs run themed parties, and kids' events pop up across the city. For a city that already has [Purim](/magazine/purim-tel-aviv), any excuse to dress up is welcome.
 
-**When is Halloween 2027?** **Sunday 31 October 2027.** In Israel Sunday is a working day, so expect the biggest parties on **Thursday 28 and Friday 29 October**, and again on Saturday night 30 October after Shabbat ends. Some bars will still run Halloween nights on the Sunday itself.
+[[dates: halloween]]
+
+In Israel the working week runs Sunday to Thursday, so whatever day Halloween falls on, the biggest parties are on the Thursday and Friday nights around it, and again on Saturday night after Shabbat ends.
 
 ## Where the parties are
 

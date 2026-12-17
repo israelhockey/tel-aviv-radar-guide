@@ -1,16 +1,17 @@
 ---
-title: Christmas and New Year's Eve 2026 in Tel Aviv
-dek: Christmas in Jaffa, midnight mass, Christmas dinners, and where to celebrate "Sylvester" on Thursday 31 December 2026. Plus what's open and how to get home.
+title: Christmas and New Year's Eve {year} in Tel Aviv
+dek: Christmas in Jaffa, midnight mass, Christmas dinners, and where to celebrate "Sylvester" on 31 December. Plus what's open and how to get home.
 category: holidays
 cover: city:oldjaffa
 date: 2026-10-19
 updated: 2026-12-17
 tags: Christmas, New Year, Sylvester, holidays, Jaffa, winter, 2026
 featured: false
+holiday: christmas
 ---
 December in Tel Aviv doesn't look like December in Europe, but it has its own mix: Christmas lights and church bells in Jaffa, winter rain on the promenade, and a New Year's Eve that's a regular working day but still one of the biggest nights out of the year.
 
-**This year:** Christmas Eve is **Thursday 24 December 2026**, Christmas Day is **Friday 25 December**, and New Year's Eve is **Thursday 31 December 2026**. New Year's Day, **Friday 1 January 2027**, runs into Shabbat, which affects transport home (more on that below).
+[[dates: christmas]]
 
 ## Christmas in Jaffa
 
@@ -25,15 +26,15 @@ Check [What's on](/events) for this year's concerts, markets and church events, 
 
 ## Christmas Day
 
-25 December is a normal working day in Israel. Shops, offices, banks and public transport run as usual. This year it falls on a Friday, so it's a regular Israeli Friday: shops and cafés busy in the morning, things winding down in the afternoon as Shabbat starts.
+25 December is a normal working day in Israel. Shops, offices, banks and public transport run as usual. When it falls on a Friday, it's a regular Israeli Friday: shops and cafés busy in the morning, things winding down in the afternoon as Shabbat starts; when it falls on a Saturday, it's Shabbat, and most of the city is closed.
 
-- **Christmas dinners.** Several hotels and restaurants offer Christmas Eve or Christmas Day menus. Book ahead, especially for Thursday the 24th.
+- **Christmas dinners.** Several hotels and restaurants offer Christmas Eve or Christmas Day menus. Book ahead, especially for Christmas Eve.
 - **Midnight mass.** Churches in Jaffa hold services on Christmas Eve. Check times with the church directly; they can change from year to year.
 - **Want the full experience?** Many visitors take a day trip to Bethlehem or Nazareth. See [day trips from Tel Aviv](/magazine/day-trips-from-tel-aviv), and check the current security situation before travelling.
 
 ## Hanukkah
 
-Hanukkah usually overlaps with December too, but in 2026 it was early, from 4 to 12 December. Next year's Hanukkah begins on the evening of **Friday 24 December 2027**, so it'll coincide with Christmas. See our [Hanukkah guide](/magazine/hanukkah-tel-aviv).
+Hanukkah usually falls in December too, sometimes right on top of Christmas, with candles in windows and doughnuts everywhere. See our [Hanukkah guide](/magazine/hanukkah-tel-aviv).
 
 ## New Year's Eve ("Sylvester")
 
@@ -48,7 +49,7 @@ Party listings: [parties and nightlife](/events?cat=party) and our [nightlife gu
 
 ## Getting home
 
-This year New Year's Eve is a **Thursday night**, so public transport runs almost as normal: buses and the light rail have their usual Thursday late services, and taxis and Gett are available but surge after midnight. The next evening, **Friday 1 January**, Shabbat begins at sunset, so if you're celebrating through the weekend, plan around the Shabbat break in transport. See [Shabbat times and what runs](/shabbat), including the city's free weekend shuttle (Naim BaSofash).
+On a weeknight, public transport runs almost as normal on New Year's Eve: buses and the light rail have their usual late services, and taxis and Gett are available but surge after midnight. When New Year's Eve falls on a **Friday**, it's also Shabbat, so most public transport isn't running; plan to use the city's free weekend shuttle (Naim BaSofash) or a taxi. See [Shabbat times and what runs](/shabbat).
 
 ## The weather
 
@@ -58,7 +59,7 @@ Late December is the heart of the rainy season. Expect daytime highs around 17�
 
 [[events: q=christmas|כריסמס|חג המולד|סילבסטר|new year; range=all; limit=10]]
 
-[[tip: Banks, government offices and most shops are open on 25 December and 1 January. If you need something done on Friday 25 December, do it in the morning: Friday afternoons slow down for Shabbat.]]
+[[tip: Banks, government offices and most shops are open on 25 December and 1 January. If either falls on a Friday, get things done in the morning: Friday afternoons slow down for Shabbat.]]
 
 ## Useful pages
 

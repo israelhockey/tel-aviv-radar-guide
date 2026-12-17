@@ -1,25 +1,19 @@
 ---
-title: Rosh Hashanah, Yom Kippur and Sukkot 2027 in Tel Aviv
-dek: The autumn holidays explained, with the 2027 dates: Rosh Hashanah from 1 October, Yom Kippur from 10 October, Sukkot from 15 October. What's open, what closes, and the quietest day of the year.
+title: Rosh Hashanah, Yom Kippur and Sukkot {year} in Tel Aviv
+dek: The autumn holidays explained, with the {year} dates: what's open, what closes, and the quietest day of the year.
 category: holidays
 cover: city:sukkah
 date: 2026-10-19
 updated: 2026-12-17
 tags: rosh hashanah, yom kippur, sukkot, simchat torah, holidays, 2027
 featured: false
+holiday: high-holidays
 ---
 Every autumn, a run of holidays changes the rhythm of the city for about a month. Offices slow down, schools close for days at a time, people say "after the holidays" (*acharei hachagim*) about everything, and on one day the whole city stops completely. Here's what each holiday means for getting around, going out and getting things done.
 
-## The 2027 dates at a glance
+## The dates at a glance
 
-All Jewish holidays begin at sunset the evening before.
-
-- **Rosh Hashanah:** from the evening of **Friday 1 October** to nightfall on **Sunday 3 October 2027**.
-- **Yom Kippur:** from the evening of **Sunday 10 October** to nightfall on **Monday 11 October 2027**.
-- **Sukkot:** from the evening of **Friday 15 October** to **Friday 22 October 2027**.
-- **Simchat Torah** (with Shemini Atzeret): from the evening of **Friday 22 October** to nightfall on **Saturday 23 October 2027**.
-
-In 2027 Rosh Hashanah and Simchat Torah both run into Shabbat, so those weekends are long and very quiet.
+[[dates: high-holidays]]
 
 ## Rosh Hashanah
 
@@ -29,7 +23,6 @@ The Jewish New Year. Families gather for a festive dinner with apples dipped in 
 - **Gifts and greetings.** Companies send gift baskets, and you'll hear "shana tova" everywhere for weeks.
 - **Synagogues** are full, and you'll hear the shofar (ram's horn) blown during services.
 
-[[holiday: Rosh Hashana]]
 
 ## Yom Kippur
 
@@ -41,7 +34,6 @@ The Day of Atonement is the holiest day of the year and the quietest day in Tel 
 
 If you're visiting, stock up on food the day before, don't plan to drive, and join the walk or ride on the empty streets in the evening.
 
-[[holiday: Yom Kippur]]
 
 ## Sukkot
 
@@ -51,7 +43,6 @@ A week-long harvest festival remembering the Israelites' years in the desert. Yo
 - **The intermediate days** (*chol hamoed*) are a holiday week. Schools are off and many people take time off. The city and museums run family festivals, and parks and beaches are busy. See [things to do with kids](/magazine/things-to-do-with-kids-tel-aviv).
 - **Weather.** Mid-October is still warm, often beach weather. See [weather by month](/magazine/tel-aviv-weather-by-month).
 
-[[holiday: Sukkot I]]
 
 ## Simchat Torah
 
@@ -70,4 +61,4 @@ The last day of the season celebrates finishing and restarting the yearly Torah 
 - [Shabbat in Tel Aviv: what's open](/magazine/shabbat-in-tel-aviv)
 - [What's on](/events)
 - [Yarkon Park guide](/magazine/yarkon-park-guide)
-- [Halloween 2027 in Tel Aviv](/magazine/halloween-tel-aviv)
+- [Halloween in Tel Aviv](/magazine/halloween-tel-aviv)

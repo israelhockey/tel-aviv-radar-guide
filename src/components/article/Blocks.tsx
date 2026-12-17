@@ -1,3 +1,4 @@
+import { lineText, nextOccurrence, type HolidayKey } from "@/lib/holidays";
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { eventSlug } from "@/lib/areas";
@@ -41,6 +42,25 @@ const lateTonight = () => {
   if (d.getHours() >= 5) d.setDate(d.getDate() + 1);
   d.setHours(0, 30, 0, 0);
   return d;
+};
+
+/** The next dates of a holiday, worked out from the Hebrew calendar: [[dates: purim]] */
+export const DatesBlock = ({ holiday }: { holiday: string }) => {
+  const { lang } = useI18n();
+  const o = nextOccurrence(holiday as HolidayKey);
+  if (!o) return null;
+  const he = lang === "he";
+  return (
+    <aside className="mt-6 rounded-xl bg-[#0b1a33] text-white px-5 py-4">
+      <p className="font-display text-[22px] leading-tight">{he ? `התאריכים ב-${o.year}` : `The dates in ${o.year}`}</p>
+      <ul className="mt-2 space-y-1.5">
+        {o.lines.map((l) => (
+          <li key={l.en} className="text-[15px] leading-snug"><span className="font-semibold">{he ? l.he : l.en}:</span> <span className="text-white/85">{lineText(l, he ? "he" : "en")}</span></li>
+        ))}
+      </ul>
+      {o.lines.some((l) => l.eve) && <p className="mt-2 text-[13px] text-white/70">{he ? "חגים יהודיים מתחילים בשקיעה בערב שלפני." : "Jewish holidays begin at sunset the evening before."}</p>}
+    </aside>
+  );
 };
 
 /** When a holiday falls next: [[holiday: Chanukah]] */

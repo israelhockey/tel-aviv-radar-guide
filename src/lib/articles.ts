@@ -20,7 +20,10 @@ export type Article = {
   body: string;
   readMinutes: number;
   pair?: string;       // slug of the same article in the other language
+  holiday?: string;    // a key from src/lib/holidays.ts; "{year}" in the title becomes the next year it falls
 };
+
+import { withYear } from "@/lib/holidays";
 
 const files = import.meta.glob("/src/content/articles/*.md", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
 
@@ -38,8 +41,8 @@ const parse = (path: string, raw: string): Article => {
   const words = body.split(/\s+/).length;
   return {
     slug,
-    title: meta.title || slug,
-    dek: meta.dek || "",
+    title: withYear(meta.title || slug, meta.holiday),
+    dek: withYear(meta.dek || "", meta.holiday),
     category: (meta.category as ArticleCategory) || "tourists",
     cover: meta.cover,
     date: meta.date || "2026-10-19",
@@ -51,6 +54,7 @@ const parse = (path: string, raw: string): Article => {
     body,
     readMinutes: Math.max(2, Math.round(words / 220)),
     pair: meta.pair || undefined,
+    holiday: meta.holiday || undefined,
   };
 };
 
