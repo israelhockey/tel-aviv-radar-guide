@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T18:48:18.784Z",
+ "generated": "2026-12-17T18:50:14.911Z",
  "stale": [],
  "missing": [
   {
@@ -18,16 +18,6 @@
  ],
  "short": [
   {
-   "slug": "48-hours-in-tel-aviv",
-   "title": "48 hours in Tel Aviv",
-   "words": 301
-  },
-  {
-   "slug": "ben-gurion-airport-to-tel-aviv",
-   "title": "Ben Gurion Airport to Tel Aviv: train, taxi or bus",
-   "words": 362
-  },
-  {
    "slug": "best-sunset-spots-tel-aviv",
    "title": "The best places to watch the sunset in Tel Aviv",
    "words": 474
@@ -45,7 +35,7 @@
   {
    "slug": "he-48-hours-in-tel-aviv",
    "title": "48 שעות בתל אביב",
-   "words": 235
+   "words": 443
   },
   {
    "slug": "he-arnona-tel-aviv-explained",
@@ -55,7 +45,7 @@
   {
    "slug": "he-best-hummus-tel-aviv",
    "title": "החומוס הכי טוב בתל אביב-יפו",
-   "words": 171
+   "words": 335
   },
   {
    "slug": "he-best-neighbourhoods-to-live-tel-aviv",
@@ -71,11 +61,6 @@
    "slug": "he-tel-aviv-light-rail-guide",
    "title": "הרכבת הקלה בתל אביב: איך נוסעים בקו האדום",
    "words": 341
-  },
-  {
-   "slug": "he-where-to-stay-in-tel-aviv",
-   "title": "איפה לישון בתל אביב: האזורים הכי טובים",
-   "words": 346
   },
   {
    "slug": "learn-hebrew-tel-aviv",
@@ -101,11 +86,6 @@
    "slug": "rainy-day-tel-aviv",
    "title": "What to do on a rainy day in Tel Aviv",
    "words": 401
-  },
-  {
-   "slug": "tel-aviv-on-a-budget",
-   "title": "Tel Aviv on a budget: how to save in one of the world's priciest cities",
-   "words": 361
   },
   {
    "slug": "tipping-in-israel",

@@ -4,6 +4,7 @@ dek: How to get from the airport to the city, how long it takes, and what to do 
 category: tourists
 cover: city:azrieli
 date: 2026-10-19
+updated: 2026-12-17
 tags: airport, transport, visitors, train, taxi
 featured: false
 ---
@@ -42,3 +43,27 @@ On Friday evening and Saturday the train isn't running and most buses aren't eit
 - On Saturday, trains usually start again after Shabbat ends. See [this week's Shabbat times](/shabbat).
 
 More on transport in the city: [getting around Tel Aviv](/getting-around).
+
+## Terminal 1 and Terminal 3
+
+Most international flights use **Terminal 3**, where the train station is. Some low-cost and domestic flights use **Terminal 1**; a free shuttle bus links the two terminals. Check your ticket for the terminal before you go.
+
+## Which station to get off at
+
+- **HaShalom:** next to Azrieli and Sarona, closest to the business district and the east of the centre.
+- **Savidor Center (Arlozorov):** the main hub, with the Red Line light rail, many bus lines and the north of the city.
+- **HaHagana:** for the south, Florentin and the central bus station area.
+- **University:** for Ramat Aviv, Tel Aviv University and the museums there.
+
+From any of them, the Red Line, a bus, a Tel-O-Fun bike or a short taxi ride gets you to your hotel. See [how to ride the light rail](/magazine/tel-aviv-light-rail-guide) and [where to stay](/magazine/where-to-stay-in-tel-aviv).
+
+## Car rental and driving
+
+All the big car rental companies have desks at the airport. You don't need a car in Tel Aviv itself, where parking is hard and expensive, but one makes day trips much easier. See [day trips from Tel Aviv](/magazine/day-trips-from-tel-aviv). Waze, which started in Israel, is what everyone uses to drive.
+
+## Practical tips
+
+- **Get a SIM or eSIM** on arrival, or before you fly; mobile data in Israel is cheap.
+- **Shelters.** The airport and the city have protected spaces; follow staff instructions if there's an alert, and download the Home Front Command app.
+- **Arriving late at night?** Trains run late on weekdays, but check the last train in Moovit. Taxis are always available.
+- **Moving here?** See [moving to Tel Aviv: the first month checklist](/magazine/moving-to-tel-aviv-checklist).
