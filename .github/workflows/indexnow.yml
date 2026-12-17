@@ -1,0 +1,33 @@
+name: Tell Bing about new pages (IndexNow)
+on:
+  schedule:
+    - cron: "37 7 * * *"  # after the nightly data refresh and the daily publish
+  workflow_dispatch:
+    inputs:
+      days:
+        description: Send pages changed in the last N days
+        default: "2"
+permissions:
+  contents: write
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/indexnow.mjs
+        env:
+          INDEXNOW_DAYS: ${{ github.event.inputs.days || '2' }}
+      - name: Remember what was sent
+        run: |
+          git add data/indexnow-sent.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "tlv-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "IndexNow: pages sent"
+          git pull --rebase origin main
+          git push
