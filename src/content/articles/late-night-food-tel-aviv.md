@@ -4,7 +4,7 @@ dek: The city that never stops keeps its kitchens open too. Pizza at 4am, hummus
 category: nightlife
 cover: dish:shawarma
 date: 2026-10-19
-updated: 2026-10-20
+updated: 2026-12-17
 tags: late night, nightlife, food, 24 hours
 featured: false
 ---

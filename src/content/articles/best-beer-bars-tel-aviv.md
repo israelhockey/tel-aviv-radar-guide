@@ -4,7 +4,7 @@ dek: Israeli craft beer, long tap lists, a brewery in an old industrial street, 
 category: drink
 cover: dish:beer
 date: 2026-10-19
-updated: 2026-10-20
+updated: 2026-12-17
 tags: beer, craft beer, pubs, nightlife, sport
 featured: false
 ---
@@ -28,7 +28,6 @@ Each pick links to its own page with today's hours, a map and what's nearby.
 
 [[pick: Molly Bloom's | An Irish pub with outdoor seating, Guinness on tap and a friendly crowd of locals and expats. Good for a pint and a match.]]
 
-[[pick: Shtrasse | A neighbourhood beer bar on Ibn Gvirol, a short walk from Rabin Square. Unfussy, local and a good place to try a few beers.]]
 
 [[pick: Alcohome | A craft beer shop and bar on Ben Yehuda Street in the Old North, where you can drink in or take bottles home. A great place to find small Israeli breweries.]]
 

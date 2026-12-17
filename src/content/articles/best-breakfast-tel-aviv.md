@@ -4,7 +4,7 @@ dek: Shakshuka in Jaffa, the famous Israeli breakfast spread, American bagels on
 category: food
 cover: dish:shakshuka
 date: 2026-10-19
-updated: 2026-10-20
+updated: 2026-12-17
 tags: breakfast, brunch, shakshuka, cafes, weekend
 featured: true
 ---

@@ -4,7 +4,7 @@ dek: Book ahead for these. The city's most exciting kitchens for dates, annivers
 category: food
 cover: dish:meze
 date: 2026-10-19
-updated: 2026-10-20
+updated: 2026-12-17
 tags: restaurants, date night, upscale, special occasion
 featured: false
 ---

@@ -76,7 +76,7 @@ export const SiteHeader = () => {
   return (
     <header className="sticky top-0 z-40 bg-background/95 backdrop-blur border-b border-border [[data-zone=lines]_&]:border-b-2">
       <div className="container-page flex h-16 items-center justify-between gap-3">
-        <Logo />
+        <Logo header />
         <nav className="hidden lg:flex items-center gap-0.5 text-[15px] font-semibold" aria-label="Main">
           {TABS.filter((tab) => !tab.mobileOnly).map((tab) => (
             <NavLink

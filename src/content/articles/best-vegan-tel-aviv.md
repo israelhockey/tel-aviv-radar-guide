@@ -4,7 +4,7 @@ dek: Often called the vegan capital of the world. Where to eat plant-based witho
 category: food
 cover: dish:vegan
 date: 2026-10-19
-updated: 2026-10-20
+updated: 2026-12-17
 tags: vegan, vegetarian, food, healthy
 featured: false
 ---

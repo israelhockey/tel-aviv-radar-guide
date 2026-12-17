@@ -4,7 +4,7 @@ dek: Sabich, falafel, shawarma, burekas and Eyal Shani's famous pitas. The cheap
 category: food
 cover: dish:shawarma
 date: 2026-10-19
-updated: 2026-10-20
+updated: 2026-12-17
 tags: street food, falafel, sabich, shawarma, cheap eats, vegan
 featured: false
 ---

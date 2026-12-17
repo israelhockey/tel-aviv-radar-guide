@@ -4,7 +4,7 @@ dek: Refined pan-Asian dining on Menachem Begin, ramen until 3am on Nahalat Biny
 category: food
 cover: dish:sushi
 date: 2026-10-19
-updated: 2026-10-20
+updated: 2026-12-17
 tags: sushi, asian, ramen, thai, chinese, food, vegan
 featured: false
 ---

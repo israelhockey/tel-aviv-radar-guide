@@ -4,7 +4,7 @@ dek: From a tiny counter on Ibn Gvirol to smash burgers in Florentin and kosher 
 category: food
 cover: dish:burger
 date: 2026-10-19
-updated: 2026-10-20
+updated: 2026-12-17
 tags: burgers, food, late night, kosher, vegan
 featured: true
 ---

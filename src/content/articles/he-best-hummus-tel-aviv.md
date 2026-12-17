@@ -4,6 +4,7 @@ dek: חם, משיי ונגמר עד הצהריים. איפה למצוא את ה�
 category: food
 cover: dish:hummus
 date: 2026-10-19
+updated: 2026-12-17
 tags: חומוס, אוכל, יפו
 lang: he
 pair: best-hummus-tel-aviv

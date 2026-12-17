@@ -4,7 +4,7 @@ dek: Theatrical drinks on Berdichevsky, spice-led cocktails on Dizengoff, a viny
 category: drink
 cover: dish:cocktail
 date: 2026-10-19
-updated: 2026-10-20
+updated: 2026-12-17
 tags: cocktails, bars, nightlife, date night
 featured: true
 ---

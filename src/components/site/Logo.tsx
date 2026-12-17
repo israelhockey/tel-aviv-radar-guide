@@ -21,10 +21,10 @@ export const LogoMark = ({ className = "h-8 w-auto", sea = "#0057ff" }: { classN
   );
 };
 
-export const Logo = ({ className = "", tone = "auto" }: { className?: string; tone?: "auto" | "dark" }) => (
-  <Link to="/" dir="ltr" aria-label="Tel Aviv Near Me home" className={`inline-flex min-w-0 items-center gap-2 sm:gap-2.5 ${tone === "dark" ? "text-white" : "text-foreground"} ${className}`}>
+export const Logo = ({ className = "", tone = "auto", header = false }: { className?: string; tone?: "auto" | "dark"; header?: boolean }) => (
+  <Link to="/" dir="ltr" aria-label="Tel Aviv Near Me home" className={`inline-flex shrink-0 items-center gap-2 sm:gap-2.5 ${tone === "dark" ? "text-white" : "text-foreground"} ${className}`}>
     <LogoMark className="h-7 sm:h-9 w-auto shrink-0" sea={tone === "dark" ? "#ffcb05" : "#0057ff"} />
-    <span className="whitespace-nowrap uppercase leading-[0.86] text-[19px] sm:text-[24px]" style={{ fontFamily: "'Big Shoulders Display', 'Archivo', sans-serif", fontWeight: 900, letterSpacing: "0.01em" }}>
+    <span className={`whitespace-nowrap uppercase leading-[0.86] text-[19px] sm:text-[24px] ${header ? "lg:hidden xl:inline" : ""}`} style={{ fontFamily: "'Big Shoulders Display', 'Archivo', sans-serif", fontWeight: 900, letterSpacing: "0.01em" }}>
       Tel Aviv <span className={tone === "dark" ? "text-[#ffcb05]" : "text-[#0057ff] dark:text-[#ffcb05]"}>Near Me</span>
     </span>
   </Link>

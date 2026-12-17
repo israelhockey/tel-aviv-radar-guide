@@ -4,7 +4,7 @@ dek: Warm, silky and gone by early afternoon. Where to find the bowls locals arg
 category: food
 cover: dish:hummus
 date: 2026-10-19
-updated: 2026-10-20
+updated: 2026-12-17
 tags: hummus, food, jaffa, vegan, cheap eats
 featured: false
 ---

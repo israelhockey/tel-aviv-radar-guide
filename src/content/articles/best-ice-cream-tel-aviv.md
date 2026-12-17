@@ -4,7 +4,7 @@ dek: Gelato on every corner, from the city's beloved local chains to Italian sco
 category: food
 cover: dish:icecream
 date: 2026-10-19
-updated: 2026-10-20
+updated: 2026-12-17
 tags: ice cream, gelato, dessert, family, summer
 featured: false
 ---

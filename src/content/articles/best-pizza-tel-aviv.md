@@ -4,7 +4,7 @@ dek: New York slices at 4am, Neapolitan-style pies in Florentin, a bar-and-pizza
 category: food
 cover: dish:pizza
 date: 2026-10-19
-updated: 2026-10-20
+updated: 2026-12-17
 tags: pizza, food, late night, cheap eats
 featured: false
 ---

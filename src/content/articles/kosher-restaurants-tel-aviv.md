@@ -4,7 +4,7 @@ dek: How kosher works in Tel Aviv, the best kosher steakhouses, burger bars, sus
 category: food
 cover: dish:salad
 date: 2026-10-19
-updated: 2026-10-20
+updated: 2026-12-17
 tags: kosher, food, shabbat, restaurants
 featured: false
 ---

@@ -4,7 +4,7 @@ dek: Specialty roasters in Florentin, boulevard kiosks on Rothschild, laptop-fri
 category: drink
 cover: dish:coffee
 date: 2026-10-19
-updated: 2026-10-20
+updated: 2026-12-17
 tags: coffee, cafes, work, breakfast
 featured: false
 ---
