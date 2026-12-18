@@ -167,7 +167,7 @@
  "Derech Jaffa 9, 65842 Tel Aviv, Israel": {
   "lat": null,
   "lon": null,
-  "checked": "2026-11-17T22:31:05.556Z"
+  "checked": "2026-12-18T16:25:04.847Z"
  },
  "derech shlomo 3, Tel Aviv, Israel": {
   "lat": null,
@@ -1468,6 +1468,11 @@
   "lat": 32.062806,
   "lon": 34.777994,
   "checked": "2026-11-04T23:48:38.519Z"
+ },
+ "‎מקווה ישראל 23‎, Tel Aviv, Israel": {
+  "lat": 32.062841,
+  "lon": 34.777358,
+  "checked": "2026-12-18T16:25:09.268Z"
  },
  "‎מרכז בעלי מלאכה 16 א'‎, Tel Aviv, Israel": {
   "lat": 32.069848,
