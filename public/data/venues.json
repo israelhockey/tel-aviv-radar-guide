@@ -589,6 +589,11 @@
   "lon": 34.7694978,
   "checked": "2026-11-16T06:55:22.232Z"
  },
+ "Tel aviv 47 Yehuda Halevi": {
+  "lat": 32.062207,
+  "lon": 34.773589,
+  "checked": "2026-12-20T23:44:30.462Z"
+ },
  "Tel Aviv Center-Savidor Train Station - Platform 3/4 (רכבת סבידור מרכז - רציף 3/4)": {
   "lat": null,
   "lon": null,
@@ -1608,6 +1613,11 @@
   "lat": null,
   "lon": null,
   "checked": "2026-11-29T21:52:46.468Z"
+ },
+ "פאול קור ,16 תל אביב": {
+  "lat": 32.062869,
+  "lon": 34.783711,
+  "checked": "2026-12-20T23:44:33.743Z"
  },
  "פאפאיתו papaito": {
   "lat": null,
