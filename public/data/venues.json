@@ -22,7 +22,7 @@
  "6 Yehieli st., 6514946 Tel Aviv, Israel": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-14T14:38:10.993Z"
+  "checked": "2026-12-21T15:54:20.349Z"
  },
  "Abarbanel 13 tel aviv": {
   "lat": 32.058072,
@@ -152,7 +152,7 @@
  "Comikaza קומיקאזה": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-14T14:37:54.438Z"
+  "checked": "2026-12-21T15:54:04.910Z"
  },
  "DAVAI - תיאטרון דוואי": {
   "lat": null,
@@ -392,7 +392,7 @@
  "Lemmy rock bar tlv": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-13T06:32:18.042Z"
+  "checked": "2026-12-21T15:54:11.958Z"
  },
  "Lev HaIr": {
   "lat": null,
@@ -878,6 +878,11 @@
   "lat": null,
   "lon": null,
   "checked": "2026-10-18T15:38:19.258Z"
+ },
+ "אולם העוגן, מחסן 2, נמל יפו": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-21T15:54:00.602Z"
  },
  "אולם העיתונות, בית אריאלה, תל אביב-יפו": {
   "lat": null,
