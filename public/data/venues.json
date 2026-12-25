@@ -114,6 +114,11 @@
   "lon": null,
   "checked": "2026-12-24T17:24:03.980Z"
  },
+ "Beach Club TLV, הרברט סמואל 5, תל אביב-יפו, 6801828, Tel Aviv, IL": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-25T06:37:49.163Z"
+ },
  "Ben Gamliel St 12, Tel Aviv-Yafo": {
   "lat": 32.052753,
   "lon": 34.7586294,
@@ -217,7 +222,7 @@
  "Etzel Museum, גן צ'רלס קלור, נחום גולדמן 2, תל אביב-יפו, , Tel Aviv, IL": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-10T10:34:24.869Z"
+  "checked": "2026-12-25T06:37:54.828Z"
  },
  "Even Gvirol, Tel Aviv": {
   "lat": 32.0818162,
@@ -257,7 +262,7 @@
  "Habima Theatre, שדרות תרס\"ט 2, תל אביב-יפו, -, Tel Aviv, IL": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-11T23:48:27.735Z"
+  "checked": "2026-12-25T06:37:43.103Z"
  },
  "Halilit Live House - חלילית לייב האוס": {
   "lat": null,
@@ -599,6 +604,11 @@
   "lon": 34.7694978,
   "checked": "2026-11-16T06:55:22.232Z"
  },
+ "Tel Aviv": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-25T06:38:28.016Z"
+ },
  "Tel aviv 47 Yehuda Halevi": {
   "lat": 32.062207,
   "lon": 34.773589,
@@ -608,6 +618,11 @@
   "lat": null,
   "lon": null,
   "checked": "2026-12-06T03:21:47.820Z"
+ },
+ "Tel Aviv Cinematheque": {
+  "lat": 32.070746,
+  "lon": 34.7834313,
+  "checked": "2026-12-25T06:37:58.521Z"
  },
  "Tel Aviv Convention Center": {
   "lat": 32.1054141,
@@ -667,7 +682,7 @@
  "The Setai Tel Aviv, דוד רזיאל 22, תל אביב-יפו, 6802919, Tel Aviv, IL": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-11T23:48:39.470Z"
+  "checked": "2026-12-25T06:38:04.029Z"
  },
  "The Spot Hostel Tel Aviv": {
   "lat": null,
@@ -687,7 +702,7 @@
  "The Wave Club": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-11T23:48:11.902Z"
+  "checked": "2026-12-25T06:38:17.074Z"
  },
  "The Wave Club - שבח 1 פינת יד חרוצים": {
   "lat": null,
@@ -733,6 +748,11 @@
   "lat": null,
   "lon": null,
   "checked": "2026-12-10T10:33:56.238Z"
+ },
+ "WineBerry Tel-Aviv (WineBerry Frenkel)": {
+  "lat": 32.0570421,
+  "lon": 34.7674497,
+  "checked": "2026-12-25T06:38:33.423Z"
  },
  "Yafo Culture Well House (Beit HaBe'er)": {
   "lat": null,
@@ -882,7 +902,7 @@
  "אולם אסיא, מוזיאון תל אביב לאמנות, Sderot Sha'ul HaMelech 27, Tel Aviv-Jaffa": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-17T16:46:22.252Z"
+  "checked": "2026-12-25T06:38:38.986Z"
  },
  "אולם אסיא, מוזיאון תל אביב לאמנות, Sderot Sha'ul HaMelech 27, Tel Aviv-Jaffa// 6423931": {
   "lat": null,
@@ -902,7 +922,7 @@
  "אולם העיתונות, בית אריאלה, תל אביב-יפו": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-16T19:02:02.111Z"
+  "checked": "2026-12-25T06:38:42.978Z"
  },
  "אולם ירון ירושלמי": {
   "lat": null,
@@ -1018,6 +1038,11 @@
   "lat": null,
   "lon": null,
   "checked": "2026-12-10T10:34:13.421Z"
+ },
+ "ביה\"ס לאמנות רב תחומית שנקר / Shenkar Multidisciplinary Art School": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-25T06:38:10.933Z"
  },
  "בית אלפא 13, 6721913 תל אביב - יפו, ישראל": {
   "lat": 32.065572,
@@ -1812,7 +1837,7 @@
  "‎שבח 1 ( פינת יד חרוצים 14)‎, 6777932 Tel Aviv, Israel": {
   "lat": null,
   "lon": null,
-  "checked": "2026-10-27T14:45:54.258Z"
+  "checked": "2026-12-25T06:38:26.334Z"
  },
  "שבט": {
   "lat": 32.0460177,
