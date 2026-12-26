@@ -62,3 +62,5 @@ Florentin, the City Centre and Lev HaIr are the most popular with students and y
 ### What's the cheapest area near the centre?
 
 Shapira, Neve Sha'anan and parts of Jaffa and Yad Eliyahu usually have the lowest rents close to the centre. Visit at different times of day before you commit.
+
+[[tip: Budget for arnona, the city tax, on top of rent: it depends on the apartment's size and the zone, not the rent. See [how arnona works in Tel Aviv](/magazine/arnona-tel-aviv-explained) and [who gets a discount](/magazine/arnona-discounts-tel-aviv).]]

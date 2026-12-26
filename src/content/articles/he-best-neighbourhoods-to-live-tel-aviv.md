@@ -59,3 +59,5 @@ pair: best-neighbourhoods-to-live-tel-aviv
 ### איפה הכי זול לגור קרוב למרכז?
 
 שפירא, נווה שאנן וחלקים מיפו ומיד אליהו הם בדרך כלל הזולים ביותר קרוב למרכז.
+
+[[tip: תכננו גם את הארנונה, מעבר לשכר הדירה: היא תלויה בגודל הדירה ובאזור, לא בשכר הדירה. ראו [ארנונה בתל אביב](/magazine/he-arnona-tel-aviv-explained) ו[מי זכאי להנחה](/magazine/he-arnona-discounts-tel-aviv).]]

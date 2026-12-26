@@ -60,3 +60,5 @@ If you want to walk everywhere, the centre around Rothschild Boulevard, [Dizengo
 - [Renting an apartment in Tel Aviv](/magazine/renting-an-apartment-tel-aviv)
 - [Best neighbourhoods to live in (for everyone)](/magazine/best-neighbourhoods-to-live-tel-aviv)
 - [Compare two apartments side by side](/compare)
+
+[[tip: Budget for arnona, the city tax, on top of rent: it depends on the apartment's size and the zone, not the rent. See [how arnona works in Tel Aviv](/magazine/arnona-tel-aviv-explained) and [who gets a discount](/magazine/arnona-discounts-tel-aviv).]]
