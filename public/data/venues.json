@@ -334,6 +334,11 @@
   "lon": null,
   "checked": "2026-11-15T09:39:43.123Z"
  },
+ "‏‎Industry House, 29 Hamered Street‎‏, ‏‎68125 Tel Aviv, Israel‎‏": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-27T22:32:29.975Z"
+ },
  "Institut français de Tel Aviv": {
   "lat": 32.063056,
   "lon": 34.7697528,
@@ -487,7 +492,7 @@
  "NBN TLV Center": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-02T05:58:38.885Z"
+  "checked": "2026-12-27T22:32:39.930Z"
  },
  "Neve Tzedek": {
   "lat": null,
@@ -548,6 +553,11 @@
   "lat": 32.1050861,
   "lon": 34.7790248,
   "checked": "2026-10-20T11:54:57.670Z"
+ },
+ "Restaurant & Bar בר גיורא": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-27T22:32:48.525Z"
  },
  "Rothschild Boulevard 3, 6688106 Tel Aviv, Israel": {
   "lat": 32.0698483,
@@ -1074,6 +1084,11 @@
   "lon": 34.7910485,
   "checked": "2026-10-18T12:15:59.222Z"
  },
+ "בית החייל, תל אביב": {
+  "lat": 32.0905525,
+  "lon": 34.7910485,
+  "checked": "2026-12-27T22:32:42.956Z"
+ },
  "בית החיל תל אביב": {
   "lat": 32.0905699,
   "lon": 34.7915873,
@@ -1488,6 +1503,11 @@
   "lat": 32.074469,
   "lon": 34.781836,
   "checked": "2026-11-02T20:26:42.824Z"
+ },
+ "לונדון מיניסטור אבן גבירול 30 תל אביב": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-27T22:32:35.585Z"
  },
  "מובילנד תל אביב": {
   "lat": null,
