@@ -472,7 +472,7 @@
  "Molly Bloom's - מולי בלומס הירקון": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-22T06:53:27.916Z"
+  "checked": "2026-12-29T12:54:13.919Z"
  },
  "musehotel": {
   "lat": null,
@@ -497,7 +497,7 @@
  "Neve Tzedek": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-22T06:53:20.209Z"
+  "checked": "2026-12-29T12:54:01.336Z"
  },
  "neve tzedek , 7 lilienblum, 6513111 Tel Aviv, Israel": {
   "lat": null,
@@ -577,7 +577,7 @@
  "Sarona": {
   "lat": null,
   "lon": null,
-  "checked": "2026-12-22T06:53:23.992Z"
+  "checked": "2026-12-29T12:54:05.062Z"
  },
  "Shablul Jazz- שבלול ג'אז": {
   "lat": null,
@@ -713,6 +713,11 @@
   "lat": null,
   "lon": null,
   "checked": "2026-12-26T22:11:35.023Z"
+ },
+ "The Tel Aviv International Synagogue בית הכנסת הבינלאומי של תל אביב -בית אל": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-29T12:53:53.060Z"
  },
  "The Wave Club": {
   "lat": null,
@@ -978,6 +983,11 @@
   "lat": 32.065225,
   "lon": 34.775731,
   "checked": "2026-11-26T04:14:23.343Z"
+ },
+ "איגוד הכדוריד": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-29T12:53:47.407Z"
  },
  "אלנבי 33": {
   "lat": 32.072173,
@@ -1389,6 +1399,11 @@
   "lon": null,
   "checked": "2026-11-28T02:50:48.659Z"
  },
+ "הסלון - דיזינגוף סנטר": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-29T12:54:09.817Z"
+ },
  "הרב יצחק ידידיה פרנקל 2 תל אביב": {
   "lat": 32.056999,
   "lon": 34.767397,
@@ -1778,6 +1793,11 @@
   "lat": null,
   "lon": null,
   "checked": "2026-12-24T17:23:29.511Z"
+ },
+ "פולי בר": {
+  "lat": null,
+  "lon": null,
+  "checked": "2026-12-29T12:53:57.303Z"
  },
  "‎פראנצויז 12‎, Tel Aviv, Israel": {
   "lat": 32.055606,
